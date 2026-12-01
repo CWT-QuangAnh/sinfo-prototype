@@ -1,0 +1,33 @@
+# Microsoft Office owner-lock / temp artifacts
+~$*
+*.tmp
+
+# macOS
+.DS_Store
+
+# Tooling / session artifacts
+.claude/
+.codegraph/
+.playwright-mcp/
+.superpowers/
+.tmp/
+screenshots/
+
+# Build output
+target/
+node_modules/
+dist/
+
+# Runtime attachment storage (uploaded files — smtv.attachments.storage-dir)
+backend/var/
+
+# Local docker env (contains dev secrets)
+docker/.env
+
+# Production backend env (real secrets — copy from docs/env.cmd.example)
+docs/env.cmd
+docs/env.nssm.txt
+
+# Run/stdout logs
+*.log
+backend/logs/

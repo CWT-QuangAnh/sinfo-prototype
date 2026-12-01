@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>3.2.5</version>
+        <relativePath/>
+    </parent>
+
+    <groupId>com.smtv</groupId>
+    <artifactId>qc-dashboard</artifactId>
+    <version>0.1.0-SNAPSHOT</version>
+    <name>SMTV QC Dashboard</name>
+
+    <properties>
+        <java.version>21</java.version>
+        <jjwt.version>0.12.5</jjwt.version>
+        <!-- PG17 trial: override Spring Boot 3.2.5's managed Flyway 9.22.3 with the latest Flyway.
+             Flyway 10+ supports PostgreSQL 16/17 (no version warning) but modularizes PG support
+             into flyway-database-postgresql (added below, same version). -->
+        <flyway.version>11.8.2</flyway.version>
+        <mapstruct.version>1.5.5.Final</mapstruct.version>
+        <poi.version>5.2.5</poi.version>
+        <moquette.version>0.17</moquette.version>
+        <paho.version>1.2.5</paho.version>
+    </properties>
+
+    <dependencies>
+        <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-web</artifactId></dependency>
+        <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-data-jpa</artifactId></dependency>
+        <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-security</artifactId></dependency>
+        <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-validation</artifactId></dependency>
+        <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-cache</artifactId></dependency>
+        <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-actuator</artifactId></dependency>
+        <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-mail</artifactId></dependency>
+        <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-quartz</artifactId></dependency>
+
+        <dependency><groupId>org.postgresql</groupId><artifactId>postgresql</artifactId><scope>runtime</scope></dependency>
+        <!-- PG17 trial: Flyway 10+ split PostgreSQL support out of flyway-core into this module.
+             Boot 3.2.5 does not manage its version, so pin it to ${flyway.version} explicitly. -->
+        <dependency><groupId>org.flywaydb</groupId><artifactId>flyway-core</artifactId></dependency>
+        <dependency><groupId>org.flywaydb</groupId><artifactId>flyway-database-postgresql</artifactId><version>${flyway.version}</version></dependency>
+
+        <dependency><groupId>com.github.ben-manes.caffeine</groupId><artifactId>caffeine</artifactId></dependency>
+
+        <dependency><groupId>io.jsonwebtoken</groupId><artifactId>jjwt-api</artifactId><version>${jjwt.version}</version></dependency>
+        <dependency><groupId>io.jsonwebtoken</groupId><artifactId>jjwt-impl</artifactId><version>${jjwt.version}</version><scope>runtime</scope></dependency>
+        <dependency><groupId>io.jsonwebtoken</groupId><artifactId>jjwt-jackson</artifactId><version>${jjwt.version}</version><scope>runtime</scope></dependency>
+
+        <dependency><groupId>org.mapstruct</groupId><artifactId>mapstruct</artifactId><version>${mapstruct.version}</version></dependency>
+
+        <dependency><groupId>org.springdoc</groupId><artifactId>springdoc-openapi-starter-webmvc-ui</artifactId><version>2.5.0</version></dependency>
+
+        <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi-ooxml</artifactId>
+            <version>${poi.version}</version>
+        </dependency>
+
+        <!-- OneDrive / Microsoft Graph (app-only) -->
+        <dependency>
+            <groupId>com.microsoft.graph</groupId>
+            <artifactId>microsoft-graph</artifactId>
+            <version>6.16.0</version>
+        </dependency>
+        <dependency>
+            <groupId>com.azure</groupId>
+            <artifactId>azure-identity</artifactId>
+            <version>1.13.3</version>
+        </dependency>
+
+        <!-- ĐKMT MQTT: broker nhúng để KIZA push telemetry vào (Giai đoạn 1 = chỉ log format).
+             Exclusions bắt buộc: slf4j-reload4j sẽ xung đột binding với Logback của Spring; các
+             dependency persist/metrics là thừa vì broker chạy in-memory.
+             bugsnag/librato: cả hai đều là dead weight (Moquette chỉ dùng khi cấu hình use_bugsnag,
+             mặc định false — loại bỏ không đổi hành vi); loại bugsnag còn quan trọng hơn vì Moquette
+             khai nó ở dạng RANGE [3.0,4.0) — range khiến Maven phải hỏi maven-metadata.xml của Central
+             mỗi build (build không còn reproducible, offline/-o có thể fail). -->
+        <dependency>
+            <groupId>io.moquette</groupId>
+            <artifactId>moquette-broker</artifactId>
+            <version>${moquette.version}</version>
+            <exclusions>
+                <exclusion><groupId>org.slf4j</groupId><artifactId>slf4j-reload4j</artifactId></exclusion>
+                <exclusion><groupId>com.zaxxer</groupId><artifactId>HikariCP</artifactId></exclusion>
+                <exclusion><groupId>com.h2database</groupId><artifactId>h2-mvstore</artifactId></exclusion>
+                <exclusion><groupId>io.dropwizard.metrics</groupId><artifactId>metrics-core</artifactId></exclusion>
+                <exclusion><groupId>io.dropwizard.metrics</groupId><artifactId>metrics-jvm</artifactId></exclusion>
+                <exclusion><groupId>com.bugsnag</groupId><artifactId>bugsnag</artifactId></exclusion>
+                <exclusion><groupId>com.librato.metrics</groupId><artifactId>metrics-librato</artifactId></exclusion>
+                <exclusion><groupId>com.librato.metrics</groupId><artifactId>librato-java</artifactId></exclusion>
+            </exclusions>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+                    <annotationProcessorPaths>
+                        <path>
+                            <groupId>org.mapstruct</groupId>
+                            <artifactId>mapstruct-processor</artifactId>
+                            <version>${mapstruct.version}</version>
+                        </path>
+                    </annotationProcessorPaths>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>

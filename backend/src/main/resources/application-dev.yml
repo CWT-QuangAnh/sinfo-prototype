@@ -1,0 +1,62 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/smtv_qc
+    username: smtv
+    password: smtv_dev_password
+  jpa:
+    show-sql: true
+  flyway:
+    user: smtv
+    password: smtv_dev_password
+    locations: classpath:db/migration
+
+smtv:
+  auth:
+    cookie-secure: false   # local dev runs over plain HTTP
+  etl:
+    # Dev data is owned by the *DevFixtureLoader beans; the production poller stays off in dev by
+    # default. Opt in with ETL_POLLING_ENABLED=true (e.g. to test PH polling from a local synced
+    # share via SMTV_PH_FOLDER — see scripts/run-dev-ph-poll.sh).
+    polling-enabled: ${ETL_POLLING_ENABLED:false}
+  iqc:
+    # IQC Excel workbooks (IqcDevFixtureLoader). Sample workbooks are no longer bundled in the
+    # repo — default is BLANK so the loader skips. Point at a local synced folder to load, or
+    # prefer polling via SMTV_IQC_ARRIVAL_FOLDER / SMTV_IQC_MEAS_FOLDER + SMTV_ETL_POLLING_ENABLED.
+    fixture-docs-path: ${IQC_FIXTURE_DOCS_PATH:}
+  oqc:
+    # OQC Excel workbooks (OqcDevFixtureLoader). No longer bundled — default BLANK (loader skips).
+    # Use SMTV_OD_OQC_FOLDER polling, or set OQC_FIXTURE_DOCS_PATH to a local folder.
+    fixture-docs-path: ${OQC_FIXTURE_DOCS_PATH:}
+  claim:
+    # Customer-complaint workbook (ClaimDevFixtureLoader). No longer bundled — default BLANK
+    # (loader skips). Use SMTV_CLAIM_FOLDER polling, or set CLAIM_FIXTURE_DOCS_PATH.
+    fixture-docs-path: ${CLAIM_FIXTURE_DOCS_PATH:}
+  ipqc:
+    result:
+      # IPQC per-process result files (IpqcResultFixtureLoader). These live in the engineer's local
+      # QC share, not under ../docs, so the default is BLANK — CI and other devs skip the load.
+      # Point it at the local tree to populate the IPQC detail/SPC screens, e.g.
+      #   SMTV_IPQC_RESULT_FIXTURE="~/Documents/QC_Sofinia/QC_DATA/QC/22. Kiểm tra đầu vào"
+      fixture-docs-path: ${SMTV_IPQC_RESULT_FIXTURE:}
+  ph:
+    # Real PH reading workbook loaded into the dev DB on startup (PhDevFixtureLoader).
+    # Same relative-path convention as iqc/oqc/claim above (cwd=backend/ → `../docs` reaches repo-root docs).
+    fixture-docs-path: ${PH_FIXTURE_DOCS_PATH:../docs}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+
+logging:
+  level:
+    org.springframework.security: DEBUG
+    com.smtv.dashboard: DEBUG
+    org.hibernate.SQL: DEBUG

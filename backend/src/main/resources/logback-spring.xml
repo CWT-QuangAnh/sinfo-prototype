@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <!-- Giữ nguyên console + pattern mặc định của Spring Boot: log hiện có không đổi. -->
+    <include resource="org/springframework/boot/logging/logback/defaults.xml"/>
+    <include resource="org/springframework/boot/logging/logback/console-appender.xml"/>
+
+    <!-- Giai đoạn 1 ĐKMT: payload thô KIZA bắn vào đi ra file riêng, để log chính không bị nhiễu
+         và định dạng dữ liệu dễ soi. Xoay theo ngày HOẶC khi vượt 50MB (SizeAndTimeBasedRollingPolicy),
+         giữ 14 ngày, tổng dung lượng tối đa 1GB — không để một vòng lặp publish lỗi của KIZA làm đầy
+         ổ đĩa prod (TimeBasedRollingPolicy đơn thuần chỉ giới hạn số ngày, không giới hạn dung lượng). -->
+    <appender name="MQTT_INGEST_FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>logs/mqtt-ingest.log</file>
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+            <fileNamePattern>logs/mqtt-ingest.%d{yyyy-MM-dd}.%i.log</fileNamePattern>
+            <maxFileSize>50MB</maxFileSize>
+            <maxHistory>14</maxHistory>
+            <totalSizeCap>1GB</totalSizeCap>
+        </rollingPolicy>
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- additivity=false: payload KHÔNG chảy ngược vào root/log chính. KHÔNG route ra CONSOLE:
+         prod chạy như Windows service (NSSM) capture stdout vào backend.out.log KHÔNG xoay vòng,
+         nên đẩy payload vào đó sẽ làm đầy ổ đĩa. Lúc setup với KIZA, theo dõi bằng
+         `tail -f logs/mqtt-ingest.log`. -->
+    <logger name="MQTT_INGEST" level="INFO" additivity="false">
+        <appender-ref ref="MQTT_INGEST_FILE"/>
+    </logger>
+
+    <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
+    </root>
+</configuration>

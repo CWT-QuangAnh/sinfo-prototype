@@ -1,0 +1,34 @@
+# Production overrides (SPRING_PROFILES_ACTIVE=prod). The base application.yml is already prod-safe
+# (docs off, errors hidden) and reads the datasource + Kiza secrets from the environment; this file
+# only adds the 8 ĐKMT Kiza devices so the wall tile groups them by factory·floor.
+#
+# Each device-id is the entityId of the sensor on Kizai IOT (the UUID used in the telemetry URL) —
+# supply them via env (KIZA_DEV_1..8). code/factory/floor/order/name are fixed per the 8 areas.
+# Enable polling with KIZA_POLLING_ENABLED=true; the startup provisioner then syncs dkmt_area to this
+# list (insert/update/delete by device-id) but never touches the admin-owned dkmt_area_threshold rows.
+smtv:
+  dkmt:
+    kiza:
+      # Empty default (":") on each id so an unset KIZA_DEV_n can't crash startup — a blank id makes
+      # the config "incomplete", and both the provisioner and poller then skip ĐKMT entirely.
+      # name = short area label (fallback only); the wall tile shows the bilingual vi/ja abbreviation
+      # from frontend i18n keyed by `code` (wall.env.area.<code>).
+      # mqtt-key = khoá payload MQTT KIZA gửi cho khu vực này ("sensor 1", "sensor 3-1", …) —
+      # provisioner ghi vào dkmt_area.mqtt_key, KHÔNG ghi vào sensor_code (đó là danh tính Kiza HTTP).
+      #
+      # KIZA_DEV_1..8 vẫn BẮT BUỘC dù chỉ vận hành qua MQTT (KIZA_POLLING_ENABLED=false). Đừng đọc
+      # "HTTP polling đã nghỉ hưu" (DkmtSourceGuard) thành "các biến KIZA_DEV_* đã chết" — danh sách
+      # devices này là nguồn DUY NHẤT tạo dòng dkmt_area (DkmtDeviceProvisioner chạy MỌI lần khởi
+      # động, không gate theo smtv.dkmt.kiza.enabled). Xoá các biến này trên một DB rỗng (deploy
+      # wipe-and-reinit) khiến mọi device-id thành rỗng → provisioner coi cấu hình "chưa đủ", bỏ qua
+      # toàn bộ đồng bộ, dkmt_area không có dòng nào — tile ĐKMT trên wall trống và MQTT sẽ chỉ log
+      # "Bỏ qua N khoá sensor không khớp" mãi mãi vì không còn area nào để khớp mqtt_key vào.
+      devices:
+        - { device-id: "${KIZA_DEV_1:}", name: "PB mài",   code: "NM1-T1-PBM", factory: "NM1", floor: "T1", order: 1, mqtt-key: "sensor 1" }
+        - { device-id: "${KIZA_DEV_2:}", name: "BQ mài",   code: "NM1-T1-BQ",  factory: "NM1", floor: "T1", order: 2, mqtt-key: "sensor 2" }
+        - { device-id: "${KIZA_DEV_3:}", name: "Lắp ráp",  code: "NM1-T2-LR",  factory: "NM1", floor: "T2", order: 3, mqtt-key: "sensor 3-1" }
+        - { device-id: "${KIZA_DEV_4:}", name: "Đóng gói", code: "NM1-T2-DG",  factory: "NM1", floor: "T2", order: 4, mqtt-key: "sensor 3-2" }
+        - { device-id: "${KIZA_DEV_5:}", name: "HL 1",     code: "NM1-T2-HL1", factory: "NM1", floor: "T2", order: 5, mqtt-key: "sensor 4-1" }
+        - { device-id: "${KIZA_DEV_6:}", name: "HL 2",     code: "NM1-T2-HL2", factory: "NM1", floor: "T2", order: 6, mqtt-key: "sensor 4-2" }
+        - { device-id: "${KIZA_DEV_7:}", name: "Lắp ráp",  code: "NM2-T2-LR",  factory: "NM2", floor: "T2", order: 7, mqtt-key: "sensor 5-1" }
+        - { device-id: "${KIZA_DEV_8:}", name: "Đóng gói", code: "NM2-T2-DG",  factory: "NM2", floor: "T2", order: 8, mqtt-key: "sensor 5-2" }

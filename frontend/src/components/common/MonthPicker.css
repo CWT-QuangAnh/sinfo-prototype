@@ -1,0 +1,121 @@
+/* Month picker — shared components/common control. Mirrors SearchableSelect.css: own `.mp-*`
+   classes, colours from the global theme tokens so it adapts to its context. The trigger layers
+   on the host screen's `.select` look via `className="select mp-trigger"`. */
+
+.mp-root {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.mp-trigger {
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mp-dropdown {
+  position: absolute;
+  z-index: 20;
+  left: 0;
+  right: 0;
+  margin-top: 4px;
+  min-width: 248px;
+  padding: 8px;
+  background: var(--panel-2);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 8px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  color: var(--text);
+}
+
+.mp-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2px 4px 8px;
+}
+
+.mp-year {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.mp-nav {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.mp-nav:hover {
+  background: rgba(56, 189, 248, 0.14);
+  color: var(--accent);
+}
+
+.mp-all {
+  width: 100%;
+  margin-bottom: 6px;
+  padding: 8px 10px;
+  text-align: left;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.mp-all:hover {
+  background: rgba(56, 189, 248, 0.1);
+}
+
+.mp-all--active {
+  background: rgba(56, 189, 248, 0.14);
+  color: var(--accent);
+}
+
+.mp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.mp-cell {
+  padding: 10px 0;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: rgba(148, 163, 184, 0.06);
+  color: var(--text);
+  font-size: 13px;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.mp-cell:hover {
+  background: rgba(56, 189, 248, 0.14);
+  color: var(--accent);
+}
+
+/* Ring on the current calendar month so the user can orient at a glance. */
+.mp-cell--current {
+  border-color: rgba(56, 189, 248, 0.5);
+}
+
+/* Solid fill on the actively selected month. */
+.mp-cell--selected {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #04121f;
+  font-weight: 700;
+}

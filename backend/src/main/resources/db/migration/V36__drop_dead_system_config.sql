@@ -1,0 +1,13 @@
+-- Drop the dead `system_config` table.
+--
+-- It was seeded in V6 (etl.poll_interval_seconds, etl.max_retries, etl.polling_enabled) for a
+-- DB-driven config design that was never wired: no JPA entity, no repository, and nothing in the
+-- codebase ever reads it. Worse, its values actively contradict the authoritative runtime config in
+-- application.yml (smtv.etl.*): it claims a 15s interval (real default 60s), polling disabled (real
+-- default enabled), and a max-retries setting for retry logic that does not exist. Reading the DB
+-- therefore misleads about how the ETL poller is actually configured.
+--
+-- The real config lives in EtlProperties bound from smtv.etl.* (application.yml + env). Remove the
+-- table so it can no longer mislead. If DB-stored runtime config is ever wanted, it should be
+-- designed fresh against real readers.
+DROP TABLE system_config;

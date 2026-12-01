@@ -1,0 +1,1516 @@
+{
+  "common": {
+    "attachments": {
+      "title": "資料",
+      "upload": "アップロード",
+      "uploading": "アップロード中…",
+      "download": "ダウンロード",
+      "delete": "削除",
+      "empty": "資料がありません",
+      "loading": "読み込み中…",
+      "error": "資料の一覧を取得できませんでした",
+      "uploadFailed": "アップロードに失敗しました",
+      "confirmDelete": "この資料を削除しますか？",
+      "doisach": "対策"
+    },
+    "button": {
+      "save": "保存",
+      "cancel": "キャンセル",
+      "delete": "削除",
+      "create": "新規追加",
+      "edit": "編集",
+      "search": "検索",
+      "submit": "確認",
+      "refresh": "更新"
+    },
+    "label": {
+      "code": "コード",
+      "name": "名前",
+      "name_vi": "名前 (VI)",
+      "name_ja": "名前 (JA)",
+      "full_name": "氏名",
+      "position": "役職",
+      "department": "部署",
+      "contact_name": "担当者",
+      "contact_email": "連絡先メール",
+      "contact_phone": "連絡先電話",
+      "address": "住所",
+      "drawing_no": "図番",
+      "supplier": "サプライヤー",
+      "category": "カテゴリー",
+      "customer": "顧客",
+      "cause_group": "原因グループ",
+      "status": "ステータス",
+      "country": "国",
+      "actions": "操作",
+      "none": "—",
+      "created_at": "作成日",
+      "updated_at": "更新日",
+      "loading": "読み込み中...",
+      "empty": "データなし",
+      "username": "ユーザー名",
+      "email": "メールアドレス",
+      "password": "パスワード",
+      "old_password": "現在のパスワード",
+      "new_password": "新しいパスワード",
+      "confirm_password": "パスワード確認"
+    },
+    "status": {
+      "active": "有効",
+      "inactive": "無効"
+    },
+    "cause_group": {
+      "design": "設計",
+      "production": "製造",
+      "supplier": "サプライヤー"
+    },
+    "pagination": {
+      "page": "ページ {{current}} / {{total}}",
+      "count": "{{from}}–{{to}} / {{total}}",
+      "prev": "前へ",
+      "next": "次へ"
+    },
+    "confirm": {
+      "delete": "{{code}} を削除しますか？",
+      "deleteTitle": "削除の確認"
+    },
+    "search": {
+      "noResults": "該当なし"
+    },
+    "spcRange": {
+      "label": "期間",
+      "all": "全期間",
+      "lot": "このロットのみ",
+      "this_month": "今月",
+      "m3": "直近3ヶ月",
+      "m6": "直近6ヶ月",
+      "m12": "直近12ヶ月",
+      "custom": "カスタム…",
+      "from": "開始日",
+      "to": "終了日"
+    },
+    "spc": {
+      "no_variation": "ばらつき不足で算出不可",
+      "cpk_null_lots": "{{n}}/{{total}} ロットは測定値が一定のため Cpk 算出不可 — 線はこれらを跨いで結んでいます"
+    }
+  },
+  "wall": {
+    "title": "品質・稼働ダッシュボード",
+    "lang": {
+      "vi": "VI",
+      "ja": "JP"
+    },
+    "status": {
+      "ok": "合格",
+      "warn": "警告",
+      "ng": "期限切れ / NG",
+      "pending": "検査待ち",
+      "done": "実施済み",
+      "target": "目標",
+      "loading": "データ読み込み中…"
+    },
+    "empty": {
+      "title": "データ待ち",
+      "hint": "このブロックのデータソースは未実装です"
+    },
+    "claim": {
+      "active": "クレーム中の顧客",
+      "more": "他",
+      "unit": "件",
+      "targetLabel": "目標:",
+      "targetValue": "{{value}}/年",
+      "label": {
+        "CLAIM": "クレーム",
+        "QUALITY_INFO": "品質情報",
+        "COOPERATION": "協力調査"
+      },
+      "status": {
+        "DAT": "✓ 達成",
+        "TOI_HAN": "● 限界",
+        "VUOT": "▲ 超過"
+      }
+    },
+    "monthBadge": "{{year}}年{{month}}月",
+    "btcl": {
+      "target": "目標 {{op}}{{value}}%",
+      "col_type": "不良タイプ",
+      "col_btcl": "品質異常",
+      "col_ttcl": "品質情報",
+      "total": "合計"
+    },
+    "ipqc": {
+      "target": "目標 {{op}}{{value}}%",
+      "by_machine": "機械別測定ロット数 / 計画",
+      "total": "合計",
+      "kpi_ok": "OK",
+      "kpi_ng": "NG"
+    },
+    "plan": {
+      "status_ok": "達成",
+      "status_notstarted": "未検査",
+      "status_inprogress": "検査中",
+      "status_late": "遅延",
+      "status_none": "—",
+      "legend_done": "測定済",
+      "legend_inprogress": "測定中",
+      "legend_plan": "計画",
+      "col_done": "測定済",
+      "col_inprogress": "測定中",
+      "col_rest": "残り",
+      "col_plan": "計画",
+      "today": "本日"
+    },
+    "mold": {
+      "ok": "OK",
+      "warn": "警告",
+      "expired": "期限切れ",
+      "unit": "型",
+      "col_code": "コード",
+      "col_supplier": "仕入先",
+      "col_shot": "ショット",
+      "col_remaining": "残",
+      "col_status": "状態",
+      "drill": "この状態の金型一覧を表示"
+    },
+    "env": {
+      "live": "ライブ",
+      "t": "T",
+      "h": "H",
+      "season": {
+        "cold": "寒候期 · 10〜2月",
+        "hot": "暑候期 · 3〜9月"
+      },
+      "area": {
+        "NM1-T1-PBM": "判別",
+        "NM1-T1-BQ": "保管",
+        "NM1-T2-LR": "組立",
+        "NM1-T2-DG": "梱包",
+        "NM1-T2-HL1": "通路1",
+        "NM1-T2-HL2": "通路2",
+        "NM2-T2-LR": "組立",
+        "NM2-T2-DG": "梱包"
+      },
+      "condensation": "結露"
+    },
+    "block": {
+      "claim": "顧客クレーム",
+      "btcl": "品質異常・品質情報",
+      "iqc": "IQC",
+      "oqc": "OQC",
+      "ipqc": "IPQC",
+      "plan": "測定計画",
+      "mold": "金型寿命",
+      "env": "環境条件"
+    },
+    "detail": "↗ 詳細へ",
+    "iqc": {
+      "target": "目標 {{op}}{{value}}%",
+      "kpi_plan": "計画",
+      "kpi_waiting": "検査待ち",
+      "kpi_ok": "OK",
+      "kpi_ng": "NG"
+    },
+    "oqc": {
+      "target": "目標 {{op}}{{value}}%",
+      "kpi_plan": "計画",
+      "kpi_waiting": "検査待ち",
+      "kpi_ok": "OK",
+      "kpi_ng": "NG"
+    },
+    "lot": {
+      "open_spc": "{{sku}} {{dimension}} のSPCを開く"
+    },
+    "ph": {
+      "stp": "PH濃度 STP系（{{range}}PH）",
+      "wwtp": "PH濃度 WWTP系（{{range}}PH）",
+      "noData": "—"
+    },
+    "clock": {
+      "days": [
+        "日曜日",
+        "月曜日",
+        "火曜日",
+        "水曜日",
+        "木曜日",
+        "金曜日",
+        "土曜日"
+      ]
+    }
+  },
+  "monthPicker": {
+    "short": "{{n}}月",
+    "prevYear": "前年",
+    "nextYear": "翌年"
+  },
+  "btcl": {
+    "title": "BTCL・TTCL",
+    "overview": {
+      "heading": "BTCL・TTCL 詳細",
+      "subtitle": "クレーム記録システムからリアルタイム更新",
+      "tab": {
+        "all": "すべて",
+        "BTCL": "BTCL",
+        "TTCL": "TTCL"
+      },
+      "filter": {
+        "month": "月",
+        "supplier": "サプライヤー",
+        "category": "不良タイプ",
+        "all": "すべて",
+        "search_supplier": "サプライヤー検索…",
+        "search": "コード／説明で検索",
+        "searchPlaceholder": "",
+        "reset": "リセット"
+      },
+      "list": {
+        "heading": "案件一覧",
+        "results": "{{count}} 件"
+      },
+      "table": {
+        "date": "日付",
+        "partCode": "部品コード",
+        "type": "種別",
+        "supplier": "サプライヤー",
+        "category": "分類",
+        "defectName": "不良名",
+        "rate": "比率"
+      },
+      "empty": "条件に一致する案件はありません"
+    },
+    "modal": {
+      "supplier": "サプライヤー",
+      "category": "分類",
+      "defect": "不良名",
+      "evaluation": "評価",
+      "rate": "発生率",
+      "origin": "発生場所",
+      "lot": "ロットNo",
+      "count": "発生回数",
+      "close": "閉じる"
+    },
+    "category": {
+      "LINH_KIEN": "部品",
+      "THIET_KE": "設計",
+      "SAN_XUAT": "製造"
+    }
+  },
+  "claim": {
+    "title": "顧客クレーム",
+    "overview": {
+      "heading": "顧客クレーム詳細",
+      "tab": {
+        "all": "すべて",
+        "claim": "CLAIM",
+        "qualityInfo": "品質情報",
+        "cooperation": "協力調査"
+      },
+      "kpi": {
+        "totalYear": "{{year}}年累計",
+        "thisMonth": "今月: {{count}}件",
+        "target": "目標: {{value}}/年",
+        "noTarget": "目標: —",
+        "status": {
+          "DAT": "達成",
+          "TOI_HAN": "限界",
+          "VUOT": "超過"
+        }
+      },
+      "filter": {
+        "customer": "顧客",
+        "category": "区分",
+        "all": "すべて",
+        "search_customer": "顧客検索…",
+        "search": "製品コード / 顧客コード / 不良名で検索",
+        "searchPlaceholder": "",
+        "reset": "リセット"
+      },
+      "list": {
+        "heading": "クレーム一覧",
+        "results": "{{count}}件"
+      },
+      "table": {
+        "stt": "No.",
+        "productCode": "製品コード",
+        "customerPartCode": "顧客コード",
+        "defectName": "不良名",
+        "customer": "顧客",
+        "occurredDate": "発生日",
+        "lotNo": "ロットNo",
+        "rate": "発生率",
+        "category": "区分",
+        "count": "発生回数",
+        "totalMonth": "当月累計",
+        "totalYear": "年間累計"
+      },
+      "empty": "情報がありません",
+      "modal": {
+        "customerCode": "顧客コード",
+        "lot": "ロット",
+        "customer": "顧客",
+        "category": "区分",
+        "rate": "発生率",
+        "count": "発生回数",
+        "totalMonth": "当月累計",
+        "totalYear": "年間累計",
+        "defect": "不良名",
+        "close": "閉じる"
+      }
+    },
+    "category": {
+      "CLAIM": "CLAIM",
+      "QUALITY_INFO": "品質情報",
+      "COOPERATION": "協力調査"
+    }
+  },
+  "mold": {
+    "title": "金型寿命",
+    "overview": {
+      "heading": "金型寿命詳細",
+      "tab": {
+        "all": "すべて",
+        "ok": "OK",
+        "warn": "警告",
+        "expired": "期限切れ",
+        "inUse": "使用中",
+        "retired": "廃棄 / 使用停止"
+      },
+      "kpi": {
+        "ok": "正常",
+        "warn": "警告",
+        "expired": "期限切れ",
+        "total": "金型合計",
+        "drill": "この状態の金型一覧を表示"
+      },
+      "filter": {
+        "supplier": "仕入先",
+        "status": "ステータス",
+        "all": "すべて",
+        "search": "部品コードで検索",
+        "searchPlaceholder": "",
+        "reset": "リセット"
+      },
+      "list": {
+        "heading": "金型一覧",
+        "results": "{{count}}件"
+      },
+      "table": {
+        "stt": "No.",
+        "code": "部品コード",
+        "supplier": "仕入先",
+        "model": "モデル",
+        "cav": "CAV合計",
+        "current": "現ショット",
+        "used": "使用ショット",
+        "max": "最大ショット",
+        "remaining": "残",
+        "ratio": "使用率",
+        "note": "備考",
+        "status": "ステータス"
+      },
+      "status": {
+        "OK": "OK",
+        "WARN": "警告",
+        "EXPIRED": "期限切れ",
+        "UNTRACKED": "寿命未設定"
+      },
+      "empty": "条件に一致する金型はありません",
+      "modal": {
+        "supplier": "仕入先",
+        "model": "モデル",
+        "asset": "資産番号",
+        "type": "部品タイプ",
+        "cav": "CAV合計",
+        "current": "現ショット",
+        "max": "最大ショット",
+        "remaining": "残",
+        "ratio": "使用率",
+        "status": "ステータス",
+        "statusText": "金型状態",
+        "name": "部品名",
+        "close": "閉じる"
+      }
+    },
+    "usageHistory": {
+      "title": "使用履歴",
+      "action": "履歴",
+      "back": "金型寿命",
+      "stats": {
+        "received": "受入総数 (ショット)",
+        "cap": "寿命 (ショット)",
+        "ratio": "使用率"
+      },
+      "legend": {
+        "pcs": "ショット/期",
+        "ratio": "累積寿命率"
+      },
+      "table": {
+        "heading": "期別明細",
+        "period": "期",
+        "pcs": "受入ショット",
+        "ratio": "累積率"
+      },
+      "loading": "読み込み中…",
+      "error": "使用履歴を読み込めませんでした",
+      "empty": "この金型の使用データはまだありません"
+    }
+  },
+  "nav": {
+    "dashboard": "ダッシュボード"
+  },
+  "plan": {
+    "detail": {
+      "breadcrumb": "計画別測定ロット数",
+      "title": "計画別測定ロット数 詳細",
+      "subtitle": "IQC & OQC · 日次の計画 vs 実績",
+      "month": "月",
+      "chart_title": "日次の計画 vs 実績グラフ",
+      "list_title": "日次一覧",
+      "empty": "この月のデータはありません",
+      "kpi": {
+        "pct": "達成率",
+        "lots": "測定ロット / 計画",
+        "ok": "達成日",
+        "inprogress": "検査中の日",
+        "late": "遅延日数"
+      },
+      "col": {
+        "date": "日付",
+        "plan": "計画",
+        "done": "実績",
+        "status": "状態",
+        "note": "備考",
+        "note_edit": "備考を編集",
+        "inprogress": "測定中"
+      },
+      "status": {
+        "ok": "達成",
+        "notstarted": "未検査",
+        "inprogress": "検査中",
+        "none": "—",
+        "late": "遅延"
+      },
+      "modal": {
+        "title": "{{vertical}} 備考 · {{date}}",
+        "placeholder": "遅延理由・対策…",
+        "save": "保存",
+        "saving": "保存中…"
+      },
+      "lots": {
+        "title": "{{vertical}} 測定ロット一覧 · {{date}}",
+        "count": "{{count}} ロット",
+        "empty": "この日の計画ロットはありません",
+        "error": "ロット一覧を取得できませんでした",
+        "close": "閉じる",
+        "col": {
+          "code_iqc": "部品コード",
+          "code_oqc": "製品コード",
+          "name": "名称 / モデル",
+          "partner_iqc": "サプライヤー",
+          "partner_oqc": "顧客",
+          "ref_iqc": "ID No",
+          "ref_oqc": "ライン",
+          "qty": "数量",
+          "status": "結果"
+        },
+        "status": {
+          "ok": "OK",
+          "ng": "NG",
+          "checking": "検査中",
+          "pending": "結果なし"
+        }
+      },
+      "filter": {
+        "all": "すべて",
+        "empty": "フィルタに一致する日はありません"
+      }
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "ログイン",
+      "subtitle": "Sinfonia Microtec の社内アカウントを使用します。",
+      "email_placeholder": "メールアドレスを入力",
+      "forgot": "パスワードをお忘れですか？",
+      "forgot_hint": "パスワードの再設定は管理者にお問い合わせください。",
+      "footer": "© 2026 Sinfonia Microtec",
+      "submit": "ログイン",
+      "identifier": "メールアドレスまたはユーザー名",
+      "identifier_placeholder": "メールアドレスまたはユーザー名を入力"
+    },
+    "logout": "ログアウト",
+    "change_password": "パスワード変更",
+    "change_password_title": "パスワード変更",
+    "change_password_subtitle": "6文字以上。",
+    "change_password_submit": "パスワード変更",
+    "password_mismatch": "確認用パスワードが一致しません",
+    "strength": {
+      "none": "—",
+      "weak": "弱い",
+      "medium": "普通",
+      "good": "良い",
+      "strong": "強い"
+    },
+    "match": {
+      "ok": "一致",
+      "no": "不一致"
+    }
+  },
+  "iqc": {
+    "title": "IQCロット",
+    "lot_no": "ロット番号",
+    "component": "部品",
+    "supplier": "仕入先",
+    "inspection_date": "検査日",
+    "status": "ステータス",
+    "ok": "OK",
+    "ng": "NG",
+    "partial": "一部OK",
+    "warn": "警告",
+    "planned": "計画",
+    "waiting": "検査待ち",
+    "ok_percent": "OK率",
+    "filter_status": "ステータス絞込",
+    "recent_dimensions": "最新測定寸法",
+    "back_dashboard": "ダッシュボード",
+    "back_list": "測定一覧",
+    "subtitle": "受入",
+    "stt": "No.",
+    "feed_hint": "測定結果をリアルタイムで追跡 — 随時更新",
+    "tab": {
+      "list": "一覧",
+      "checklist": "寸法別",
+      "spc": "SPC",
+      "cav": "CAV欠損",
+      "trend": "トレンド",
+      "feed": "最新"
+    },
+    "overview": {
+      "title": "IQC 詳細",
+      "subtitle": "受入",
+      "tab": {
+        "checklist": "測定リスト",
+        "spc": "寸法SPC",
+        "cav": "CAV欠損",
+        "trend": "トレンド",
+        "feed": "最新測定",
+        "eval": "初期評価データ"
+      },
+      "kpi": {
+        "plan": "計画",
+        "ok": "OK",
+        "ng": "NG",
+        "warn": "NG近接",
+        "cav_missing": "CAV欠損",
+        "drill_checklist": "この判定で測定リストを絞り込む",
+        "drill_cav": "CAV欠損コード一覧を表示"
+      },
+      "list": {
+        "all": "すべて",
+        "ncc": "サプライヤー",
+        "sku": "部品コード",
+        "month": "月",
+        "reset": "リセット",
+        "search_ncc": "サプライヤー検索…",
+        "search_sku": "部品コード検索…"
+      },
+      "checklist": {
+        "title": "測定リスト",
+        "row_hint": "行をクリックすると入庫測定票の詳細が開きます",
+        "type": "種類",
+        "type_cav": "Cav別",
+        "type_lot": "ロットNo別",
+        "empty": "条件に一致する検査票がありません",
+        "page_count": "{{from}}–{{to}} / {{total}} 件",
+        "col_no": "NO",
+        "col_component": "部品コード",
+        "col_type": "種類",
+        "col_inspector": "検査者",
+        "col_date": "日付",
+        "col_warn": "NG前",
+        "col_result": "判定"
+      },
+      "spc": {
+        "label_component": "部品コード",
+        "label_lot": "ロット",
+        "label_dimension": "位置・測定項目",
+        "label_cav": "CAV",
+        "cav_all": "すべて",
+        "spec_label": "規格:",
+        "spec_usl": "USL",
+        "spec_nominal": "公称値",
+        "spec_lsl": "LSL",
+        "spec_item": "項目",
+        "spec_varies": "注意：グラフ上のロットは公差が同一ではありません。Cpk は複数の規格に対してで、上の規格帯は最新ロットのみに一致します。",
+        "spec_tool": "測定工具",
+        "stat_mean": "平均 (x̄)",
+        "stat_sd": "σ (標準偏差)",
+        "stat_cp": "Cp",
+        "stat_cpk": "Cpk",
+        "stat_cpk_hint": "≥ 1.33 合格 · ≥ 1.67 良好",
+        "histogram_title": "寸法分布ヒストグラム",
+        "n_samples": "N = {{n}} サンプル",
+        "n_lots": "{{n}} ロット",
+        "xbar_title": "測定値の推移",
+        "cpk_title": "Cpk 時系列",
+        "multi_lot_empty": "複数ロット必要 — 次フェーズで対応予定",
+        "no_components": "選択できる部品がありません",
+        "no_numeric_dims": "数値寸法がないためグラフを描画できません",
+        "no_spc_data": "この寸法のSPCデータがまだありません",
+        "side_label": "Min/Max 値",
+        "side_min": "Min",
+        "side_max": "Max",
+        "back_to_phieu": "測定票を見る"
+      },
+      "feed": {
+        "title": "最新測定結果",
+        "subtitle": "— 寸法ごと、随時更新",
+        "filter_ncc": "サプライヤー",
+        "filter_component": "部品コード",
+        "filter_dimension": "寸法",
+        "search_ncc": "サプライヤー検索…",
+        "search_component": "部品コード検索…",
+        "search_dimension": "寸法検索…",
+        "col_stt": "No.",
+        "col_time": "測定時刻",
+        "col_component": "部品コード / 説明",
+        "col_ncc": "サプライヤー",
+        "col_dimension": "寸法",
+        "col_value": "測定値",
+        "col_action": "操作",
+        "view_title": "この寸法を含む受入測定伝票を開く",
+        "view_disabled": "測定伝票がありません",
+        "spc_title": "この寸法のSPCチャートを表示",
+        "spc_disabled": "外観 — SPCチャートなし",
+        "empty": "測定データがありません"
+      },
+      "cav": {
+        "title": "Cavity欠損コード一覧",
+        "empty": "欠落キャビのコードはありません",
+        "search": "コード / 仕入先で検索...",
+        "col": {
+          "code": "コード",
+          "name": "部品名",
+          "ncc": "仕入先",
+          "total": "総キャビ数",
+          "range": "キャビ範囲",
+          "missing": "欠落キャビ",
+          "measured": "測定済み",
+          "inspectionDate": "測定日",
+          "component": "部品コード",
+          "note": "備考"
+        },
+        "note": {
+          "placeholder": "キャビ欠落の理由を入力…"
+        },
+        "filter": {
+          "month": "月"
+        },
+        "legend": {
+          "missing": "欠落",
+          "measured": "測定済"
+        },
+        "bar_aria": "{{total}}中{{missing}}欠落、範囲 {{range}}"
+      },
+      "trend": {
+        "title": "OK / NG 比率",
+        "empty": "トレンド機能は次フェーズで対応予定です"
+      },
+      "initialEval": {
+        "ncc": "仕入先",
+        "component": "部品番号",
+        "search_component": "部品番号を検索…",
+        "all": "すべて",
+        "reset": "リセット",
+        "col_ncc": "仕入先",
+        "col_component": "部品番号",
+        "col_part": "名称",
+        "col_rev": "Rev",
+        "col_date": "検査日",
+        "col_verdict": "総合判定",
+        "empty": "初期評価データがありません"
+      },
+      "pane_coming": "開発中"
+    },
+    "initialEval": {
+      "detail": {
+        "title": "初期評価",
+        "ncc": "仕入先",
+        "component": "部品番号",
+        "part": "名称",
+        "rev": "Rev",
+        "date": "検査日",
+        "overall": "総合判定",
+        "classification": "区分",
+        "method": "製造方法",
+        "temp": "測定温度",
+        "inspector": "検査者",
+        "no": "No",
+        "spec": "規格値",
+        "tol": "公差",
+        "tool": "測定器",
+        "cavity": "CAV",
+        "samples": "測定値",
+        "verdict": "判定",
+        "sample": "サンプル",
+        "limit": "限界",
+        "summary_positions": "測定箇所",
+        "summary_cavities": "測定CAV",
+        "all_positions": "すべての測定箇所",
+        "filter_placeholder": "測定箇所を検索 (No・規格)…",
+        "filter_only_issues": "△ / ✕ のみ",
+        "count": "{{shown}}/{{total}} 箇所",
+        "no_match": "該当する測定箇所がありません",
+        "not_found": "評価データが見つかりません"
+      }
+    },
+    "result": {
+      "ok": "OK",
+      "warn": "NG前",
+      "ng": "NG"
+    },
+    "phieu": {
+      "source": {
+        "update": "再更新",
+        "close": "閉じる",
+        "skip": "スキップ",
+        "confirm": "確認",
+        "cancel": "キャンセル",
+        "no_path": "この測定票には元ファイルがないため、再更新できません。",
+        "unreachable_notice": "IQC元フォルダにアクセスできないため、ファイルを確認できません。共有ドライブ復旧後に再試行してください。",
+        "has_attachments": "元ファイルは存在しませんが、測定票に添付ファイルが {{n}} 件あります。測定票を削除する前に添付ファイルを削除してください。",
+        "prune": "削除を確認",
+        "prune_title": "元ファイルが存在しません — 測定票 {{n}} 件を削除しますか？",
+        "prune_body": "以下の測定票は完全に削除されます：",
+        "reingest_title": "ファイルから測定票を再更新しますか？",
+        "reingest_body": "測定データが現在のファイル内容で置き換えられます。",
+        "updated": "ファイルから測定票を更新しました",
+        "sync_title": "マスターと異なるデータ — この測定票からマスターを同期しますか？",
+        "sync_body": "ファイルの公差がマスターと異なります。同期する測定位置を選択してください：",
+        "sync_row": "測定位置 {{code}}：{{from}} → {{to}}・他ロット {{n}} 件を再取込",
+        "sync": "同期",
+        "sync_done": "{{ok}} ロット再取込、失敗 {{failed}}"
+      },
+      "title": "入庫測定票",
+      "report_prefix": "入庫検査報告書 · NO.",
+      "verdict_label": "最終評価",
+      "lot_no": "LOT NO",
+      "export_excel": "Excel出力",
+      "incomplete_notice": "⚠ この伝票には未表示の追加データシートが {{n}} 件あります — サンプル表はメインシートのみ表示しています。",
+      "verdict": {
+        "OK": "○ OK",
+        "PARTIAL_OK": "△ 一部NG",
+        "NG": "✕ NG",
+        "PENDING": "未測定"
+      },
+      "tab": {
+        "matrix": "サンプル詳細",
+        "log": "不良コードログ"
+      },
+      "f": {
+        "ncc": "サプライヤー名",
+        "drawing": "図番",
+        "rev": "Rev",
+        "part_name": "図面名",
+        "date": "検査日",
+        "qty": "数量",
+        "sample_qty": "サンプル数",
+        "aql": "AQL",
+        "level": "レベル",
+        "adjustment": "検査水準",
+        "arrival_date": "入荷日",
+        "distinction": "区分",
+        "room_temp": "室温",
+        "rohs": "ROHS",
+        "total_ng": "NG合計",
+        "inspector": "検査者",
+        "approver": "承認",
+        "confirmer": "確認"
+      },
+      "matrix": {
+        "title": "測定データ · サンプル × 位置",
+        "samples": "サンプル",
+        "positions": "位置",
+        "group_by": "グループ化",
+        "sample": "サンプル",
+        "verdict": "評価",
+        "page": "ページ",
+        "all": "すべて",
+        "page_count": "{{n}} ページ",
+        "view_spc": "SPCを表示"
+      },
+      "log": {
+        "title": "現象 / 不良コード表",
+        "subtitle": "測定値と図面公差から自動算出（全シート集計）",
+        "page": "シート",
+        "page_short": "P{{n}}",
+        "position": "位置",
+        "spec": "寸法",
+        "phenomenon": "現象",
+        "code": "不良コード",
+        "range": "範囲 (Cav)",
+        "count": "件数",
+        "legend": "コード201 = 下限外れ (✕) · 202 = 上限外れ (✕) · 211 = 下限近傍 (△) · 212 = 上限近傍 (△)",
+        "empty_title": "公差の近傍/範囲外の位置はありません",
+        "empty_hint": "全 {{n}} 位置が公差の80%以内です"
+      }
+    }
+  },
+  "oqc": {
+    "title": "OQC",
+    "back_list": "測定リスト",
+    "list": {
+      "title": "出荷ロット一覧",
+      "subtitle": "OQC — 出荷検査",
+      "stt": "No",
+      "lot_no": "LOT NO",
+      "production_date": "製造日",
+      "measure_date": "測定日",
+      "ship_date": "出荷日",
+      "model": "モデル",
+      "component": "部品コード",
+      "customer": "顧客",
+      "ok": "OK",
+      "ng": "NG",
+      "warn": "NG前",
+      "status": "状態",
+      "empty": "出荷ロットがありません"
+    },
+    "result": {
+      "ok": "OK",
+      "warn": "NG近接",
+      "ng": "NG"
+    },
+    "phieu": {
+      "title": "出荷検査表",
+      "export_excel": "Excel出力",
+      "verdict_label": "総合判定",
+      "verdict": {
+        "OK": "OK (ACCEPTANCE)",
+        "PARTIAL_OK": "一部OK",
+        "NG": "NG (REJECTION)",
+        "PENDING": "未測定"
+      },
+      "f": {
+        "model": "型番",
+        "part_no": "部品番号",
+        "customer_part_no": "客先品番",
+        "part_name": "部品名",
+        "customer": "顧客",
+        "lot_no": "LOT NO",
+        "date": "測定日",
+        "qty": "数量",
+        "inspector": "測定者",
+        "approver": "承認",
+        "warn_count": "ニアミスNG数"
+      },
+      "sheet": {
+        "title": "出荷データ",
+        "no": "No",
+        "group": "グループ",
+        "item": "検査項目 (INS.ITEM)",
+        "spec": "規格 (SPEC)",
+        "method": "方法",
+        "sample": "NO.{{n}}",
+        "spc_hint": "SPCデータあり（OQCページで表示予定）"
+      }
+    },
+    "overview": {
+      "title": "OQC 詳細",
+      "subtitle": "出荷",
+      "tab": {
+        "list": "測定リスト",
+        "spc": "寸法SPC",
+        "feed": "最新測定"
+      },
+      "kpi": {
+        "plan": "計画",
+        "ok": "OK",
+        "ng": "NG",
+        "warn": "NG近接",
+        "drill_list": "この判定で一覧を絞り込む"
+      },
+      "filter": {
+        "all": "すべて",
+        "customer": "顧客",
+        "model": "モデル",
+        "component": "部品コード",
+        "search_customer": "顧客検索…",
+        "search_component": "部品コード検索…",
+        "search_model": "モデル検索…",
+        "result": "判定",
+        "date": "期間",
+        "mode_day": "日",
+        "mode_month": "月",
+        "mode_range": "範囲",
+        "from": "開始",
+        "to": "終了",
+        "reset": "リセット"
+      },
+      "spc": {
+        "title": "寸法SPC",
+        "label_component": "部品コード",
+        "label_dimension": "測定項目",
+        "spec_label": "規格:",
+        "spec_usl": "USL",
+        "spec_nominal": "Nominal",
+        "spec_lsl": "LSL",
+        "stat_mean": "平均 (x̄)",
+        "stat_sd": "σ (標準偏差)",
+        "stat_cp": "Cp",
+        "stat_cpk": "Cpk",
+        "stat_cpk_hint": "≥ 1.33 合格 · ≥ 1.67 良好",
+        "histogram_title": "分布ヒストグラム",
+        "xbar_title": "測定値の推移",
+        "cpk_title": "Cpk 時系列",
+        "n_samples": "N = {{n}} サンプル",
+        "n_lots": "{{n}} ロット",
+        "multi_lot_empty": "管理図には範囲内で2ロット以上が必要です — 「全期間」をお試しください",
+        "back_to_phieu": "測定票を見る",
+        "no_components": "選択できる部品がありません",
+        "no_numeric_dims": "この部品には数値（公差付き）測定項目がありません",
+        "no_spc_data": "この測定項目のSPCデータがまだありません",
+        "empty": "SPCチャートはバックエンドの統計データ提供後に表示されます（準備中）"
+      },
+      "feed": {
+        "title": "最新測定",
+        "subtitle": "— サンプルごと、随時更新",
+        "filter_result": "結果",
+        "filter_customer": "顧客",
+        "filter_component": "部品コード",
+        "col_stt": "No.",
+        "col_time": "測定日",
+        "col_component": "部品コード",
+        "col_ncc": "顧客",
+        "col_item": "測定項目",
+        "col_value": "測定値",
+        "col_result": "結果",
+        "col_action": "操作",
+        "view_title": "この寸法を含む出荷検査票を開く",
+        "view_disabled": "検査票が未紐付け",
+        "spc_title": "この寸法のSPCチャートを表示",
+        "spc_disabled": "この項目のSPCチャートはありません",
+        "updated_at": "更新時刻",
+        "empty": "最近の測定データがありません"
+      }
+    },
+    "feed_hint": "測定結果をリアルタイムで追跡 — 随時更新"
+  },
+  "ipqc": {
+    "title": "IPQC",
+    "subtitle": "工程内検査",
+    "machine": {
+      "JAM": "JAM機",
+      "COIL": "コイル巻き機",
+      "WELD": "溶接機",
+      "PIN": "ピン圧着機",
+      "ASSY": "組立機",
+      "TAPE": "テープ巻き機",
+      "GRIND": "研削機"
+    },
+    "list": {
+      "col_date": "日付",
+      "col_shift": "シフト",
+      "col_sku": "図番",
+      "col_model": "モデル",
+      "col_machine_no": "機械番号",
+      "col_operator": "検査者",
+      "col_warn": "NG前",
+      "col_verdict": "判定",
+      "col_view": "詳細",
+      "loading": "読み込み中…",
+      "empty": "条件に一致する検査票がありません"
+    },
+    "filter": {
+      "sku": "図番",
+      "sku_all": "全コード",
+      "model_all": "全モデル",
+      "sku_search": "図番検索…",
+      "range": "期間",
+      "range_month": "今月",
+      "range_day": "日付指定",
+      "month": "月",
+      "date": "日付",
+      "result": "判定",
+      "result_all": "すべて",
+      "reset": "リセット"
+    },
+    "kpi": {
+      "plan": "計画",
+      "ok": "OK",
+      "ng": "NG",
+      "warn": "NG近接",
+      "drill_list": "この判定でリストを絞り込む",
+      "drill_all": "判定フィルタを解除して全ロットを表示"
+    },
+    "result": {
+      "ok": "OK",
+      "ng": "NG",
+      "warn": "NG近接"
+    },
+    "grind": {
+      "no": "No.",
+      "flat_before": "研削前 平面度",
+      "flat_after": "研削後 平面度",
+      "thick_before": "研削前 厚さ",
+      "thick_after": "研削後 厚さ",
+      "cut": "研削量",
+      "total": "合計",
+      "spec": "規格",
+      "tool": "測定器具",
+      "mark": "判定",
+      "not_measured": "未測定",
+      "f": {
+        "machine_no": "研削機No.",
+        "lot": "LOT",
+        "supplier": "サプライヤー",
+        "grind_time": "研削時間",
+        "run_time": "稼働時間",
+        "pressure1": "圧力1",
+        "pressure2": "圧力2",
+        "speed": "速度",
+        "drawing_ver": "図面Ver"
+      }
+    },
+    "phieu": {
+      "title": "検査表",
+      "export_excel": "Excel出力",
+      "verdict_ok": "判定: ✓ OK",
+      "verdict_ng": "判定: ✕ NG",
+      "col_stt": "No.",
+      "col_item": "検査項目",
+      "col_item_short": "項目",
+      "col_spec": "規格",
+      "col_tool": "測定工具",
+      "col_verdict": "判定",
+      "tooltip_chart": "クリックしてチャートを表示",
+      "footer_verdict": "評価",
+      "footer_chart": "チャート",
+      "chip_view": "↗ 表示",
+      "chip_near_ng": "△ NG近接",
+      "mgmt_code": "管理コード:",
+      "f": {
+        "machine_no": "機番",
+        "drawing": "図番",
+        "model": "モデル",
+        "prod_date": "製造日",
+        "prod_time": "製造時間",
+        "operator": "担当者",
+        "insp_date": "検査日",
+        "confirmed_by": "確認"
+      }
+    },
+    "spc": {
+      "title": "寸法チャート",
+      "spec_label": "規格:",
+      "spec_usl": "USL",
+      "spec_nominal": "Nominal",
+      "spec_lsl": "LSL",
+      "stat_mean": "平均 (x̄)",
+      "stat_sd": "σ",
+      "stat_cp": "Cp",
+      "stat_cpk": "Cpk",
+      "stat_cpk_hint": "≥1.33 合格 · ≥1.67 良好",
+      "hist_title": "分布ヒストグラム",
+      "xbar_title": "X̄ チャート",
+      "cpk_title": "Cpk 時系列",
+      "n_samples": "N = {{n}} サンプル",
+      "loading": "SPCデータ読み込み中…",
+      "no_sibling": "同一機種ロットのデータがありません。",
+      "no_readings": "測定点データがありません。",
+      "no_cpk": "Cpkトレンドデータがありません。",
+      "cpk_window_3m": "直近3ヶ月 · {{n}}ロット",
+      "threshold": "しきい値"
+    },
+    "chip": {
+      "ok": "OK",
+      "ng": "NG",
+      "view": "↗ 伝票"
+    },
+    "empty": "条件に一致する検査票がありません",
+    "heading": "IPQC 詳細"
+  },
+  "master": {
+    "customers": "顧客",
+    "suppliers": "サプライヤー",
+    "components": "部品コード",
+    "lines": "生産ライン",
+    "categories": "カテゴリー",
+    "defect_types": "不良タイプ",
+    "employees": "従業員"
+  },
+  "error": {
+    "auth": {
+      "invalid_credentials": "ユーザー名またはパスワードが正しくありません"
+    },
+    "validation": {
+      "failed": "入力データが無効です",
+      "version_conflict": "レコードは他のユーザーによって変更されました。再読み込みしてください。"
+    },
+    "duplicate": {
+      "code": "コードは既に存在します"
+    },
+    "system": {
+      "internal": "システムエラー"
+    }
+  },
+  "settings": {
+    "title": "システム設定",
+    "subtitle": "QCダッシュボードの警告しきい値・OQCデータソース・アカウントを設定します。",
+    "breadcrumb": "設定",
+    "back_dashboard": "ダッシュボード",
+    "saved": "保存しました",
+    "saved_at": "{{time}} に保存しました",
+    "save_error": "保存に失敗しました",
+    "group": {
+      "quality": "品質",
+      "account": "アカウント",
+      "permissions": "権限管理",
+      "master": "システムデータ"
+    },
+    "readonly": {
+      "hint": "閲覧権限のみ — この項目は編集できません。"
+    },
+    "roles": {
+      "section": "ロールと権限",
+      "help": "各ロールに与える権限をチェックしてください。サーバー側は即時反映されます。ログイン中の利用者の画面は再読み込み後に反映されます。",
+      "save": "権限を保存",
+      "adminFull": "全権限",
+      "warnAccountManage": "この権限を持つロールは管理者アカウントを作成できます。",
+      "col": {
+        "permission": "権限"
+      },
+      "group": {
+        "doisach": "対策書",
+        "note": "備考",
+        "settings": "設定"
+      }
+    },
+    "accounts": {
+      "section": "権限管理",
+      "addAccount": "+ アカウント追加",
+      "col": {
+        "name": "氏名",
+        "login": "ログイン",
+        "role": "権限",
+        "status": "状態",
+        "actions": "",
+        "username": "ユーザー名",
+        "email": "メール"
+      },
+      "role": {
+        "admin": "管理者",
+        "qc_manager": "QC マネージャー",
+        "operator": "QC オペレーター",
+        "viewer": "閲覧"
+      },
+      "status": {
+        "active": "有効",
+        "inactive": "ロック"
+      },
+      "action": {
+        "lock": "ロック",
+        "unlock": "解除",
+        "delete": "削除",
+        "resetPassword": "PW変更"
+      },
+      "self": "自分のアカウント",
+      "deleteModal": {
+        "title": "アカウントを削除しますか？",
+        "body": "アカウント「{{name}}」を完全に削除します。ログインできなくなります。",
+        "thisAccount": "このアカウント",
+        "cancel": "キャンセル",
+        "confirm": "削除"
+      },
+      "create": {
+        "title": "アカウント追加",
+        "username": "ユーザー名",
+        "fullName": "氏名",
+        "email": "メール",
+        "role": "権限",
+        "password": "パスワード",
+        "submit": "作成",
+        "cancel": "キャンセル"
+      },
+      "validation": {
+        "usernameRequired": "ユーザー名を入力",
+        "fullNameRequired": "氏名を入力",
+        "emailInvalid": "メールが不正です",
+        "passwordMin": "パスワードは6文字以上"
+      },
+      "reset": {
+        "title": "パスワード変更",
+        "subtitle": "アカウント「{{name}}」に新しいパスワードを設定します。",
+        "password": "新しいパスワード",
+        "confirm": "パスワード（確認）",
+        "mismatch": "確認用パスワードが一致しません",
+        "cancel": "キャンセル",
+        "submit": "パスワードを保存"
+      }
+    },
+    "suppliers": {
+      "section": "仕入先管理",
+      "add": "＋ 仕入先を追加",
+      "searchPlaceholder": "コードまたは名称で検索",
+      "empty": "仕入先がありません",
+      "fields": {
+        "code": "仕入先コード",
+        "name": "仕入先名",
+        "nameOther": "別名"
+      },
+      "modal": {
+        "createTitle": "仕入先を追加",
+        "editTitle": "仕入先を編集"
+      }
+    },
+    "customers": {
+      "section": "顧客管理",
+      "add": "＋ 顧客を追加",
+      "searchPlaceholder": "コードまたは名称で検索",
+      "empty": "顧客がありません",
+      "fields": {
+        "code": "顧客コード",
+        "name": "顧客名",
+        "nameOther": "別名"
+      },
+      "modal": {
+        "createTitle": "顧客を追加",
+        "editTitle": "顧客を編集"
+      }
+    },
+    "oqcProducts": {
+      "section": "OQCコード管理",
+      "add": "＋ OQCコードを追加",
+      "searchPlaceholder": "部品コード / 客先コード / 名称で検索",
+      "empty": "OQCコードがありません",
+      "fields": {
+        "componentName": "部品名",
+        "componentCode": "部品コード",
+        "customerPartCode": "客先コード",
+        "model": "モデル",
+        "customer": "顧客"
+      },
+      "modal": {
+        "createTitle": "OQCコードを追加",
+        "editTitle": "OQCコードを編集"
+      },
+      "error": {
+        "required": "必須です",
+        "atLeastOneCode": "部品コードまたは客先コードが必要です",
+        "customerRequired": "顧客を選択してください"
+      }
+    },
+    "iqcComponents": {
+      "section": "部品コード管理",
+      "add": "＋ 部品コード追加",
+      "searchPlaceholder": "コード / 部品名で検索",
+      "empty": "部品コードがありません",
+      "noResults": "情報がありません",
+      "supplierFilter": "仕入先を検索…",
+      "allNcc": "すべて",
+      "noSuppliers": "仕入先なし",
+      "fields": {
+        "name": "部品名",
+        "code": "部品コード",
+        "suppliers": "仕入先"
+      },
+      "modal": {
+        "createTitle": "部品コード追加",
+        "editTitle": "部品コード編集"
+      },
+      "error": {
+        "required": "必須",
+        "supplierRequired": "仕入先を1つ以上選択"
+      }
+    },
+    "ipqcCodes": {
+      "section": "IPQCコード管理",
+      "add": "コード追加",
+      "allMachines": "全ての設備",
+      "machineFilter": "設備で絞り込み",
+      "searchPlaceholder": "コード・名称・モデル・ボビンで検索…",
+      "empty": "IPQCコードがありません。",
+      "noResults": "該当するコードがありません。",
+      "bobinHelp": "PIN設備で1つのピン図番が複数モデルに使われる場合のみ入力：（ピン図番, ボビン）の組で1モデル。空欄＝全ボビンに適用。",
+      "fields": {
+        "code": "コード",
+        "name": "名称",
+        "model": "モデル",
+        "bobin": "ボビン図番",
+        "machine": "設備"
+      },
+      "modal": {
+        "createTitle": "IPQCコード追加",
+        "editTitle": "IPQCコード編集"
+      },
+      "error": {
+        "required": "必須",
+        "machineRequired": "設備を選択",
+        "modelRequired": "ボビン図番を入力した場合はモデルも入力してください"
+      }
+    },
+    "nav": {
+      "targets": "目標",
+      "alerts": "警告",
+      "password": "パスワード変更",
+      "logout": "ログアウト",
+      "roles": "ロールと権限",
+      "accounts": "権限管理",
+      "dkmt": "環境基準",
+      "suppliers": "仕入先管理",
+      "customers": "顧客管理",
+      "oqcProducts": "OQCコード",
+      "iqcComponents": "IQCコード",
+      "ipqcCodes": "IPQCコード",
+      "ph": "PHしきい値",
+      "mold": "金型表示",
+      "ipqc": "IPQC表示"
+    },
+    "dkmt": {
+      "section": "エリア・季節別の環境基準",
+      "help": "各エリアの温湿度アラート基準（寒候期 10〜2月 / 暑候期 3〜9月）。空欄 = その側に制限なし（例「29°C 未満」: T-min 空欄, T-max = 29）。",
+      "cold": "寒候期 (10〜2月)",
+      "hot": "暑候期 (3〜9月)",
+      "tmin": "T 最小 °C",
+      "tmax": "T 最大 °C",
+      "hmin": "H 最小 %",
+      "hmax": "H 最大 %",
+      "save": "基準を保存"
+    },
+    "targets": {
+      "section": "目標",
+      "claim": {
+        "label": "顧客クレーム",
+        "help": "項目ごとの年間目標。",
+        "claim": "CLAIM",
+        "qualityInfo": "品質情報",
+        "cooperation": "協力対応"
+      },
+      "unit": {
+        "casesPerYear": "件/年"
+      },
+      "btcl": {
+        "label": "BTCL",
+        "help": "月内に許容される最大不良率。",
+        "field": "不良率"
+      },
+      "iqc": {
+        "label": "IQC",
+        "help": "入庫の目標達成率。",
+        "field": "OK率"
+      },
+      "oqc": {
+        "label": "OQC",
+        "help": "出荷の目標達成率。",
+        "field": "OK率"
+      },
+      "ipqc": {
+        "label": "IPQC",
+        "help": "工程内検査の進捗。",
+        "field": "目標"
+      },
+      "validation": {
+        "required": "必須入力",
+        "number": "数値を入力してください",
+        "integer": "0以上の整数",
+        "decimals": "小数点以下2桁まで",
+        "range": "0〜100の範囲"
+      },
+      "save": "目標を保存"
+    },
+    "alerts": {
+      "section": "警告",
+      "master": {
+        "label": "NG検出時にメール送信",
+        "help": "オフにすると、NGメールは一切送信されません。"
+      },
+      "list": {
+        "label": "NGメール受信者リスト",
+        "help": "各担当者の受信可否をチェックで切り替えます。"
+      },
+      "addStaff": "+ 担当者を追加",
+      "col": {
+        "name": "氏名",
+        "email": "メール",
+        "department": "部署",
+        "receiveNg": "NGメール受信"
+      },
+      "delete": "削除",
+      "deleteModal": {
+        "title": "担当者を削除しますか？",
+        "body": "「{{name}}」をNGメール受信リストから外します。「警告を保存」で適用されます。",
+        "thisPerson": "この担当者",
+        "cancel": "キャンセル",
+        "confirm": "削除"
+      },
+      "save": "警告を保存",
+      "placeholder": {
+        "name": "氏名",
+        "email": "email@sinfonia.vn",
+        "department": "部署"
+      }
+    },
+    "password": {
+      "section": "パスワード変更",
+      "intro": "ログイン中のアカウントのパスワードを変更します。",
+      "currentAccount": "現在のアカウント",
+      "currentAccountHelp": "ログイン中のメール。",
+      "old": "現在のパスワード",
+      "oldHelp": "確認のため必須です。",
+      "new": "新しいパスワード",
+      "newHelp": "6文字以上。",
+      "confirm": "新しいパスワード（確認）",
+      "confirmHelp": "確認のため再入力してください。",
+      "submit": "パスワード変更",
+      "err": {
+        "oldRequired": "現在のパスワードを入力してください",
+        "minLen": "新しいパスワードは6文字以上必要です",
+        "mismatch": "新しいパスワードが一致しません",
+        "failed": "パスワード変更に失敗しました"
+      },
+      "ok": "パスワードを変更しました"
+    },
+    "logout": {
+      "section": "ログアウト",
+      "currentLabel": "ログイン中のアカウント",
+      "help": "ログアウトすると、この端末の現在のセッションが終了します。",
+      "button": "ログアウト",
+      "modal": {
+        "title": "ログアウトしますか？",
+        "body": "ダッシュボードへ再度アクセスするにはログインが必要です。未保存の設定変更は失われます。",
+        "cancel": "キャンセル",
+        "confirm": "ログアウト"
+      }
+    },
+    "ph": {
+      "section": "排水PHしきい値",
+      "help": "各系統の正常PH範囲。範囲外の値はメイン画面で赤表示になり、「(5-9PH)」のラベルもここの設定に追従します。",
+      "stp": "STP系",
+      "wwtp": "WWTP系",
+      "save": "PHしきい値を保存",
+      "error": {
+        "scale": "PH値は0〜14の範囲で入力してください。",
+        "range": "下限は上限以下である必要があります。"
+      }
+    },
+    "mold": {
+      "section": "金型寿命タイルの表示",
+      "help": "メイン画面の金型寿命タイルには6件しか表示できません。どのグループを先頭にするかを選びます。各グループ内は摩耗率の高い順のままです。",
+      "priority": {
+        "warn": "警告金型を優先",
+        "warnHelp": "警告（△）→ 寿命切れ → OK。既定値：寿命が近い金型が最優先。",
+        "ok": "OK金型を優先",
+        "okHelp": "OK → 警告（△）→ 寿命切れ。"
+      },
+      "save": "金型表示を保存",
+      "expiredCard": "「寿命切れ」カードを表示",
+      "expiredCardHelp": "オフにすると金型寿命タイルはOKと△の2つのカードのみになります。下の金型一覧には寿命切れの金型がそのまま表示されます。"
+    },
+    "ipqcDisplay": {
+      "section": "IPQC表示",
+      "help": "メイン画面のIPQCタイルとIPQC一覧画面に適用されます。詳細シート、SPC、Excel、NGメールは変わりません。",
+      "showNg": "NG数を表示",
+      "showNgHelp": "オフにすると、NGカードを非表示にし、NG数をOKに加算し、NGロットをOKとして表示し、判定フィルターからNGを外します。",
+      "save": "IPQC表示を保存"
+    }
+  }
+}

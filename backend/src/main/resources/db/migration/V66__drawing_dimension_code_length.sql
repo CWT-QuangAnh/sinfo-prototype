@@ -1,0 +1,11 @@
+-- Widen drawing_dimensions.dimension_code so an OQC group-qualified key fits.
+--
+-- OQC identifies a dimension by "group#name" (OqcDimensionKey) because the same item name recurs
+-- across groups with different specs ("Vị trí" = 10.6±0.2 under "Phần cắt D", 22.34+0.3/-0.2 under
+-- "Chống xoay"). Its parts come from oqc_lot_items: group_name VARCHAR(120) + '#' + item_name
+-- VARCHAR(200) = 321 chars worst case, well past the original VARCHAR(50) — an overflow aborts the
+-- whole file's ingest, losing every lot in it.
+--
+-- Widening only: no key, constraint or index changes, and every existing value stays valid. IQC
+-- writes short codes ("18±0.4") and is unaffected.
+ALTER TABLE drawing_dimensions ALTER COLUMN dimension_code TYPE VARCHAR(400);

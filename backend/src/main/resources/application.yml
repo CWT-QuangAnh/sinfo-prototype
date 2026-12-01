@@ -1,0 +1,210 @@
+spring:
+  application:
+    name: smtv-qc-dashboard
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc.time_zone: UTC
+        format_sql: false
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    locations: classpath:db/migration
+  mail:
+    host: ${SMTP_HOST:localhost}
+    port: ${SMTP_PORT:1025}
+    username: ${SMTP_USER:}
+    password: ${SMTP_PASSWORD:}
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    time-zone: UTC
+  messages:
+    basename: i18n/messages
+    encoding: UTF-8
+    fallback-to-system-locale: false
+  servlet:
+    multipart:
+      max-file-size: 55MB
+      max-request-size: 220MB
+
+server:
+  port: 8080
+  error:
+    include-message: never
+    include-binding-errors: never
+    include-stacktrace: never
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: when-authorized
+  health:
+    # NG-alert mail is a separate concern (smtv.mail.provider). With provider=graph the default
+    # SMTP JavaMailSender is unused, so its auto-probe would report a false DOWN — disable it so
+    # /actuator/health reflects real liveness (DB, disk) not the optional mail transport.
+    mail:
+      enabled: false
+
+# API docs are off by default; the dev profile re-enables them (see application-dev.yml).
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+smtv:
+  jwt:
+    secret: ${JWT_SECRET:dev-only-secret-replace-in-prod-with-256-bit-value-aaaaaaaa}
+    access-expire-seconds: 28800
+    refresh-expire-days: 30
+    # Grace window in which a just-rotated refresh token may be replayed without tripping the
+    # theft response — covers benign multi-tab / reload races that share one cookie jar.
+    refresh-grace-seconds: ${REFRESH_GRACE_SECONDS:10}
+  auth:
+    max-failed-attempts: 5
+    lockout-minutes: 15
+    # Refresh cookie is Secure by default; the dev/test profiles override to false for plain HTTP.
+    cookie-secure: ${COOKIE_SECURE:true}
+  i18n:
+    default-locale: vi
+    supported-locales: vi,ja
+  iqc:
+    arrival:
+      # Skip arrival files whose month is before this (pre-July-2026 files are old-format).
+      # Blank ingests all months. Applies to all profiles including dev fixtures.
+      min-month: ${SMTV_IQC_ARRIVAL_MIN_MONTH:2026-01}
+  oqc:
+    meas:
+      # Skip OQC measurement files whose inspection month is before this — the OneDrive OQC share
+      # holds years of history and a delta-cursor reset re-sweeps all of it. Cutoff is INCLUSIVE
+      # of its month; blank ingests every month. Applies to all profiles including dev fixtures.
+      min-month: ${SMTV_OQC_MEAS_MIN_MONTH:2026-01}
+  attachments:
+    storage-dir: ${SMTV_ATTACHMENTS_DIR:./var/attachments}
+  graph:
+    # Shared Microsoft Graph auth for BOTH NG-alert mail (smtv.mail.provider=graph) and OneDrive ETL.
+    # auth-mode = "app-only" (client-credentials; needs client-secret + admin-consented app permissions
+    # Mail.Send / Files.Read.All) or "password" (ROPC: one M365 user account reads its OneDrive AND
+    # sends mail as itself; needs an MFA-exempt account + "Allow public client flows" on the app reg).
+    auth-mode: ${SMTV_GRAPH_AUTH_MODE:app-only}
+    tenant-id: ${SMTV_GRAPH_TENANT_ID:}
+    client-id: ${SMTV_GRAPH_CLIENT_ID:}
+    client-secret: ${SMTV_GRAPH_CLIENT_SECRET:}   # app-only only
+    username: ${SMTV_GRAPH_USERNAME:}             # password only (the sending/owning mailbox)
+    password: ${SMTV_GRAPH_PASSWORD:}             # password only
+  mail:
+    # Transport for NG alert mail: "smtp" (default — MailHog/GreenMail in dev/test, any SMTP relay
+    # in prod) or "graph" (Microsoft 365 via Graph sendMail). Use "graph" for a company Outlook/M365
+    # mailbox: M365 disables SMTP basic auth by default, so SMTP often won't work.
+    # Graph credentials (tenant/client/secret or username/password) now live under smtv.graph.*.
+    provider: ${MAIL_PROVIDER:smtp}
+  alert:
+    # Sender mailbox. With provider=graph this MUST be a real M365 mailbox the app holds Mail.Send for.
+    from-address: ${ALERT_MAIL_FROM:qc-noreply@smtv.local}
+  dkmt:
+    # Block 08 ĐKMT thresholds — drive the footer range labels and per-area alert flag.
+    temp-min: ${DKMT_TEMP_MIN:20}
+    temp-max: ${DKMT_TEMP_MAX:26}
+    humidity-min: ${DKMT_HUMIDITY_MIN:45}
+    humidity-max: ${DKMT_HUMIDITY_MAX:60}
+    kiza:
+      enabled: ${KIZA_POLLING_ENABLED:false}
+      base-url: ${KIZA_BASE_URL:}
+      username: ${KIZA_USERNAME:}
+      password: ${KIZA_PASSWORD:}
+      poll-interval-seconds: ${KIZA_POLL_INTERVAL_SECONDS:300}
+      lookback-seconds: ${KIZA_LOOKBACK_SECONDS:3600}
+      # 8 areas — one entry per Kiza device. factory/floor group the wall tile; code is the stable id.
+      # name = short fallback label; the tile renders the bilingual abbreviation from frontend i18n
+      # (wall.env.area.<code>).
+      # devices:
+      #   - { device-id: "${KIZA_DEV_1}", name: "PB mài", code: "NM1-T1-PBM", factory: "NM1", floor: "T1", order: 1, mqtt-key: "sensor 1" }
+      #   - ... (see application-prod.yml for all 8, incl. mqtt-key — the MQTT payload key)
+      devices: []
+    mqtt:
+      # Broker MQTT nhúng — KIZA push telemetry ĐKMT vào đây (thay cho việc mình poll HTTP API của họ).
+      # Giai đoạn 1: chỉ log topic+payload thô ra logs/mqtt-ingest.log để xem định dạng thật.
+      # Mặc định TẮT — bật ở prod qua backend/.env. Chỉ dùng trong mạng nội bộ (không TLS).
+      enabled:  ${DKMT_MQTT_ENABLED:false}
+      host:     ${DKMT_MQTT_HOST:0.0.0.0}
+      port:     ${DKMT_MQTT_PORT:1883}
+      username: ${DKMT_MQTT_USERNAME:}
+      password: ${DKMT_MQTT_PASSWORD:}
+      # Topic DUY NHẤT được phép ghi xuống dkmt_area/dkmt_condensation (ingest) — mọi topic khác
+      # (status, retained message, Last-Will…) vẫn được LOG nguyên văn để chẩn đoán nhưng không
+      # được phép đè phán định Ngưng tụ hay số đo chỉ vì tình cờ đúng hình dạng JSON.
+      topic:    ${DKMT_MQTT_TOPIC:smtv/dkmt}
+  # Optional roster pre-seed: creates/updates supplier (NCC) + customer master rows BEFORE ETL
+  # polling starts, so ingested sheet cells link to properly-named rows. Upsert is by `code`;
+  # `name-ja` is optional (display-only, and also matched on ingest for Japanese-labelled cells).
+  # Leave the lists empty to disable seeding without turning the feature off.
+  master-seed:
+    enabled: false
+    suppliers:
+    customers:
+  etl:
+    polling-enabled: ${ETL_POLLING_ENABLED:true}
+    # Fast cadence — IQC/OQC/IPQC measurement sources (data arrives continuously).
+    poll-interval-seconds: ${ETL_POLL_INTERVAL_SECONDS:60}
+    # Slow cadence — reference sources (Mold + Claim/BTCL customer-ncc) which change rarely.
+    slow-poll-interval-seconds: ${ETL_SLOW_POLL_INTERVAL_SECONDS:300}
+    # Clock-skew tolerance (seconds) for the LOCAL incremental-poll watermark: a file modified within
+    # this margin of the last poll still gets a full change-check rather than being fast-skipped.
+    local-watermark-skew-seconds: ${ETL_LOCAL_WATERMARK_SKEW_SECONDS:120}
+    local-folder: ${ETL_LOCAL_FOLDER:./etl-inbox}
+    onedrive:
+      # Graph auth (tenant/client/secret or username/password) now lives under smtv.graph.*.
+      drive-id: ${SMTV_OD_DRIVE_ID:}
+    sources:
+      # OneDrive lists recursively, so both sources root at the OQC folder and span every year folder.
+      # Files are split by BRANCH (dirInclude), not by filename — each branch matches a folder segment:
+      #   plan        = ".../KẾ HOẠCH SẢN XUẤT/Năm <y>/<file>.xlsx"
+      #   measurement = ".../DATA OQC/<Model>/data xh/<Năm>/tháng <n>/<file>.xlsx" (dirInclude is case-insensitive)
+      # fileInclude pins the plan file to the monthly name "...Kế hoạch sản xuất tháng MM[.YYYY].xls[xm]"
+      # so a draft/"- Copy" workbook can't slip past the glob and (with per-file sync) duplicate a month.
+      # The ".YYYY" is OPTIONAL: on 2026-07-21 the factory renamed the live workbook to
+      # "KẾ HOẠCH SẢN XUẤT THÁNG 7.xlsx" (no year) and the year-mandatory pattern silently stopped
+      # matching it — the poll reported scanned=0 for days while the plan data went stale. The year
+      # folder already scopes the file, and "- Copy"/draft names still fail the whole-string match.
+      oqc-arrival: { provider: ONEDRIVE, folder: "${SMTV_OD_OQC_FOLDER:OQC}", glob: "*.xls[xm]", dirInclude: ['.*KẾ HOẠCH SẢN XUẤT.*'], fileInclude: '.*Kế hoạch sản xuất tháng\s*\d{1,2}(\.\d{4})?\.xls[xm]' }
+      oqc-meas:    { provider: ONEDRIVE, folder: "${SMTV_OD_OQC_FOLDER:OQC}", glob: "*.xls*", dirInclude: ['.*DATA OQC.*', '.*DATA XUẤT HÀNG.*'] }
+      # arrival = monthly "LỊCH HÀNG VỀ THÁNG MM.YYYY.xlsx"; root at the share so all year folders recurse
+      iqc-arrival: { provider: LOCAL, folder: "${SMTV_IQC_ARRIVAL_FOLDER:\\\\fileserver\\5.PUR\\1.QC-PUR-PC\\KET QUA KIEM TRA THANG}", glob: "LỊCH HÀNG VỀ THÁNG*xls[xm]" }
+      # measurement = per-part .xls[xm] nested: 3. KẾT QUẢ KIỂM TRA NHẬP KHO NĂM <năm> \ 1. DATA NHẬP KHO OK
+      #   \ <STT>.<NCC> \ … \ THÁNG n \ <ngày> \ <mã>.xlsm  (branch names confirmed against the smtvn_common share).
+      # Root at "22. Kiểm tra đầu vào" to span years; dirInclude requires ALL of: the year-archive branch
+      # (KẾT QUẢ KIỂM TRA NHẬP KHO NĂM), the DATA NHẬP KHO OK branch, and a THÁNG n folder → drops FILE GỐC,
+      # the initial-eval branch, and the ĐO QV/PP/ASURLINK/CÔNG ĐOẠN sibling branches. Anchoring to the
+      # year-archive ancestor also excludes stray DATA NHẬP KHO OK / THÁNG n copies under other top folders.
+      iqc-meas:    { provider: LOCAL, folder: "${SMTV_IQC_MEAS_FOLDER:\\\\fileserver\\QC\\22. Kiểm tra đầu vào}", glob: "*.xls[xm]", dirInclude: ['.*KẾT QUẢ KIỂM TRA NHẬP KHO NĂM.*', '.*DATA NHẬP KHO OK.*', '^tháng\s*\d{1,2}$'] }
+      # initial-eval (新規部品検査成績書) = per-NCC <mã>.xls[xm] under the "2. DỮ LIỆU ĐÁNH GIÁ BAN ĐẦU" branch,
+      # nested … / 3. KẾT QUẢ KIỂM TRA NHẬP KHO NĂM <năm> / 2. DỮ LIỆU ĐÁNH GIÁ BAN ĐẦU / <NCC> / <mã>.xls[xm].
+      # Shares the "22. Kiểm tra đầu vào" walk with iqc-meas/ph/ipqc; dirInclude scopes to the eval branch
+      # (the sibling "1. KẾT QUẢ KIỂM TRA NHẬP KHO"/PH branches lack this segment, so they are excluded;
+      # and iqc-meas additionally requires a "tháng n" segment this branch never has → no overlap).
+      iqc-initial-eval: { provider: LOCAL, folder: "${SMTV_IQC_INITIAL_EVAL_FOLDER:\\\\fileserver\\QC\\22. Kiểm tra đầu vào}", glob: "*.xls[xm]", dirInclude: ['.*KẾT QUẢ KIỂM TRA NHẬP KHO NĂM.*', '.*DỮ LIỆU SẢN PHẨM ĐẦU.*'] }
+      # plan workbook now lives under "22. Kiểm tra đầu vào/13. KẾT QUẢ ĐO CÔNG ĐOẠN TRƯỚC <năm>/"
+      ipqc-plan:   { provider: LOCAL, folder: "${SMTV_IPQC_FOLDER:\\\\fileserver\\QC\\22. Kiểm tra đầu vào}", glob: "Kế hoạch kiểm tra công đoạn*xls[xm]" }
+      # result files: 13. KẾT QUẢ ĐO CÔNG ĐOẠN TRƯỚC <năm>/<máy>/<n.THÁNG m>/<day.month>/<mã>.xlsx
+      # Root spans year folders; dirInclude requires the year folder AND a THÁNG folder → drops FILE GỐC,
+      # the plan workbook, ĐỐI SÁCH, and the IQC KẾT QUẢ KIỂM TRA NHẬP KHO branch. Segment full-match (matches()).
+      ipqc-result: { provider: LOCAL, folder: "${SMTV_IPQC_RESULT_FOLDER:\\\\fileserver\\QC\\22. Kiểm tra đầu vào}", glob: "*.{xls,xlsx,xlsm}", dirInclude: ['.*KẾT QUẢ ĐO CÔNG ĐOẠN TRƯỚC\s*\d{4}.*', '.*MÁY.*', '\d+\.\s*tháng\s*\d{1,2}'] }
+      mold:        { provider: LOCAL, folder: "${SMTV_MOLD_FOLDER:\\\\fileserver\\QC\\MOLD}", glob: "THEO DÕI TUỔI THỌ KHUÔN*xls[xm]" }
+      # claim + btcl read the SAME workbook → ONE source, fetched once, both parsers run (key 'customer-ncc')
+      # Root spans per-year folders named "Năm <yyyy>" (e.g. "Năm 2026"); dirInclude requires the file to
+      # sit inside one of those, so a stray same-named copy elsewhere under the root is ignored.
+      customer-ncc: { provider: LOCAL, folder: "${SMTV_CLAIM_FOLDER:\\\\fileserver\\QC\\CLAIM}", glob: "Thông tin khách hàng và NCC.xls[xm]", dirInclude: ['^Năm\s*\d{4}$'] }
+      # PH measurement workbooks — LOCAL fileserver (NOT OneDrive); reference/slow tier (key 'ph' ∉ iqc/oqc/ipqc).
+      # Same "22. Kiểm tra đầu vào" share as iqc/ipqc → shares the single directory walk. Real tree:
+      #   22. Kiểm tra đầu vào/…/3. KẾT QUẢ ĐO PH/Năm <y>/Tháng <m>/PH<yyyymmdd>.xlsx   (e.g. PH20260604.xlsx)
+      # glob matches the PH<date> workbook by its "PH" prefix (the file name has NO Vietnamese branch text);
+      # dirInclude scopes to the "KẾT QUẢ ĐO PH" branch so stray PH-named files elsewhere are ignored.
+      ph:          { provider: LOCAL, folder: "${SMTV_PH_FOLDER:\\\\fileserver\\QC\\22. Kiểm tra đầu vào}", glob: "PH*.xls[xm]", dirInclude: ['.*KẾT QUẢ ĐO PH.*'] }

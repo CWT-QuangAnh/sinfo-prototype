@@ -1,0 +1,21 @@
+node_modules
+dist
+.env
+.env.local
+*.log
+.DS_Store
+coverage
+playwright-report
+test-results
+.playwright-mcp
+tests/e2e/__screenshots__
+
+# TS build output (noEmit set, but guard against stray emits)
+*.tsbuildinfo
+src/**/*.js
+src/**/*.d.ts
+!src/vite-env.d.ts
+# Single-source design tokens are authored as plain ESM (see tokens.js), not build output.
+!src/styles/tokens.js
+!src/styles/tokens.d.ts
+vite.config.d.ts
