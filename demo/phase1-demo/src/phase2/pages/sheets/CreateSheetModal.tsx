@@ -11,6 +11,7 @@ import { readNccFile, NccReadError, type NccReadResult } from '../../excel/nccRe
 import type { InspType, NccData } from '../../types';
 import { useTr } from '../../i18n';
 import { Req, TypeChip, fmtDate, partnerLabel, toast } from '../../components/bits';
+import LotHistoryModal from './LotHistoryModal';
 import { activeCavsOf, moldFor, moldRatio, pct, projectRatio, shotsFor, useMolds } from '../../molds';
 import { cavLabel, cavRangeLabel, moldStatusOf } from '../../data/moldSeed';
 import { MoldRatioChip } from '../measure/CavPanel';
@@ -50,6 +51,19 @@ export default function CreateSheetModal({ onClose }: { onClose: () => void }) {
   );
   const qtyNum = Number(qty) || 0;
   const sug = product && qtyNum > 0 ? suggestSampling(product, qtyNum, aql) : null;
+  // Mức kiểm và vị trí lô trong chuỗi không phụ thuộc cỡ lô → hiện ngay khi chọn mã (số mẫu mới cần số lượng lô).
+  const aqlState = useMemo(() => (product ? suggestSampling(product, 1, aql)?.state ?? null : null), [product, aql]);
+  const [historyOpen, setHistoryOpen] = useState(false);
+  // Vị trí của lô này trong chuỗi lô đạt liên tiếp của mức hiện tại (vd lô thứ 7 / 10 để lên Nới lỏng).
+  const lotPos = aqlState
+    ? (() => {
+        const sev = aqlState.next;
+        const need = sev === 'tightened' ? aql.tightenedToNormal : sev === 'normal' ? aql.normalToReduced : aql.reducedToExempt;
+        const toLabel: [string, string] =
+          sev === 'tightened' ? SEVERITY_LABEL.normal : sev === 'normal' ? SEVERITY_LABEL.reduced : ['đánh giá miễn kiểm', '免除評価'];
+        return { index: Math.min(aqlState.streak + 1, need), need, toLabel, exempt: aqlState.exemptReady };
+      })()
+    : null;
   const defaultSamples = sug ? sug.plan.dimension : (product?.defaultSamples ?? 5);
   // IQC: 2 số mẫu theo bảng SMTV (kích thước / ngoại quan); phiếu ghi số lớn hơn làm "số lần kiểm tra".
   const split = type === 'IQC';
@@ -105,7 +119,7 @@ export default function CreateSheetModal({ onClose }: { onClose: () => void }) {
       sampleCount,
       dimCount: split ? dimCount : undefined,
       visualCount: split && hasVisual ? visualCount : undefined,
-      aqlLevel: sug?.state.next,
+      aqlLevel: aqlState?.next,
       assignee,
       note: note.trim(),
       ncc: nccData,
@@ -157,7 +171,7 @@ export default function CreateSheetModal({ onClose }: { onClose: () => void }) {
           <div className="field">
             <span>
               {tr('Số mẫu', 'サンプル数')}<Req />
-              {sug && <> · <span style={{ color: 'var(--accent)' }}>AQL SMTV: {tr(...SEVERITY_LABEL[sug.state.next])}</span></>}
+              {aqlState && <> · <span style={{ color: 'var(--accent)' }}>AQL SMTV: {tr(...SEVERITY_LABEL[aqlState.next])}</span></>}
             </span>
             <div className="grid grid-cols-2 gap-2">
               <label className="field">
@@ -172,7 +186,16 @@ export default function CreateSheetModal({ onClose }: { onClose: () => void }) {
             <span className="hint">
               {tr('Số lần kiểm tra ghi trên phiếu', '検査票に記録する検査数')}: <b className="numeric" style={{ color: 'var(--accent)' }}>{sampleCount}</b>
               {hasVisual && ` (${tr('số lớn hơn của ngoại quan / kích thước', '外観 / 寸法の大きい方')})`}
-              {sug && <><br />{tr(`Bảng SMTV, Đạt 0 · Trả 1. Mức kiểm theo ${sug.state.steps.length} lô nhập gần nhất ở Dashboard.`, `SMTV 表 Ac0 Re1。Dashboard の直近 ${sug.state.steps.length} ロットから判定。`)}</>}
+              {lotPos && (
+                <>
+                  <br />
+                  <button type="button" className="link" style={{ textAlign: 'left' }} onClick={() => setHistoryOpen(true)} title={tr('Xem lịch sử lô', 'ロット履歴を表示')}>
+                    {lotPos.exempt
+                      ? tr(`Đủ ${lotPos.need} lô đạt liên tiếp ở mức Nới lỏng → đủ ĐK đánh giá miễn kiểm`, `緩和で連続合格 ${lotPos.need} → 免除評価可`)
+                      : tr(`Lô thứ ${lotPos.index} / ${lotPos.need} lô đạt liên tiếp để chuyển ${lotPos.toLabel[0]}`, `連続合格 ${lotPos.index} / ${lotPos.need} ロット目 → ${lotPos.toLabel[1]}`)}
+                  </button>
+                </>
+              )}
             </span>
           </div>
         ) : (
@@ -216,6 +239,8 @@ export default function CreateSheetModal({ onClose }: { onClose: () => void }) {
           </div>
         </div>
       )}
+
+      {historyOpen && aqlState && product && <LotHistoryModal code={product.code} state={aqlState} onClose={() => setHistoryOpen(false)} />}
 
       {type === 'IQC' && (
         <div className="card mt-4" style={{ marginBottom: 0 }}>
