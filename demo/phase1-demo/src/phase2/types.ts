@@ -82,6 +82,27 @@ export type SheetStatus = 'waiting' | 'measuring' | 'leader' | 'manager' | 'appr
 
 export type CellValue = number | 'OK' | 'NG' | null;
 
+/** Một lần đo của một ô (truy xuất giá trị đo, như TracePopover của c-QMS). */
+export interface CellReading {
+  value: CellValue;
+  by: string;
+  at: string;
+  source: 'device' | 'manual';
+  /** Tên thiết bị gửi số (thiết bị thật hoặc "F9 giả lập"). */
+  device?: string;
+  /** Lý do đo lại (lần đo thay cho lần trước). */
+  reason?: string;
+}
+
+/** Truy xuất của một ô: lần đo hiệu lực + các lần đo trước bị thay (mới nhất trước). */
+export interface CellTrace {
+  /** null = ô đang chờ đo lại (đã bấm "Đo lại ô này"). */
+  current: CellReading | null;
+  replaced: CellReading[];
+  /** Lý do đo lại, gắn vào lần đo kế tiếp của ô. */
+  pendingReason?: string;
+}
+
 /** Số đo NCC đọc từ file Excel (DIMENSION DATA) hoặc nhập tay: vị trí bản vẽ → các giá trị. */
 export interface NccData {
   fileName: string;
@@ -162,6 +183,8 @@ export interface P2Sheet {
   createdAt: string;
   completedAt?: string;
   values: Record<string, CellValue[]>;
+  /** Truy xuất từng ô (ai đo, lúc nào, nguồn, các lần đo trước). Ô dựng sẵn không có → suy từ phiếu. */
+  trace?: Record<string, (CellTrace | null)[]>;
   /** CAV của từng mẫu (dòng mẫu k, chung mọi hạng mục): mỗi mẫu là 1 sản phẩm của đúng 1 CAV. Chỉ mã có khuôn. */
   cavs?: (number | null)[];
   cavMissing?: CavMissing | null;

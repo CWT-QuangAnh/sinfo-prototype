@@ -7,6 +7,8 @@ import { useDeviceLink, useDeviceValues, useLinkStatus } from '../../deviceLink'
 import { toolMatchesType } from '../../devices';
 import { cavLabel } from '../../data/moldSeed';
 import { toast } from '../../components/bits';
+import { traceOf } from '../../store';
+import CellTracePopover from './CellTracePopover';
 
 export type CellPos = { item: number; sample: number };
 
@@ -21,7 +23,11 @@ interface Props {
   onActive: (pos: CellPos) => void;
   selectedItem: number;
   onSelectItem: (i: number) => void;
-  onSet: (item: P2Item, sample: number, v: CellValue, source: 'device' | 'manual') => void;
+  onSet: (item: P2Item, sample: number, v: CellValue, source: 'device' | 'manual', device?: string) => void;
+  /** Mở biểu đồ kiểm soát X̄ của hạng mục (Leader / Manager / Admin, như quyền xem phân tích của c-QMS). */
+  onCapability?: (item: P2Item) => void;
+  /** "Đo lại ô này" kèm lý do (chỉ khi phiếu đang đo và người dùng được đo). */
+  onRemeasure?: (item: P2Item, sample: number, reason: string) => void;
   onGuide?: (item: P2Item) => void;
   guideFor?: (item: P2Item) => boolean;
   /** Khuôn của phiếu (mã có khuôn): mỗi dòng mẫu chọn 1 CAV. */
@@ -30,12 +36,14 @@ interface Props {
 }
 
 /** Lưới đo: cột = hạng mục, dòng = mẫu. F9 = dụng cụ gửi số (trong spec), Shift+F9 = giá trị NG. */
-export default function MeasureGrid({ product, sheet, editable, active, onActive, selectedItem, onSelectItem, onSet, onGuide, guideFor, mold, onCav }: Props) {
+export default function MeasureGrid({ product, sheet, editable, active, onActive, selectedItem, onSelectItem, onSet, onGuide, guideFor, mold, onCav, onCapability, onRemeasure }: Props) {
   const tr = useTr();
   // Cột đo bằng loại thiết bị thật (VC = thước cặp) được gắn tên thiết bị + chấm trạng thái.
   const { device: linkDevice, linked } = useLinkStatus();
   const wrapRef = useRef<HTMLDivElement>(null);
   const [draft, setDraft] = useState<{ pos: CellPos; text: string } | null>(null);
+  // Ô đã có giá trị không sửa được (như c-QMS): bấm vào thì mở truy xuất; muốn đổi thì "Đo lại ô này" kèm lý do.
+  const [traceAt, setTraceAt] = useState<{ pos: CellPos; anchor: HTMLElement } | null>(null);
   const items = product.items;
   // Số dòng = số mẫu lớn nhất; hạng mục ít mẫu hơn (vd kích thước 13 / ngoại quan 50) có ô thừa bị khoá.
   const nOf = (i: number) => samplesFor(sheet, items[i]);
@@ -59,17 +67,21 @@ export default function MeasureGrid({ product, sheet, editable, active, onActive
     el?.querySelector<HTMLInputElement>('input')?.focus();
   };
 
+  /** Ô nhận số từ thiết bị / F9: ô đang chọn nếu còn trống, không thì ô trống đầu tiên. */
+  const target = (): CellPos | null =>
+    active && (sheet.values[items[active.item].key]?.[active.sample] ?? null) === null ? active : firstEmpty();
+
   // F9 / Shift+F9 — giả lập dụng cụ đo bấm gửi số vào ô đang chọn.
   useEffect(() => {
     if (!editable) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== 'F9') return;
       e.preventDefault();
-      const pos = active ?? firstEmpty();
+      const pos = target();
       if (!pos) return;
       const it = items[pos.item];
       const v = simulateValue(it, `${Date.now()}|${pos.item}|${pos.sample}`, e.shiftKey ? 'ng' : 'ok');
-      onSet(it, pos.sample, v, it.kind === 'measure' && it.tool ? 'device' : 'manual');
+      onSet(it, pos.sample, v, it.kind === 'measure' && it.tool ? 'device' : 'manual', tr('F9 (giả lập)', 'F9 (疑似)'));
       setDraft(null);
       go(next(pos));
     };
@@ -84,7 +96,7 @@ export default function MeasureGrid({ product, sheet, editable, active, onActive
   const gattAt = useRef(0);
   const deviceTyping = () => Date.now() - deviceAt.current < 400;
   const applyDeviceValue = (value: number, viaGatt: boolean) => {
-    const pos = active ?? firstEmpty();
+    const pos = target();
     if (!pos) return;
     const it = items[pos.item];
     if (it.kind !== 'measure') {
@@ -93,7 +105,7 @@ export default function MeasureGrid({ product, sheet, editable, active, onActive
     }
     deviceAt.current = Date.now();
     if (viaGatt) gattAt.current = Date.now();
-    onSet(it, pos.sample, value, 'device');
+    onSet(it, pos.sample, value, 'device', linkDevice?.name);
     setDraft(null);
     go(next(pos));
   };
@@ -191,6 +203,20 @@ export default function MeasureGrid({ product, sheet, editable, active, onActive
                       <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z" /><path d="M8 7h8M8 11h6" /></svg>
                     </button>
                   )}
+                  {onCapability && it.kind === 'measure' && (
+                    <button
+                      type="button"
+                      className="act-btn"
+                      style={{ width: 20, height: 20, borderRadius: 5 }}
+                      title={tr('Xem biểu đồ năng lực', '工程能力チャートを表示')}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        onCapability(it);
+                      }}
+                    >
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M3 3v18h18" /><path d="M7 15l4-4 3 3 5-6" /></svg>
+                    </button>
+                  )}
                 </div>
                 <div className="ih-name">{it.name}</div>
                 <div className="ih-tool" style={{ color: 'var(--accent)' }}>n = {nOf(i)}</div>
@@ -243,23 +269,39 @@ export default function MeasureGrid({ product, sheet, editable, active, onActive
                 const cls = `cell ${isActive ? 'active' : ''} ${verdict ? `v-${verdict}` : ''}`;
                 if (it.kind === 'confirm') {
                   return (
-                    <td key={it.key} className={cls} data-cell={`${i}-${k}`} onClick={() => { onActive({ item: i, sample: k }); onSelectItem(i); }}>
+                    <td
+                      key={it.key}
+                      className={cls}
+                      data-cell={`${i}-${k}`}
+                      style={v !== null ? { cursor: 'pointer' } : undefined}
+                      onClick={(e) => {
+                        onActive({ item: i, sample: k });
+                        onSelectItem(i);
+                        if (v !== null) setTraceAt({ pos: { item: i, sample: k }, anchor: e.currentTarget });
+                      }}
+                    >
                       <div className="confirm-btns">
-                        <button type="button" disabled={!editable} className={v === 'OK' ? 'on-ok' : ''} onClick={() => { onSet(it, k, v === 'OK' ? null : 'OK', 'manual'); }}>OK</button>
-                        <button type="button" disabled={!editable} className={v === 'NG' ? 'on-ng' : ''} onClick={() => { onSet(it, k, v === 'NG' ? null : 'NG', 'manual'); }}>NG</button>
+                        <button type="button" disabled={!editable || v !== null} className={v === 'OK' ? 'on-ok' : ''} onClick={() => onSet(it, k, 'OK', 'manual')}>OK</button>
+                        <button type="button" disabled={!editable || v !== null} className={v === 'NG' ? 'on-ng' : ''} onClick={() => onSet(it, k, 'NG', 'manual')}>NG</button>
                       </div>
                     </td>
                   );
                 }
                 const shown = draft && draft.pos.item === i && draft.pos.sample === k ? draft.text : v === null ? '' : String(v);
                 return (
-                  <td key={it.key} className={cls} data-cell={`${i}-${k}`}>
+                  <td
+                    key={it.key}
+                    className={cls}
+                    data-cell={`${i}-${k}`}
+                    onClick={(e) => v !== null && setTraceAt({ pos: { item: i, sample: k }, anchor: e.currentTarget })}
+                  >
                     <input
                       value={shown}
-                      readOnly={!editable}
+                      readOnly={!editable || v !== null}
+                      style={v !== null ? { cursor: 'pointer' } : undefined}
                       inputMode="decimal"
                       onFocus={() => { onActive({ item: i, sample: k }); onSelectItem(i); }}
-                      onChange={(e) => !deviceTyping() && setDraft({ pos: { item: i, sample: k }, text: e.target.value })}
+                      onChange={(e) => v === null && !deviceTyping() && setDraft({ pos: { item: i, sample: k }, text: e.target.value })}
                       onBlur={() => !deviceTyping() && draft && draft.pos.item === i && draft.pos.sample === k && commit(draft.pos, draft.text)}
                       onKeyDown={(e) => {
                         if (e.key === 'Enter') {
@@ -293,6 +335,28 @@ export default function MeasureGrid({ product, sheet, editable, active, onActive
           </tr>
         </tfoot>
       </table>
+      {traceAt && (() => {
+        const it = items[traceAt.pos.item];
+        const t = traceOf(sheet, it.key, traceAt.pos.sample);
+        if (!t?.current) return null;
+        return (
+          <CellTracePopover
+            key={`${traceAt.pos.item}-${traceAt.pos.sample}`}
+            anchor={traceAt.anchor}
+            sheet={sheet}
+            item={it}
+            sample={traceAt.pos.sample}
+            trace={t}
+            canRemeasure={editable && !!onRemeasure}
+            onClose={() => setTraceAt(null)}
+            onRemeasure={(reason) => {
+              onRemeasure?.(it, traceAt.pos.sample, reason);
+              setTraceAt(null);
+              go(traceAt.pos);
+            }}
+          />
+        );
+      })()}
     </div>
   );
 }
