@@ -1,0 +1,213 @@
+/*
+ * IPQC dark-theme styles, cloned 1:1 from pages/iqc/iqc.css and rescoped to .ipqc-screen.
+ * Also includes the .sheet / .sheet-head / .rcol rules from mockup/detail-ipqc.html,
+ * scoped under .ipqc-screen (needed by Task 13).
+ */
+
+/*
+ * Typography — match mockup: Inter for text, JetBrains Mono for numerics.
+ */
+.ipqc-screen {
+  color: var(--text);
+  font-family: 'Inter', system-ui, sans-serif;
+  letter-spacing: 0.005em;
+}
+.ipqc-screen .numeric {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+/*
+ * Panel — FLAT card (no glow accent line).
+ */
+.ipqc-screen .panel {
+  border-radius: 12px;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.02) inset, 0 4px 24px -16px rgba(0, 0, 0, 0.6);
+}
+.ipqc-screen .panel::before { content: none; }
+.ipqc-screen .panel:not(.overflow-hidden) { overflow: visible; }
+
+/* Sticky top nav + breadcrumb */
+.ipqc-screen .topnav {
+  position: sticky; top: 0; z-index: 50;
+  display: block; gap: 0; padding: 0;
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(180deg, rgba(15,22,38,0.92), rgba(15,22,38,0.78));
+  backdrop-filter: blur(10px);
+}
+.ipqc-screen .breadcrumb { color: var(--muted); font-size: 14px; }
+.ipqc-screen .breadcrumb a { color: var(--accent); text-decoration: none; }
+.ipqc-screen .breadcrumb a:hover { text-decoration: underline; }
+.ipqc-screen .breadcrumb .sep { margin: 0 8px; color: var(--muted-2); }
+
+/* Buttons */
+.ipqc-screen .btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 8px 14px; border-radius: 8px; font-weight: 600; font-size: 14px;
+  cursor: pointer; transition: all 0.15s; border: 1px solid transparent;
+}
+.ipqc-screen .btn:disabled { opacity: 0.4; cursor: not-allowed; }
+.ipqc-screen .btn-primary { background: var(--accent); color: #0A0E1A; }
+.ipqc-screen .btn-primary:hover { background: var(--accent-2); }
+.ipqc-screen .btn-ghost { background: transparent; color: var(--muted); border-color: rgba(148,163,184,0.2); }
+.ipqc-screen .btn-ghost:hover:not(:disabled) { color: var(--text); border-color: var(--accent); }
+
+/* Tabs */
+.ipqc-screen .tab {
+  padding: 10px 22px; border-radius: 10px; font-weight: 600; font-size: 14px; cursor: pointer;
+  border: 1px solid rgba(148,163,184,0.18); background: rgba(15,22,38,0.4);
+  color: var(--muted); transition: all 0.15s;
+}
+.ipqc-screen .tab:hover { color: var(--text); border-color: rgba(56,189,248,0.3); }
+.ipqc-screen .tab.active { color: var(--accent); border-color: var(--accent); background: rgba(56,189,248,0.10); box-shadow: 0 0 12px rgba(56,189,248,0.18); }
+.ipqc-screen .tab-live { display: inline-flex; align-items: center; gap: 7px; }
+.ipqc-screen .tab-live:not(.active) { border-color: rgba(16,185,129,0.32); color: var(--text); }
+.ipqc-screen .tab-live:not(.active):hover { border-color: rgba(16,185,129,0.55); background: rgba(16,185,129,0.07); }
+.ipqc-screen .tab-live .live-ico { color: var(--success); flex: none; }
+.ipqc-screen .tab-live .live-dot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--success); box-shadow: 0 0 6px var(--success);
+  animation: ipqc-live-pulse 1.6s ease-in-out infinite;
+}
+@keyframes ipqc-live-pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.3; transform: scale(0.7); } }
+@media (prefers-reduced-motion: reduce) { .ipqc-screen .tab-live .live-dot { animation: none; } }
+
+/* Segmented control (Phạm vi filter) */
+.ipqc-screen .seg {
+  display: inline-flex;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 8px;
+  overflow: hidden;
+  background: rgba(15, 22, 38, 0.4);
+}
+.ipqc-screen .seg button {
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  border-right: 1px solid rgba(148, 163, 184, 0.10);
+  white-space: nowrap;
+  line-height: 20px;
+}
+.ipqc-screen .seg button:last-child { border-right: none; }
+.ipqc-screen .seg button.active { background: rgba(56, 189, 248, 0.14); color: var(--accent); }
+.ipqc-screen .seg button:hover:not(.active) { color: var(--text); }
+
+/* Selects */
+.ipqc-screen .select {
+  background: rgba(15,22,38,0.6); border: 1px solid rgba(148,163,184,0.18);
+  border-radius: 8px; padding: 8px 12px; color: var(--text); font-size: 14px;
+  outline: none; transition: border-color 0.15s; min-width: 0;
+}
+.ipqc-screen .select:focus { border-color: var(--accent); }
+
+/* Chips */
+.ipqc-screen .chip {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 2px 10px; font-weight: 600; font-size: 11px;
+  border-radius: 999px; letter-spacing: 0.04em; white-space: nowrap;
+}
+.ipqc-screen .chip-green  { background: rgba(16,185,129,0.14); color: var(--success); border: 1px solid rgba(16,185,129,0.4); }
+.ipqc-screen .chip-yellow { background: rgba(245,158,11,0.14); color: var(--warn);    border: 1px solid rgba(245,158,11,0.4); }
+.ipqc-screen .chip-red    { background: rgba(239,68,68,0.14); color: var(--danger);   border: 1px solid rgba(239,68,68,0.4); }
+.ipqc-screen .chip-cyan   { background: rgba(56,189,248,0.14); color: var(--accent);  border: 1px solid rgba(56,189,248,0.4); }
+
+/* stat-card colour variants */
+.ipqc-screen .stat-card-red    { border-color: rgba(239,68,68,0.30); background: rgba(239,68,68,0.06); }
+.ipqc-screen .stat-card-yellow { border-color: rgba(245,158,11,0.30); background: rgba(245,158,11,0.06); }
+.ipqc-screen .stat-card-green  { border-color: rgba(16,185,129,0.30); background: rgba(16,185,129,0.06); }
+.ipqc-screen .stat-card-cyan   { border-color: rgba(56,189,248,0.30); background: rgba(56,189,248,0.06); }
+
+/* Detail tables */
+.ipqc-screen table.detail { width: 100%; border-collapse: separate; border-spacing: 0; }
+.ipqc-screen table.detail thead th {
+  text-align: left; padding: 10px 12px; font-size: 11px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted);
+  border-bottom: 1px solid var(--border); background: rgba(15,22,38,0.85);
+  position: sticky; top: 0; z-index: 1; white-space: nowrap;
+}
+.ipqc-screen table.detail tbody td {
+  padding: 10px 12px; border-bottom: 1px solid rgba(148,163,184,0.08);
+  font-size: 13px; vertical-align: middle;
+}
+.ipqc-screen table.detail tbody tr:hover { background: rgba(56,189,248,0.04); }
+.ipqc-screen table.detail tbody td.num,
+.ipqc-screen table.detail thead th.num { text-align: right; }
+.ipqc-screen table.detail tbody td.center,
+.ipqc-screen table.detail thead th.center { text-align: center; }
+
+/* Sample matrix — frozen first two columns */
+.ipqc-screen .matrix th.frz,
+.ipqc-screen .matrix td.frz { position: sticky; background: #0F1626; z-index: 1; }
+.ipqc-screen .matrix thead th.frz { z-index: 3; background: #111A2C; }
+.ipqc-screen .matrix .frz1 { left: 0; }
+.ipqc-screen .matrix .frz2 { left: 56px; }
+.ipqc-screen .matrix tbody tr:hover td.frz { background: #15203a; }
+.ipqc-screen table.detail tbody td { white-space: nowrap; }
+
+/* Page title */
+.ipqc-screen .page-title { color: var(--accent-2); text-shadow: 0 0 14px rgba(125,211,252,0.3); }
+
+/* Action buttons */
+.ipqc-screen .act-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 30px; height: 30px; border-radius: 8px;
+  border: 1px solid var(--border); background: transparent; color: var(--muted);
+  cursor: pointer; transition: all 0.15s;
+}
+.ipqc-screen .act-btn:hover:not(:disabled) { color: var(--accent); border-color: rgba(56,189,248,0.45); background: rgba(56,189,248,0.08); }
+
+/* ------------------------------------------------------------------ */
+/* Excel-style sheet table (from mockup/detail-ipqc.html) — Task 13   */
+/* ------------------------------------------------------------------ */
+
+.ipqc-screen table.sheet { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.ipqc-screen table.sheet th,
+.ipqc-screen table.sheet td { border: 1px solid rgba(148,163,184,0.22); padding: 6px 8px; }
+.ipqc-screen table.sheet thead th { background: rgba(56,189,248,0.08); color: var(--accent-2); font-weight: 700; text-align: center; white-space: nowrap; }
+.ipqc-screen table.sheet td.lbl { text-align: left; color: var(--text); }
+.ipqc-screen table.sheet td.std { text-align: left; color: var(--muted); font-size: 11.5px; }
+.ipqc-screen table.sheet td.val { text-align: center; font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; color: var(--text); }
+.ipqc-screen table.sheet td.ok   { text-align: center; color: var(--success); font-weight: 700; }
+.ipqc-screen table.sheet td.warn { text-align: center; color: var(--warn);    font-weight: 700; }
+.ipqc-screen table.sheet td.ng   { text-align: center; color: var(--danger);  font-weight: 700; }
+.ipqc-screen table.sheet tr.dim-row { cursor: pointer; transition: background 0.12s; }
+.ipqc-screen table.sheet tr.dim-row:hover { background: rgba(56,189,248,0.10); }
+.ipqc-screen table.sheet tr.dim-row.sel { background: rgba(56,189,248,0.14); }
+
+/* Sheet header grid (lot metadata) */
+.ipqc-screen .sheet-head { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px 22px; font-size: 13px; }
+.ipqc-screen .sheet-head .k { color: var(--muted); }
+.ipqc-screen .sheet-head .v { color: var(--text); font-weight: 600; }
+
+/* Reading-count badge on phiếu header */
+.ipqc-screen .rcol {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 19px; height: 19px; border-radius: 50%;
+  border: 1.5px solid var(--accent); background: rgba(56,189,248,0.12);
+  color: var(--accent-2); font-family: 'JetBrains Mono', monospace;
+  font-weight: 700; font-size: 11px; line-height: 1;
+}
+
+/*
+ * Print — hide chrome, force both panes open, flip to light palette.
+ */
+@media print {
+  .ipqc-screen {
+    --text: #0F172A; --muted: #475569; --muted-2: #64748B;
+    --panel: #FFFFFF; --panel-2: #FFFFFF;
+    --border: #CBD5E1; --border-strong: #94A3B8;
+    background: #FFFFFF !important;
+  }
+  .ipqc-screen .topnav,
+  .ipqc-screen .no-print { display: none !important; }
+  .ipqc-screen .tab-pane { display: block !important; }
+  .ipqc-screen .tab-pane + .tab-pane { margin-top: 20px; }
+  .ipqc-screen .panel { box-shadow: none !important; }
+  .ipqc-screen table.detail thead th { background: #F1F5F9 !important; }
+  .ipqc-screen .matrix th.frz,
+  .ipqc-screen .matrix td.frz,
+  .ipqc-screen .matrix thead th.frz { background: #FFFFFF !important; }
+}

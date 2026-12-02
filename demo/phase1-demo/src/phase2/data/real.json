@@ -1,0 +1,9657 @@
+{
+ "iqcParts": [
+  {
+   "code": "H07A13000011",
+   "name": "8 JSHAFT 50T",
+   "rev": "A3",
+   "supplier": "SUNPLA",
+   "items": [
+    {
+     "key": "1",
+     "no": "2",
+     "name": "Đường kính ngoài",
+     "spec": "Ф11.2 ±0.03",
+     "tool": "OM",
+     "kind": "measure",
+     "nominal": 11.2,
+     "lsl": 11.17,
+     "usl": 11.23,
+     "unit": "mm"
+    },
+    {
+     "key": "2",
+     "no": "9",
+     "name": "Đường kính trong",
+     "spec": "Ф8.05 ±0.03",
+     "tool": "PG",
+     "kind": "measure",
+     "nominal": 8.05,
+     "lsl": 8.02,
+     "usl": 8.08,
+     "unit": "mm"
+    },
+    {
+     "key": "3",
+     "no": "12",
+     "name": "Chiều dài",
+     "spec": "9.75 ±0.05",
+     "tool": "VC",
+     "kind": "measure",
+     "nominal": 9.75,
+     "lsl": 9.7,
+     "usl": 9.8,
+     "unit": "mm"
+    },
+    {
+     "key": "4",
+     "no": "13",
+     "name": "Đường kính ngoài",
+     "spec": "Ф10.4 +0.15/-0.1",
+     "tool": "QV",
+     "kind": "measure",
+     "nominal": 10.4,
+     "lsl": 10.3,
+     "usl": 10.55,
+     "unit": "mm"
+    },
+    {
+     "key": "5",
+     "no": "14",
+     "name": "Chiều dài",
+     "spec": "9.75 ±0.05",
+     "tool": "VC",
+     "kind": "measure",
+     "nominal": 9.75,
+     "lsl": 9.7,
+     "usl": 9.8,
+     "unit": "mm"
+    },
+    {
+     "key": "6",
+     "no": "32",
+     "name": "Đường kính ngoài",
+     "spec": "Ф9.17 ±0.03",
+     "tool": "OM",
+     "kind": "measure",
+     "nominal": 9.17,
+     "lsl": 9.14,
+     "usl": 9.2,
+     "unit": "mm"
+    },
+    {
+     "key": "7",
+     "no": "33",
+     "name": "Chiều rộng phần D",
+     "spec": "6.56 +0.03/-0.04",
+     "tool": "DP",
+     "kind": "measure",
+     "nominal": 6.56,
+     "lsl": 6.53,
+     "usl": 6.59,
+     "unit": "mm"
+    },
+    {
+     "key": "8",
+     "no": "38",
+     "name": "Toàn bộ chiều dài",
+     "spec": "17.95 ±0.2",
+     "tool": "VC",
+     "kind": "measure",
+     "nominal": 17.95,
+     "lsl": 17.75,
+     "usl": 18.15,
+     "unit": "mm"
+    },
+    {
+     "key": "9",
+     "no": "44",
+     "name": "Chiều dài phần D",
+     "spec": "10 ±0.1",
+     "tool": "IC",
+     "kind": "measure",
+     "nominal": 10.0,
+     "lsl": 9.9,
+     "usl": 10.1,
+     "unit": "mm"
+    },
+    {
+     "key": "10",
+     "no": "56",
+     "name": "Chiều rộng phần D",
+     "spec": "6.56 +0.2/-0.03",
+     "tool": "DP",
+     "kind": "measure",
+     "nominal": 6.56,
+     "lsl": 6.53,
+     "usl": 6.76,
+     "unit": "mm"
+    },
+    {
+     "key": "11",
+     "no": "5",
+     "name": "Độ đồng trục",
+     "spec": "0.1 MAX",
+     "tool": "PG+IC",
+     "kind": "measure",
+     "nominal": 0.1,
+     "lsl": null,
+     "usl": 0.1,
+     "unit": "mm"
+    },
+    {
+     "key": "12",
+     "no": "57",
+     "name": "Đóng gói",
+     "spec": "NGOẠI QUAN",
+     "tool": "VI",
+     "kind": "confirm",
+     "nominal": null,
+     "lsl": null,
+     "usl": null,
+     "unit": ""
+    }
+   ],
+   "realLots": 20
+  },
+  {
+   "code": "K17A13097020",
+   "name": "SETTER NAIL 50T DX",
+   "rev": "AA",
+   "supplier": "SUNPLA",
+   "items": [
+    {
+     "key": "1",
+     "no": "1",
+     "name": "Chiều rộng",
+     "spec": "11.5 ±0.1",
+     "tool": "VC",
+     "kind": "measure",
+     "nominal": 11.5,
+     "lsl": 11.4,
+     "usl": 11.6,
+     "unit": "mm"
+    },
+    {
+     "key": "2",
+     "no": "2",
+     "name": "Chiều rộng",
+     "spec": "5.5 ±0.1",
+     "tool": "PG",
+     "kind": "measure",
+     "nominal": 5.5,
+     "lsl": 5.4,
+     "usl": 5.6,
+     "unit": "mm"
+    },
+    {
+     "key": "3",
+     "no": "5",
+     "name": "Chiều rộng",
+     "spec": "2.4 ±0.1",
+     "tool": "VC",
+     "kind": "measure",
+     "nominal": 2.4,
+     "lsl": 2.3,
+     "usl": 2.5,
+     "unit": "mm"
+    },
+    {
+     "key": "4",
+     "no": "6",
+     "name": "Vị trí",
+     "spec": "21.2 ±0.1",
+     "tool": "QV",
+     "kind": "measure",
+     "nominal": 21.2,
+     "lsl": 21.1,
+     "usl": 21.3,
+     "unit": "mm"
+    },
+    {
+     "key": "5",
+     "no": "7",
+     "name": "Vị trí",
+     "spec": "26 ±0.2",
+     "tool": "QV",
+     "kind": "measure",
+     "nominal": 26.0,
+     "lsl": 25.8,
+     "usl": 26.2,
+     "unit": "mm"
+    },
+    {
+     "key": "6",
+     "no": "12",
+     "name": "Chiều rộng",
+     "spec": "2.4 ±0.1",
+     "tool": "QV",
+     "kind": "measure",
+     "nominal": 2.4,
+     "lsl": 2.3,
+     "usl": 2.5,
+     "unit": "mm"
+    },
+    {
+     "key": "7",
+     "no": "21",
+     "name": "Chiều rộng",
+     "spec": "2.4 ±0.1",
+     "tool": "QV",
+     "kind": "measure",
+     "nominal": 2.4,
+     "lsl": 2.3,
+     "usl": 2.5,
+     "unit": "mm"
+    },
+    {
+     "key": "8",
+     "no": "27",
+     "name": "Độ dày",
+     "spec": "1.5 ±0.1",
+     "tool": "OM",
+     "kind": "measure",
+     "nominal": 1.5,
+     "lsl": 1.4,
+     "usl": 1.6,
+     "unit": "mm"
+    },
+    {
+     "key": "9",
+     "no": "28",
+     "name": "Vị trí",
+     "spec": "1.9 ±0.1",
+     "tool": "IC",
+     "kind": "measure",
+     "nominal": 1.9,
+     "lsl": 1.8,
+     "usl": 2.0,
+     "unit": "mm"
+    },
+    {
+     "key": "10",
+     "no": "29",
+     "name": "Độ dày",
+     "spec": "0.4 ±0.05",
+     "tool": "OM",
+     "kind": "measure",
+     "nominal": 0.4,
+     "lsl": 0.35,
+     "usl": 0.45,
+     "unit": "mm"
+    },
+    {
+     "key": "11",
+     "no": "45",
+     "name": "Góc",
+     "spec": "52° +2/-2",
+     "tool": "QV",
+     "kind": "measure",
+     "nominal": 52.0,
+     "lsl": 50.0,
+     "usl": 54.0,
+     "unit": "mm"
+    },
+    {
+     "key": "12",
+     "no": "47",
+     "name": "Độ dày",
+     "spec": "0.6 +0/-0.06",
+     "tool": "IC",
+     "kind": "measure",
+     "nominal": 0.6,
+     "lsl": 0.54,
+     "usl": 0.6,
+     "unit": "mm"
+    },
+    {
+     "key": "13",
+     "no": "48",
+     "name": "Độ dày",
+     "spec": "0.2 ±0.05",
+     "tool": "IC",
+     "kind": "measure",
+     "nominal": 0.2,
+     "lsl": 0.15,
+     "usl": 0.25,
+     "unit": "mm"
+    },
+    {
+     "key": "14",
+     "no": "53",
+     "name": "Chiều cao chiếu",
+     "spec": "0.2 ±0.05",
+     "tool": "IC",
+     "kind": "measure",
+     "nominal": 0.2,
+     "lsl": 0.15,
+     "usl": 0.25,
+     "unit": "mm"
+    },
+    {
+     "key": "15",
+     "no": "54",
+     "name": "Chiều cao chiếu",
+     "spec": "0.6 +0/-0.06",
+     "tool": "IC",
+     "kind": "measure",
+     "nominal": 0.6,
+     "lsl": 0.54,
+     "usl": 0.6,
+     "unit": "mm"
+    },
+    {
+     "key": "16",
+     "no": "56",
+     "name": "Đóng gói",
+     "spec": "NGOẠI QUAN",
+     "tool": "VI",
+     "kind": "confirm",
+     "nominal": null,
+     "lsl": null,
+     "usl": null,
+     "unit": ""
+    }
+   ],
+   "realLots": 9
+  }
+ ],
+ "oqcBrother": {
+  "code": "D16A18097011",
+  "customerPartNo": "D00APE-001",
+  "model": "MCA 15 TL",
+  "name": "T1 CLUTCH ASSY ELL",
+  "formNo": "097-023",
+  "plan": "N=5",
+  "customer": "BROTHER",
+  "sourceFile": "OQC - Phiếu kiểm tra xuất hàng MCA 15TL (Brother).xlsx",
+  "items": [
+   {
+    "no": 1,
+    "name": "Khắc dấu Lot No ( 260929 )",
+    "spec": "Có thể diễn đạt",
+    "method": "Mắt thường",
+    "numeric": false
+   },
+   {
+    "no": 2,
+    "name": "Mã khách hàng（D00APE-001)",
+    "spec": "Có thể diễn đạt",
+    "method": "Mắt thường",
+    "numeric": false
+   },
+   {
+    "no": 3,
+    "name": "connector Mã（JST） / Phán định sử dụng linh kiện Mã（JCTC）",
+    "spec": "PHR-2-BL (Xanh lam） / 12001H00-2PG BL(Màu lam)",
+    "method": "Mắt thường",
+    "numeric": false
+   },
+   {
+    "no": 4,
+    "name": "Tiếp xúc terminal",
+    "spec": "Xác nhận thực thế",
+    "method": "Cảm nhận tay",
+    "numeric": false
+   },
+   {
+    "no": 5,
+    "name": "Kéo terminal (phía Housing)",
+    "spec": "Không tuột",
+    "method": "Cảm nhận tay",
+    "numeric": false
+   },
+   {
+    "no": 6,
+    "name": "Kéo terminal (Phía terminal cover)",
+    "spec": "Không tuột",
+    "method": "Cảm nhận tay",
+    "numeric": false
+   },
+   {
+    "no": 7,
+    "name": "Quy cách dây dẫn UL106 AWG26 (xanh)",
+    "spec": "Không có sự khác biệt",
+    "method": "Cảm nhận tay",
+    "numeric": false
+   },
+   {
+    "no": 8,
+    "name": "Vỏ dây dẫn không bị rách",
+    "spec": "Không rách",
+    "method": "Cảm nhận tay",
+    "numeric": false
+   },
+   {
+    "no": 9,
+    "name": "Linh kiện không vỡ, nứt, biết dạng, gỉ",
+    "spec": "Không bị gỉ,biến dạng",
+    "method": "Cảm nhận tay",
+    "numeric": false
+   },
+   {
+    "no": 10,
+    "name": "Chiều dài dây dẫn",
+    "spec": "364+20/0",
+    "method": "Thước lá",
+    "numeric": true
+   },
+   {
+    "no": 11,
+    "name": "Chiều dài trục",
+    "spec": "23.5±0.15",
+    "method": "Indicator",
+    "numeric": true
+   },
+   {
+    "no": 12,
+    "name": "Đường kính trong CL",
+    "spec": "φ6.03±0.03",
+    "method": "Pingauge",
+    "numeric": false
+   },
+   {
+    "no": 13,
+    "name": "Phần cắt D Đường kính trong",
+    "spec": "5.05±0.03",
+    "method": "Pingau dạng D",
+    "numeric": false
+   },
+   {
+    "no": 14,
+    "name": "Xác nhận dừng ở đường kính trong Field",
+    "spec": "φ6.03",
+    "method": "Pingau chuyên dụng",
+    "numeric": false
+   },
+   {
+    "no": 15,
+    "name": "Chống xoay Chiều rộng",
+    "spec": "3.2±0.1",
+    "method": "Pingauge",
+    "numeric": false
+   },
+   {
+    "no": 16,
+    "name": "Vị trí",
+    "spec": "22.34+0.3/-0.2",
+    "method": "Projector",
+    "numeric": true
+   },
+   {
+    "no": 17,
+    "name": "Gear Đường kính ngoài",
+    "spec": "φ27.14 0/-0.1",
+    "method": "Micromet đo ngoài",
+    "numeric": true
+   },
+   {
+    "no": 18,
+    "name": "Độ dày bước răng(4 cái)",
+    "spec": "8.667-0.03/-0.17",
+    "method": "Micromet đo dày răng",
+    "numeric": true
+   },
+   {
+    "no": 19,
+    "name": "Điện trở cách điện DC500V megger",
+    "spec": "100MΩ trở lên",
+    "method": "Máy đo điện áp",
+    "numeric": false
+   },
+   {
+    "no": 20,
+    "name": "Chịu áp cách điện AC 600V",
+    "spec": "Có thể chịu được 1s",
+    "method": "Máy đo điện áp",
+    "numeric": false
+   },
+   {
+    "no": 21,
+    "name": "Điện trở Coil (ở 20º C)",
+    "spec": "192Ω±10％",
+    "method": "Điện trở kế",
+    "numeric": true
+   },
+   {
+    "no": 22,
+    "name": "Momen ma sát không tải (DC24V)",
+    "spec": "0.147Nm trở lên",
+    "method": "Torque meter",
+    "numeric": false
+   },
+   {
+    "no": 23,
+    "name": "Momen không tải Khi không kích thích bánh răng",
+    "spec": "0.00294 Nm trở xuống",
+    "method": "Torque gauge",
+    "numeric": true
+   },
+   {
+    "no": 24,
+    "name": "Khi kích thích Field",
+    "spec": "0.00980 Nm trở xuống",
+    "method": "Torque gauge",
+    "numeric": true
+   },
+   {
+    "no": 25,
+    "name": "Hình dạng R phần vấu",
+    "spec": "R 2.22+0.1/-0.2",
+    "method": "Projector",
+    "numeric": true
+   }
+  ],
+  "realValues": {
+   "1": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+   ],
+   "2": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+   ],
+   "3": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+   ],
+   "4": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+   ],
+   "5": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+   ],
+   "6": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+   ],
+   "7": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+   ],
+   "8": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+   ],
+   "9": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+   ],
+   "10": [
+    368,
+    368,
+    368,
+    368,
+    368
+   ],
+   "11": [
+    23.458,
+    23.472,
+    23.466,
+    23.448,
+    23.462
+   ],
+   "12": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+   ],
+   "13": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+   ],
+   "14": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+   ],
+   "15": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+   ],
+   "16": [
+    22.312,
+    22.448,
+    22.491,
+    22.431,
+    22.45
+   ],
+   "17": [
+    27.061,
+    27.077,
+    27.08,
+    27.076,
+    27.068
+   ],
+   "18": [
+    8.557,
+    8.558,
+    8.557,
+    8.553,
+    8.551
+   ],
+   "19": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+   ],
+   "20": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+   ],
+   "21": [
+    185.84,
+    186.45,
+    186.42,
+    184.96,
+    183.91
+   ],
+   "22": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+   ],
+   "23": [
+    0.0006,
+    0.0007,
+    0.0008,
+    0.0009,
+    0.0006
+   ],
+   "24": [
+    0.0026,
+    0.0028,
+    0.0026,
+    0.0028,
+    0.0027
+   ],
+   "25": [
+    2.073,
+    2.115,
+    2.146,
+    2.15,
+    2.126
+   ]
+  },
+  "realLot": "260929",
+  "realQty": 7200
+ },
+ "ipqcPin15tl": {
+  "key": "pin-15tl",
+  "machine": "pin",
+  "code": "H09A18000004",
+  "model": "15TL",
+  "name": "Bobbin 15TL — chèn pin",
+  "note": "Pin: H07000000074",
+  "title": "Bảng kiểm tra chèn pin 15TL",
+  "sourceFile": "IPQC - kiểm tra chân pin sau khi gia công_file gốc.xlsx",
+  "sheet": "Bảng kiểm tra chèn pin 15TL",
+  "items": [
+   {
+    "key": "1",
+    "name": "Độ sâu chân PIN ①",
+    "specText": "1.Độ sâu chân PIN (quy cách 2.4±0.3)",
+    "method": "",
+    "confirm": false,
+    "limitType": "bilateral",
+    "nominal": 2.4,
+    "lsl": 2.1,
+    "usl": 2.7,
+    "unit": "mm"
+   },
+   {
+    "key": "2",
+    "name": "Độ sâu chân PIN ②",
+    "specText": "1.Độ sâu chân PIN (quy cách 2.4±0.3)",
+    "method": "",
+    "confirm": false,
+    "limitType": "bilateral",
+    "nominal": 2.4,
+    "lsl": 2.1,
+    "usl": 2.7,
+    "unit": "mm"
+   },
+   {
+    "key": "3",
+    "name": "Chiều cao chân PIN ①",
+    "specText": "2.Chiều cao chân PIN (T/C 3.0 ± 0.1)",
+    "method": "",
+    "confirm": false,
+    "limitType": "bilateral",
+    "nominal": 3.0,
+    "lsl": 2.9,
+    "usl": 3.1,
+    "unit": "mm"
+   },
+   {
+    "key": "4",
+    "name": "Chiều cao chân PIN ②",
+    "specText": "2.Chiều cao chân PIN (T/C 3.0 ± 0.1)",
+    "method": "",
+    "confirm": false,
+    "limitType": "bilateral",
+    "nominal": 3.0,
+    "lsl": 2.9,
+    "usl": 3.1,
+    "unit": "mm"
+   },
+   {
+    "key": "5",
+    "name": "Góc 90°±2° ①",
+    "specText": "3.Góc 90°±2°",
+    "method": "",
+    "confirm": false,
+    "limitType": "bilateral",
+    "nominal": 90.0,
+    "lsl": 88.0,
+    "usl": 92.0,
+    "unit": "°"
+   },
+   {
+    "key": "6",
+    "name": "Góc 90°±2° ②",
+    "specText": "3.Góc 90°±2°",
+    "method": "",
+    "confirm": false,
+    "limitType": "bilateral",
+    "nominal": 90.0,
+    "lsl": 88.0,
+    "usl": 92.0,
+    "unit": "°"
+   },
+   {
+    "key": "7",
+    "name": "Lực tuột PIN ①",
+    "specText": "4.Lực tuột PIN (T/C : 12N Min)",
+    "method": "",
+    "confirm": false,
+    "limitType": "lowerOnly",
+    "nominal": null,
+    "lsl": 12.0,
+    "usl": null,
+    "unit": "N"
+   },
+   {
+    "key": "8",
+    "name": "Lực tuột PIN ②",
+    "specText": "4.Lực tuột PIN (T/C : 12N Min)",
+    "method": "",
+    "confirm": false,
+    "limitType": "lowerOnly",
+    "nominal": null,
+    "lsl": 12.0,
+    "usl": null,
+    "unit": "N"
+   },
+   {
+    "key": "9",
+    "name": "Độ lệch của độ sâu 2 chân pin 0.2Max",
+    "specText": "5.Độ lệch của độ sâu 2 chân pin 0.2Max",
+    "method": "",
+    "confirm": false,
+    "limitType": "upperOnly",
+    "nominal": null,
+    "lsl": null,
+    "usl": 0.2,
+    "unit": "mm"
+   },
+   {
+    "key": "10",
+    "name": "Kiểm tra bavia vị trí cắt pin 0.2max ①",
+    "specText": "6.Kiểm tra bavia vị trí cắt pin 0.2max (Nếu > 0.15 thì báo cáo để điều chỉnh)",
+    "method": "",
+    "confirm": false,
+    "limitType": "upperOnly",
+    "nominal": null,
+    "lsl": null,
+    "usl": 0.2,
+    "unit": "mm"
+   },
+   {
+    "key": "11",
+    "name": "Kiểm tra bavia vị trí cắt pin 0.2max ②",
+    "specText": "6.Kiểm tra bavia vị trí cắt pin 0.2max (Nếu > 0.15 thì báo cáo để điều chỉnh)",
+    "method": "",
+    "confirm": false,
+    "limitType": "upperOnly",
+    "nominal": null,
+    "lsl": null,
+    "usl": 0.2,
+    "unit": "mm"
+   },
+   {
+    "key": "12",
+    "name": "Ngoại quan",
+    "specText": "Ngoại quan",
+    "method": "",
+    "confirm": true
+   }
+  ]
+ },
+ "templates": {
+  "H07A13000011": {
+   "key": "cf-sunpla-h07a13000011",
+   "file": "p2/templates/cf-sunpla-h07a13000011.xlsm",
+   "fileName": "H07A13000011A3.xlsm",
+   "cells": {
+    "sheet": "受入检查报告书VN",
+    "direction": "vertical",
+    "items": [
+     {
+      "cell": "G30",
+      "blockEnd": "G49"
+     },
+     {
+      "cell": "M30",
+      "blockEnd": "M49"
+     },
+     {
+      "cell": "S30",
+      "blockEnd": "S49"
+     },
+     {
+      "cell": "Y30",
+      "blockEnd": "Y49"
+     },
+     {
+      "cell": "AE30",
+      "blockEnd": "AE49"
+     },
+     {
+      "cell": "AK30",
+      "blockEnd": "AK49"
+     },
+     {
+      "cell": "AQ30",
+      "blockEnd": "AQ49"
+     },
+     {
+      "cell": "AW30",
+      "blockEnd": "AW49"
+     },
+     {
+      "cell": null,
+      "blockEnd": null
+     },
+     {
+      "cell": null,
+      "blockEnd": null
+     },
+     {
+      "cell": null,
+      "blockEnd": null
+     },
+     {
+      "cell": null,
+      "blockEnd": null
+     }
+    ],
+    "header": [
+     {
+      "kind": "product",
+      "label": "Mã bản vẽ",
+      "labelCell": "A4",
+      "valueCell": "H4",
+      "source": "productCode",
+      "value": "H07A13000011"
+     },
+     {
+      "kind": "product",
+      "label": "Tên bản vẽ",
+      "labelCell": "AB4",
+      "valueCell": "AK4",
+      "source": "productName",
+      "value": "8 JSHAFT 50T"
+     },
+     {
+      "kind": "product",
+      "label": "Rev",
+      "labelCell": "R4",
+      "valueCell": "W4",
+      "source": "drawingRev",
+      "value": "A3"
+     },
+     {
+      "kind": "product",
+      "label": "Tên NCC",
+      "labelCell": "A3",
+      "valueCell": "H3",
+      "source": "other",
+      "value": "SUNPLA"
+     },
+     {
+      "kind": "record",
+      "label": "NO.",
+      "labelCell": "AQ1",
+      "valueCell": "AT1",
+      "source": "sheetCode",
+      "value": null
+     },
+     {
+      "kind": "record",
+      "label": "Ngày về",
+      "labelCell": "W3",
+      "valueCell": "AB3",
+      "source": "other",
+      "value": null
+     },
+     {
+      "kind": "record",
+      "label": "Số lượng",
+      "labelCell": "AQ3",
+      "valueCell": "AV3",
+      "source": "lotQty",
+      "value": null
+     },
+     {
+      "kind": "record",
+      "label": "Ngày KT",
+      "labelCell": "A7",
+      "valueCell": "H7",
+      "source": "inspectedDate",
+      "value": null
+     },
+     {
+      "kind": "record",
+      "label": "Số lượng Mẫu",
+      "labelCell": "AP7",
+      "valueCell": "AX7",
+      "source": "sampleCount",
+      "value": null
+     },
+     {
+      "kind": "record",
+      "label": "LOT NO.",
+      "labelCell": "A16",
+      "valueCell": "G16",
+      "source": "lotNo",
+      "value": null
+     }
+    ]
+   }
+  },
+  "K17A13097020": {
+   "key": "cf-sunpla-k17a13097020",
+   "file": "p2/templates/cf-sunpla-k17a13097020.xlsm",
+   "fileName": "K17A13097020AA.xlsm",
+   "cells": {
+    "sheet": "受入检查报告书VN",
+    "direction": "vertical",
+    "items": [
+     {
+      "cell": "G30",
+      "blockEnd": "G49"
+     },
+     {
+      "cell": "M30",
+      "blockEnd": "M49"
+     },
+     {
+      "cell": "S30",
+      "blockEnd": "S49"
+     },
+     {
+      "cell": "Y30",
+      "blockEnd": "Y49"
+     },
+     {
+      "cell": "AE30",
+      "blockEnd": "AE49"
+     },
+     {
+      "cell": "AK30",
+      "blockEnd": "AK49"
+     },
+     {
+      "cell": "AQ30",
+      "blockEnd": "AQ49"
+     },
+     {
+      "cell": "AW30",
+      "blockEnd": "AW49"
+     },
+     {
+      "cell": null,
+      "blockEnd": null
+     },
+     {
+      "cell": null,
+      "blockEnd": null
+     },
+     {
+      "cell": null,
+      "blockEnd": null
+     },
+     {
+      "cell": null,
+      "blockEnd": null
+     },
+     {
+      "cell": null,
+      "blockEnd": null
+     },
+     {
+      "cell": null,
+      "blockEnd": null
+     },
+     {
+      "cell": null,
+      "blockEnd": null
+     },
+     {
+      "cell": null,
+      "blockEnd": null
+     }
+    ],
+    "header": [
+     {
+      "kind": "product",
+      "label": "Mã bản vẽ",
+      "labelCell": "A4",
+      "valueCell": "H4",
+      "source": "productCode",
+      "value": "K17A13097020"
+     },
+     {
+      "kind": "product",
+      "label": "Tên bản vẽ",
+      "labelCell": "AB4",
+      "valueCell": "AK4",
+      "source": "productName",
+      "value": "SETTER NAIL 50T DX"
+     },
+     {
+      "kind": "product",
+      "label": "Rev",
+      "labelCell": "R4",
+      "valueCell": "W4",
+      "source": "drawingRev",
+      "value": "AA"
+     },
+     {
+      "kind": "product",
+      "label": "Tên NCC",
+      "labelCell": "A3",
+      "valueCell": "H3",
+      "source": "other",
+      "value": "SUNPLA"
+     },
+     {
+      "kind": "record",
+      "label": "NO.",
+      "labelCell": "AQ1",
+      "valueCell": "AT1",
+      "source": "sheetCode",
+      "value": null
+     },
+     {
+      "kind": "record",
+      "label": "Ngày về",
+      "labelCell": "W3",
+      "valueCell": "AB3",
+      "source": "other",
+      "value": null
+     },
+     {
+      "kind": "record",
+      "label": "Số lượng",
+      "labelCell": "AQ3",
+      "valueCell": "AV3",
+      "source": "lotQty",
+      "value": null
+     },
+     {
+      "kind": "record",
+      "label": "Ngày KT",
+      "labelCell": "A7",
+      "valueCell": "H7",
+      "source": "inspectedDate",
+      "value": null
+     },
+     {
+      "kind": "record",
+      "label": "Số lượng Mẫu",
+      "labelCell": "AP7",
+      "valueCell": "AX7",
+      "source": "sampleCount",
+      "value": null
+     },
+     {
+      "kind": "record",
+      "label": "LOT NO.",
+      "labelCell": "A16",
+      "valueCell": "G16",
+      "source": "lotNo",
+      "value": null
+     }
+    ]
+   }
+  },
+  "D16A18097011": {
+   "key": "cf-brother-mca15tl",
+   "file": "p2/templates/cf-brother-mca15tl.xlsx",
+   "fileName": "OQC - Phiếu kiểm tra xuất hàng MCA 15TL (Brother).xlsx",
+   "cells": {
+    "sheet": "Data 1",
+    "direction": "horizontal",
+    "items": [
+     {
+      "cell": "AK14",
+      "blockEnd": "BA14"
+     },
+     {
+      "cell": "AK15",
+      "blockEnd": "BA15"
+     },
+     {
+      "cell": "AK16",
+      "blockEnd": "BA16"
+     },
+     {
+      "cell": "AK18",
+      "blockEnd": "BA18"
+     },
+     {
+      "cell": "AK19",
+      "blockEnd": "BA19"
+     },
+     {
+      "cell": "AK20",
+      "blockEnd": "BA20"
+     },
+     {
+      "cell": "AK21",
+      "blockEnd": "BA21"
+     },
+     {
+      "cell": "AK22",
+      "blockEnd": "BA22"
+     },
+     {
+      "cell": "AK23",
+      "blockEnd": "BA23"
+     },
+     {
+      "cell": "AK24",
+      "blockEnd": "BA24"
+     },
+     {
+      "cell": "AK25",
+      "blockEnd": "BA25"
+     },
+     {
+      "cell": "AK26",
+      "blockEnd": "BA26"
+     },
+     {
+      "cell": "AK27",
+      "blockEnd": "BA27"
+     },
+     {
+      "cell": "AK28",
+      "blockEnd": "BA28"
+     },
+     {
+      "cell": "AK29",
+      "blockEnd": "BA29"
+     },
+     {
+      "cell": "AK30",
+      "blockEnd": "BA30"
+     },
+     {
+      "cell": "AK31",
+      "blockEnd": "BA31"
+     },
+     {
+      "cell": "AK32",
+      "blockEnd": "BA32"
+     },
+     {
+      "cell": "AK33",
+      "blockEnd": "BA33"
+     },
+     {
+      "cell": "AK34",
+      "blockEnd": "BA34"
+     },
+     {
+      "cell": "AK35",
+      "blockEnd": "BA35"
+     },
+     {
+      "cell": "AK36",
+      "blockEnd": "BA36"
+     },
+     {
+      "cell": "AK37",
+      "blockEnd": "BA37"
+     },
+     {
+      "cell": "AK38",
+      "blockEnd": "BA38"
+     },
+     {
+      "cell": "AK39",
+      "blockEnd": "BA39"
+     }
+    ],
+    "header": [
+     {
+      "kind": "product",
+      "label": "Mã (MODEL.NO.)",
+      "labelCell": "A3",
+      "valueCell": "A4",
+      "source": "productModel",
+      "value": "MCA 15 TL"
+     },
+     {
+      "kind": "product",
+      "label": "Mã linh kiện (PART.NO.)",
+      "labelCell": "K3",
+      "valueCell": "K4",
+      "source": "other",
+      "value": "D00APE-001"
+     },
+     {
+      "kind": "product",
+      "label": "Tên linh kiện (PART.NAME)",
+      "labelCell": "AA3",
+      "valueCell": "AA4",
+      "source": "productName",
+      "value": "T1 CLUTCH ASSY ELL"
+     },
+     {
+      "kind": "record",
+      "label": "Tổng hợp phán định (JUDGMENT)",
+      "labelCell": "A6",
+      "valueCell": "A8",
+      "source": "judgement",
+      "value": null
+     },
+     {
+      "kind": "record",
+      "label": "Lot No．",
+      "labelCell": "O6",
+      "valueCell": "O7",
+      "source": "lotNo",
+      "value": null
+     },
+     {
+      "kind": "record",
+      "label": "Ngày kiểm tra （INS.DATE)",
+      "labelCell": "AC6",
+      "valueCell": "AC7",
+      "source": "inspectedDate",
+      "value": null
+     },
+     {
+      "kind": "record",
+      "label": "Số lượng (SHIP SIZE)",
+      "labelCell": "O9",
+      "valueCell": "O10",
+      "source": "lotQty",
+      "value": null
+     },
+     {
+      "kind": "record",
+      "label": "Phê duyệt",
+      "labelCell": "AQ6",
+      "valueCell": "AQ8",
+      "source": "approver",
+      "value": null
+     },
+     {
+      "kind": "record",
+      "label": "Người đo",
+      "labelCell": "AX6",
+      "valueCell": "AX8",
+      "source": "inspectorName",
+      "value": null
+     }
+    ]
+   }
+  },
+  "H09A18000004": {
+   "key": "cf-pin-15tl",
+   "file": "p2/templates/cf-pin-15tl.xlsx",
+   "fileName": "IPQC - kiểm tra chân pin sau khi gia công_file gốc.xlsx",
+   "cells": {
+    "sheet": "Bảng kiểm tra chèn pin 15TL",
+    "direction": null,
+    "items": [],
+    "header": []
+   }
+  }
+ },
+ "guide": {
+  "part": "K17A13097020",
+  "name": "Setternail 50T",
+  "vendor": "Sinfonia",
+  "model": "50T",
+  "condition": "23 ± 2˚ ; 55 ± 5 %",
+  "formCode": "SP-Q23-QC-BM05",
+  "issued": "1.6.2023",
+  "setupImages": [],
+  "items": [
+   {
+    "pos": "28",
+    "size": "1.9",
+    "place": null,
+    "tool": "DI",
+    "note": null,
+    "images": [
+     {
+      "src": "p2/guides/K17A13097020/01.jpg",
+      "w": 580,
+      "h": 602
+     },
+     {
+      "src": "p2/guides/K17A13097020/02.jpg",
+      "w": 398,
+      "h": 352
+     },
+     {
+      "src": "p2/guides/K17A13097020/03.jpg",
+      "w": 655,
+      "h": 444
+     }
+    ]
+   },
+   {
+    "pos": "48",
+    "size": "0.2",
+    "place": null,
+    "tool": "DI",
+    "note": null,
+    "images": [
+     {
+      "src": "p2/guides/K17A13097020/04.jpg",
+      "w": 384,
+      "h": 411
+     },
+     {
+      "src": "p2/guides/K17A13097020/05.jpg",
+      "w": 337,
+      "h": 572
+     },
+     {
+      "src": "p2/guides/K17A13097020/06.jpg",
+      "w": 588,
+      "h": 340
+     }
+    ]
+   },
+   {
+    "pos": "53",
+    "size": "0.2",
+    "place": null,
+    "tool": "DI",
+    "note": null,
+    "images": [
+     {
+      "src": "p2/guides/K17A13097020/07.jpg",
+      "w": 384,
+      "h": 411
+     },
+     {
+      "src": "p2/guides/K17A13097020/08.jpg",
+      "w": 337,
+      "h": 572
+     },
+     {
+      "src": "p2/guides/K17A13097020/09.jpg",
+      "w": 596,
+      "h": 331
+     }
+    ]
+   },
+   {
+    "pos": "29",
+    "size": "0.4",
+    "place": null,
+    "tool": "M",
+    "note": null,
+    "images": [
+     {
+      "src": "p2/guides/K17A13097020/10.jpg",
+      "w": 400,
+      "h": 369
+     },
+     {
+      "src": "p2/guides/K17A13097020/11.jpg",
+      "w": 387,
+      "h": 237
+     }
+    ]
+   },
+   {
+    "pos": "47",
+    "size": "0.6",
+    "place": null,
+    "tool": "M",
+    "note": null,
+    "images": [
+     {
+      "src": "p2/guides/K17A13097020/12.jpg",
+      "w": 684,
+      "h": 572
+     },
+     {
+      "src": "p2/guides/K17A13097020/13.jpg",
+      "w": 370,
+      "h": 402
+     },
+     {
+      "src": "p2/guides/K17A13097020/14.jpg",
+      "w": 386,
+      "h": 226
+     }
+    ]
+   },
+   {
+    "pos": "54",
+    "size": "0.6",
+    "place": null,
+    "tool": "M",
+    "note": null,
+    "images": [
+     {
+      "src": "p2/guides/K17A13097020/15.jpg",
+      "w": 684,
+      "h": 572
+     },
+     {
+      "src": "p2/guides/K17A13097020/16.jpg",
+      "w": 371,
+      "h": 478
+     },
+     {
+      "src": "p2/guides/K17A13097020/17.jpg",
+      "w": 409,
+      "h": 254
+     }
+    ]
+   },
+   {
+    "pos": "7",
+    "size": "26",
+    "place": null,
+    "tool": "ME",
+    "note": null,
+    "images": [
+     {
+      "src": "p2/guides/K17A13097020/18.jpg",
+      "w": 484,
+      "h": 377
+     }
+    ]
+   },
+   {
+    "pos": "6",
+    "size": "21.2",
+    "place": null,
+    "tool": "ME",
+    "note": null,
+    "images": [
+     {
+      "src": "p2/guides/K17A13097020/19.jpg",
+      "w": 484,
+      "h": 377
+     }
+    ]
+   },
+   {
+    "pos": "12",
+    "size": "2.4",
+    "place": null,
+    "tool": "ME",
+    "note": null,
+    "images": [
+     {
+      "src": "p2/guides/K17A13097020/20.jpg",
+      "w": 354,
+      "h": 276
+     },
+     {
+      "src": "p2/guides/K17A13097020/21.jpg",
+      "w": 251,
+      "h": 341
+     },
+     {
+      "src": "p2/guides/K17A13097020/22.jpg",
+      "w": 269,
+      "h": 232
+     }
+    ]
+   },
+   {
+    "pos": "21",
+    "size": "2.4",
+    "place": null,
+    "tool": "ME",
+    "note": null,
+    "images": [
+     {
+      "src": "p2/guides/K17A13097020/23.jpg",
+      "w": 354,
+      "h": 276
+     },
+     {
+      "src": "p2/guides/K17A13097020/24.jpg",
+      "w": 269,
+      "h": 232
+     },
+     {
+      "src": "p2/guides/K17A13097020/25.jpg",
+      "w": 553,
+      "h": 560
+     }
+    ]
+   },
+   {
+    "pos": "45",
+    "size": "52",
+    "place": null,
+    "tool": "ME",
+    "note": null,
+    "images": [
+     {
+      "src": "p2/guides/K17A13097020/26.jpg",
+      "w": 354,
+      "h": 276
+     },
+     {
+      "src": "p2/guides/K17A13097020/27.jpg",
+      "w": 269,
+      "h": 232
+     }
+    ]
+   },
+   {
+    "pos": "1",
+    "size": "11.5",
+    "place": null,
+    "tool": "N",
+    "note": null,
+    "images": [
+     {
+      "src": "p2/guides/K17A13097020/28.jpg",
+      "w": 442,
+      "h": 597
+     },
+     {
+      "src": "p2/guides/K17A13097020/29.jpg",
+      "w": 550,
+      "h": 632
+     }
+    ]
+   },
+   {
+    "pos": "5",
+    "size": "2.4",
+    "place": null,
+    "tool": "N",
+    "note": null,
+    "images": [
+     {
+      "src": "p2/guides/K17A13097020/30.jpg",
+      "w": 441,
+      "h": 599
+     },
+     {
+      "src": "p2/guides/K17A13097020/31.jpg",
+      "w": 608,
+      "h": 412
+     },
+     {
+      "src": "p2/guides/K17A13097020/32.jpg",
+      "w": 118,
+      "h": 109
+     }
+    ]
+   },
+   {
+    "pos": "27",
+    "size": "1.5",
+    "place": null,
+    "tool": "N",
+    "note": null,
+    "images": [
+     {
+      "src": "p2/guides/K17A13097020/33.jpg",
+      "w": 570,
+      "h": 520
+     }
+    ]
+   },
+   {
+    "pos": "2",
+    "size": "5.5",
+    "place": null,
+    "tool": "PG",
+    "note": null,
+    "images": [
+     {
+      "src": "p2/guides/K17A13097020/34.jpg",
+      "w": 442,
+      "h": 597
+     },
+     {
+      "src": "p2/guides/K17A13097020/35.jpg",
+      "w": 808,
+      "h": 444
+     }
+    ]
+   }
+  ]
+ },
+ "designChanges": [
+  {
+   "ref": "VS070501",
+   "parts": [
+    "H09A18000004"
+   ],
+   "rev": "A3",
+   "name": "ﾎﾞﾋﾞﾝLE",
+   "vendor": "PIN SHINE（ピンサイ）",
+   "result": "ok",
+   "resultText": "OK",
+   "requested": "2017-05-13",
+   "replied": "2017-05-29",
+   "issued": "2017-06-02",
+   "notice": "1706001",
+   "positions": []
+  },
+  {
+   "ref": "VS180502",
+   "parts": [
+    "H09A18000004"
+   ],
+   "rev": "A3",
+   "name": "ﾎﾞﾋﾞﾝLE",
+   "vendor": "NAKAU",
+   "result": "ok",
+   "resultText": "OK",
+   "requested": "2018-05-02",
+   "replied": "2018-05-02",
+   "issued": "2018-05-11",
+   "notice": "1805009",
+   "positions": []
+  },
+  {
+   "ref": "VS181206",
+   "parts": [
+    "H09A18000004"
+   ],
+   "rev": "A3",
+   "name": "BOBBIN LE",
+   "vendor": "PRONICS HA NOI",
+   "result": "ok",
+   "resultText": "OK",
+   "requested": "2018-12-13",
+   "replied": "2018-12-20",
+   "issued": "2019-05-24",
+   "notice": "1905009",
+   "positions": []
+  },
+  {
+   "ref": "VS200502",
+   "parts": [
+    "H09A18000004"
+   ],
+   "rev": "A3",
+   "name": "BOBBIN LE",
+   "vendor": "FUJI PLA",
+   "result": "ok",
+   "resultText": "OK",
+   "requested": "2020-05-13",
+   "replied": "2020-05-25",
+   "issued": "2020-06-04",
+   "notice": "2006001",
+   "positions": []
+  },
+  {
+   "ref": "VS220501",
+   "parts": [
+    "K17A13097020"
+   ],
+   "rev": "AA",
+   "name": "SETTER NAIL 50T-026",
+   "vendor": "SUN PLA",
+   "result": "ok",
+   "resultText": "OK",
+   "requested": "2022-05-31",
+   "replied": "2022-06-01",
+   "issued": "2022-06-07",
+   "notice": "2206002",
+   "positions": []
+  },
+  {
+   "ref": "VS220803",
+   "parts": [
+    "K17A13097020"
+   ],
+   "rev": "AA",
+   "name": "SETTER NAIL 50T-026",
+   "vendor": "SUN PLA",
+   "result": "ok",
+   "resultText": "OK",
+   "requested": "2022-08-20",
+   "replied": "2022-08-25",
+   "issued": "2022-08-30",
+   "notice": "2208015",
+   "positions": []
+  },
+  {
+   "ref": "VS231102",
+   "parts": [
+    "H09A18000004"
+   ],
+   "rev": "A3",
+   "name": "BOBBIN LE",
+   "vendor": "SMTV(PR)",
+   "result": "ok",
+   "resultText": "OK",
+   "requested": "2023-11-17",
+   "replied": "2023-11-21",
+   "issued": null,
+   "notice": null,
+   "positions": []
+  },
+  {
+   "ref": "VS240103",
+   "parts": [
+    "H09A18000004"
+   ],
+   "rev": "A3",
+   "name": "BOBBIN LE",
+   "vendor": "TAKASE",
+   "result": "ok",
+   "resultText": "OK",
+   "requested": "2021-01-10",
+   "replied": "2024-01-16",
+   "issued": "2024-01-18",
+   "notice": "2401002",
+   "positions": []
+  },
+  {
+   "ref": "VS241201",
+   "parts": [
+    "H09A18000004"
+   ],
+   "rev": "A3",
+   "name": "BOBBIN LE",
+   "vendor": "FUJI PLA",
+   "result": "ok",
+   "resultText": "OK",
+   "requested": "2024-12-12",
+   "replied": "2024-12-16",
+   "issued": null,
+   "notice": null,
+   "positions": []
+  },
+  {
+   "ref": "VS250201",
+   "parts": [
+    "H09A18000004"
+   ],
+   "rev": "A3",
+   "name": "BOBBIN LE",
+   "vendor": "FUJI PLA",
+   "result": "ok",
+   "resultText": "OK",
+   "requested": "2025-02-13",
+   "replied": "2025-02-20",
+   "issued": null,
+   "notice": null,
+   "positions": []
+  },
+  {
+   "ref": "VS250801",
+   "parts": [
+    "H09A18000004"
+   ],
+   "rev": "A3",
+   "name": "BOBBIN LE",
+   "vendor": "FUJI PLA",
+   "result": "ok",
+   "resultText": "OK",
+   "requested": "2025-08-12",
+   "replied": "2025-08-21",
+   "issued": null,
+   "notice": null,
+   "positions": []
+  },
+  {
+   "ref": "VS260803",
+   "parts": [
+    "H09A18000004"
+   ],
+   "rev": "A3",
+   "name": "BOBBIN LE",
+   "vendor": "TAKASE",
+   "result": "ok",
+   "resultText": "OK",
+   "requested": "2026-08-13",
+   "replied": "2026-08-18",
+   "issued": null,
+   "notice": null,
+   "positions": []
+  },
+  {
+   "ref": "VS260901",
+   "parts": [
+    "H07A13000011"
+   ],
+   "rev": "A3",
+   "name": "8J SHAFT 50T",
+   "vendor": "SUNPLA",
+   "result": "ok",
+   "resultText": "OK",
+   "requested": "2026-08-27",
+   "replied": "2026-09-08",
+   "issued": null,
+   "notice": null,
+   "positions": []
+  }
+ ],
+ "ncc": {
+  "H07A13000011": [
+   {
+    "file": "H07A13000011 Ngày 26.07.2026.xlsx",
+    "measured": "2026-07-26",
+    "produced": "2026-07-26",
+    "points": {
+     "2": [
+      11.218,
+      11.204,
+      11.212,
+      11.204,
+      11.204,
+      11.204
+     ],
+     "5": [
+      0.073,
+      0.097,
+      0.059
+     ],
+     "9": [
+      8.05,
+      8.05,
+      8.04,
+      8.06,
+      8.08,
+      8.07,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.8,
+      9.78,
+      9.78
+     ],
+     "13": [
+      10.467,
+      10.432,
+      10.356
+     ],
+     "14": [
+      9.78,
+      9.75,
+      9.8
+     ],
+     "32": [
+      9.15,
+      9.156,
+      9.152,
+      9.126,
+      9.095,
+      9.115
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.03,
+      17.97,
+      18.0
+     ],
+     "44": [
+      10.01,
+      10.06,
+      10.01
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "1001": [
+      0.024,
+      0.027,
+      0.031
+     ],
+     "1002": [
+      0.018,
+      0.021,
+      0.035
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "5": [
+      9,
+      10,
+      11
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "12": [
+      9,
+      10,
+      11
+     ],
+     "13": [
+      9,
+      10,
+      11
+     ],
+     "14": [
+      9,
+      10,
+      11
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "38": [
+      9,
+      10,
+      11
+     ],
+     "44": [
+      9,
+      10,
+      11
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "1001": [
+      9,
+      10,
+      11
+     ],
+     "1002": [
+      9,
+      10,
+      11
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 26.07.2026.xlsx",
+    "measured": "2026-07-26",
+    "produced": "2026-07-26",
+    "points": {
+     "2": [
+      11.195,
+      11.212,
+      11.212,
+      11.212
+     ],
+     "5": [
+      0.063,
+      0.05
+     ],
+     "9": [
+      8.05,
+      8.04,
+      8.08,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.76,
+      9.78
+     ],
+     "13": [
+      10.45,
+      10.441
+     ],
+     "14": [
+      9.74,
+      9.78
+     ],
+     "32": [
+      9.158,
+      9.155,
+      9.135,
+      9.135
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      17.97,
+      18.02
+     ],
+     "44": [
+      10.05,
+      10.07
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "1001": [
+      0.024,
+      0.011
+     ],
+     "1002": [
+      0.023,
+      0.019
+     ]
+    },
+    "cavs": {
+     "2": [
+      10,
+      11,
+      10,
+      11
+     ],
+     "5": [
+      10,
+      11
+     ],
+     "9": [
+      10,
+      11,
+      10,
+      11,
+      10,
+      11,
+      10,
+      11
+     ],
+     "12": [
+      10,
+      11
+     ],
+     "13": [
+      10,
+      11
+     ],
+     "14": [
+      10,
+      11
+     ],
+     "32": [
+      10,
+      11,
+      10,
+      11
+     ],
+     "33": [
+      10,
+      11,
+      10,
+      11,
+      10,
+      11,
+      10,
+      11
+     ],
+     "38": [
+      10,
+      11
+     ],
+     "44": [
+      10,
+      11
+     ],
+     "56": [
+      10,
+      11,
+      10,
+      11,
+      10,
+      11,
+      10,
+      11
+     ],
+     "1001": [
+      10,
+      11
+     ],
+     "1002": [
+      10,
+      11
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 18.08.2026.xlsx",
+    "measured": "2026-08-18",
+    "produced": "2026-08-18",
+    "points": {
+     "2": [
+      11.198,
+      11.205,
+      11.205,
+      11.205
+     ],
+     "5": [
+      0.046,
+      0.071
+     ],
+     "9": [
+      8.04,
+      8.04,
+      8.06,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.75,
+      9.75
+     ],
+     "13": [
+      10.52,
+      10.448
+     ],
+     "14": [
+      9.78,
+      9.78
+     ],
+     "32": [
+      9.163,
+      9.171,
+      9.115,
+      9.115
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.03,
+      18.02
+     ],
+     "44": [
+      10.03,
+      10.02
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.76,
+      6.76
+     ],
+     "1001": [
+      0.028,
+      0.032
+     ],
+     "1002": [
+      0.031,
+      0.04
+     ]
+    },
+    "cavs": {
+     "2": [
+      11,
+      12,
+      11,
+      12
+     ],
+     "5": [
+      11,
+      12
+     ],
+     "9": [
+      11,
+      12,
+      11,
+      12,
+      11,
+      12,
+      11,
+      12
+     ],
+     "12": [
+      11,
+      12
+     ],
+     "13": [
+      11,
+      12
+     ],
+     "14": [
+      11,
+      12
+     ],
+     "32": [
+      11,
+      12,
+      11,
+      12
+     ],
+     "33": [
+      11,
+      12,
+      11,
+      12,
+      11,
+      12,
+      11,
+      12
+     ],
+     "38": [
+      11,
+      12
+     ],
+     "44": [
+      11,
+      12
+     ],
+     "56": [
+      11,
+      12,
+      11,
+      12,
+      11,
+      12,
+      11,
+      12
+     ],
+     "1001": [
+      11,
+      12
+     ],
+     "1002": [
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 19.08.2026.xlsx",
+    "measured": "2026-08-19",
+    "produced": "2026-08-19",
+    "points": {
+     "2": [
+      11.201,
+      11.198,
+      11.198,
+      11.198
+     ],
+     "5": [
+      0.054,
+      0.073
+     ],
+     "9": [
+      8.04,
+      8.04,
+      8.06,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.76,
+      9.76
+     ],
+     "13": [
+      10.517,
+      10.414
+     ],
+     "14": [
+      9.78,
+      9.79
+     ],
+     "32": [
+      9.174,
+      9.169,
+      9.169,
+      9.169
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.02,
+      18.03
+     ],
+     "44": [
+      10.02,
+      10.04
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.76,
+      6.76
+     ],
+     "1001": [
+      0.032,
+      0.026
+     ],
+     "1002": [
+      0.029,
+      0.027
+     ]
+    },
+    "cavs": {
+     "2": [
+      11,
+      12,
+      11,
+      12
+     ],
+     "5": [
+      11,
+      12
+     ],
+     "9": [
+      11,
+      12,
+      11,
+      12,
+      11,
+      12,
+      11,
+      12
+     ],
+     "12": [
+      11,
+      12
+     ],
+     "13": [
+      11,
+      12
+     ],
+     "14": [
+      11,
+      12
+     ],
+     "32": [
+      11,
+      12,
+      11,
+      12
+     ],
+     "33": [
+      11,
+      12,
+      11,
+      12,
+      11,
+      12,
+      11,
+      12
+     ],
+     "38": [
+      11,
+      12
+     ],
+     "44": [
+      11,
+      12
+     ],
+     "56": [
+      11,
+      12,
+      11,
+      12,
+      11,
+      12,
+      11,
+      12
+     ],
+     "1001": [
+      11,
+      12
+     ],
+     "1002": [
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 19.08.2026.xlsx",
+    "measured": "2026-08-19",
+    "produced": "2026-08-19",
+    "points": {
+     "2": [
+      11.201,
+      11.198,
+      11.198,
+      11.198
+     ],
+     "5": [
+      0.054,
+      0.073
+     ],
+     "9": [
+      8.04,
+      8.04,
+      8.06,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.76,
+      9.76
+     ],
+     "13": [
+      10.517,
+      10.414
+     ],
+     "14": [
+      9.78,
+      9.79
+     ],
+     "32": [
+      9.174,
+      9.169,
+      9.169,
+      9.169
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.02,
+      18.03
+     ],
+     "44": [
+      10.02,
+      10.04
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.76,
+      6.76
+     ],
+     "1001": [
+      0.032,
+      0.026
+     ],
+     "1002": [
+      0.029,
+      0.027
+     ]
+    },
+    "cavs": {
+     "2": [
+      11,
+      12,
+      11,
+      12
+     ],
+     "5": [
+      11,
+      12
+     ],
+     "9": [
+      11,
+      12,
+      11,
+      12,
+      11,
+      12,
+      11,
+      12
+     ],
+     "12": [
+      11,
+      12
+     ],
+     "13": [
+      11,
+      12
+     ],
+     "14": [
+      11,
+      12
+     ],
+     "32": [
+      11,
+      12,
+      11,
+      12
+     ],
+     "33": [
+      11,
+      12,
+      11,
+      12,
+      11,
+      12,
+      11,
+      12
+     ],
+     "38": [
+      11,
+      12
+     ],
+     "44": [
+      11,
+      12
+     ],
+     "56": [
+      11,
+      12,
+      11,
+      12,
+      11,
+      12,
+      11,
+      12
+     ],
+     "1001": [
+      11,
+      12
+     ],
+     "1002": [
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 25.08.2026.xlsx",
+    "measured": "2026-08-25",
+    "produced": "2026-08-25",
+    "points": {
+     "2": [
+      11.213,
+      11.19,
+      11.208,
+      11.208,
+      11.208,
+      11.208,
+      11.208,
+      11.208
+     ],
+     "5": [
+      0.069,
+      0.046,
+      0.031,
+      0.053
+     ],
+     "9": [
+      8.04,
+      8.06,
+      8.05,
+      8.04,
+      8.06,
+      8.08,
+      8.07,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.76,
+      9.79,
+      9.79,
+      9.79
+     ],
+     "13": [
+      10.532,
+      10.503,
+      10.374,
+      10.374
+     ],
+     "14": [
+      9.8,
+      9.79,
+      9.78,
+      9.79
+     ],
+     "32": [
+      9.154,
+      9.165,
+      9.17,
+      9.156,
+      9.137,
+      9.137,
+      9.137,
+      9.137
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.05,
+      18.0,
+      18.03,
+      18.01
+     ],
+     "44": [
+      10.06,
+      10.06,
+      10.04,
+      10.05
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "1001": [
+      0.039,
+      0.03,
+      0.028,
+      0.037
+     ],
+     "1002": [
+      0.027,
+      0.021,
+      0.034,
+      0.0278
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "5": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "12": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "13": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "14": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "38": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "44": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "1001": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "1002": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 27.08.2026.xlsx",
+    "measured": "2026-08-27",
+    "produced": "2026-08-27",
+    "points": {
+     "2": [
+      11.211,
+      11.206,
+      11.192,
+      11.195,
+      11.195,
+      11.195,
+      11.195,
+      11.195
+     ],
+     "5": [
+      0.087,
+      0.062,
+      0.049,
+      0.085
+     ],
+     "9": [
+      8.04,
+      8.06,
+      8.04,
+      8.04,
+      8.06,
+      8.08,
+      8.06,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.74,
+      9.74,
+      9.73,
+      9.72
+     ],
+     "13": [
+      10.449,
+      10.491,
+      10.346,
+      10.37
+     ],
+     "14": [
+      9.75,
+      9.74,
+      9.76,
+      9.76
+     ],
+     "32": [
+      9.158,
+      9.153,
+      9.159,
+      9.153,
+      9.136,
+      9.136,
+      9.136,
+      9.136
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59
+     ],
+     "38": [
+      18.09,
+      17.98,
+      18.03,
+      18.02
+     ],
+     "44": [
+      10.08,
+      9.99,
+      10.02,
+      10.02
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76
+     ],
+     "1001": [
+      0.034,
+      0.036,
+      0.028,
+      0.025
+     ],
+     "1002": [
+      0.028,
+      0.028,
+      0.026,
+      0.029
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "5": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "12": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "13": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "14": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "38": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "44": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "1001": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "1002": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 28.08.2026.xlsx",
+    "measured": "2026-08-28",
+    "produced": "2026-08-28",
+    "points": {
+     "2": [
+      11.211,
+      11.206,
+      11.192,
+      11.195,
+      11.195,
+      11.195,
+      11.195,
+      11.195
+     ],
+     "5": [
+      0.087,
+      0.062,
+      0.049,
+      0.085
+     ],
+     "9": [
+      8.04,
+      8.06,
+      8.04,
+      8.04,
+      8.06,
+      8.08,
+      8.06,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.74,
+      9.74,
+      9.73,
+      9.72
+     ],
+     "13": [
+      10.449,
+      10.491,
+      10.346,
+      10.37
+     ],
+     "14": [
+      9.75,
+      9.74,
+      9.76,
+      9.76
+     ],
+     "32": [
+      9.158,
+      9.153,
+      9.159,
+      9.153,
+      9.136,
+      9.136,
+      9.136,
+      9.136
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59
+     ],
+     "38": [
+      18.09,
+      17.98,
+      18.03,
+      18.02
+     ],
+     "44": [
+      10.08,
+      9.99,
+      10.02,
+      10.02
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76
+     ],
+     "1001": [
+      0.034,
+      0.036,
+      0.028,
+      0.025
+     ],
+     "1002": [
+      0.028,
+      0.028,
+      0.026,
+      0.029
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "5": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "12": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "13": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "14": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "38": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "44": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "1001": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "1002": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 28.08.2026.xlsx",
+    "measured": "2026-08-28",
+    "produced": "2026-08-28",
+    "points": {
+     "2": [
+      11.211,
+      11.206,
+      11.192,
+      11.195,
+      11.195,
+      11.195,
+      11.195,
+      11.195
+     ],
+     "5": [
+      0.087,
+      0.062,
+      0.049,
+      0.085
+     ],
+     "9": [
+      8.04,
+      8.06,
+      8.04,
+      8.04,
+      8.06,
+      8.08,
+      8.06,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.74,
+      9.74,
+      9.73,
+      9.72
+     ],
+     "13": [
+      10.449,
+      10.491,
+      10.346,
+      10.37
+     ],
+     "14": [
+      9.75,
+      9.74,
+      9.76,
+      9.76
+     ],
+     "32": [
+      9.158,
+      9.153,
+      9.159,
+      9.153,
+      9.136,
+      9.136,
+      9.136,
+      9.136
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59
+     ],
+     "38": [
+      18.09,
+      17.98,
+      18.03,
+      18.02
+     ],
+     "44": [
+      10.08,
+      9.99,
+      10.02,
+      10.02
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76
+     ],
+     "1001": [
+      0.034,
+      0.036,
+      0.028,
+      0.025
+     ],
+     "1002": [
+      0.028,
+      0.028,
+      0.026,
+      0.029
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "5": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "12": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "13": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "14": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "38": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "44": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "1001": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "1002": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 29.08.2026.xlsx",
+    "measured": "2026-08-29",
+    "produced": "2026-08-29",
+    "points": {
+     "2": [
+      11.213,
+      11.179,
+      11.202,
+      11.208,
+      11.208,
+      11.208,
+      11.208,
+      11.208
+     ],
+     "5": [
+      0.094,
+      0.063,
+      0.041,
+      0.082
+     ],
+     "9": [
+      8.04,
+      8.06,
+      8.05,
+      8.05,
+      8.06,
+      8.08,
+      8.07,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.79,
+      9.75,
+      9.8,
+      9.79
+     ],
+     "13": [
+      10.431,
+      10.438,
+      10.392,
+      10.465
+     ],
+     "14": [
+      9.8,
+      9.8,
+      9.77,
+      9.79
+     ],
+     "32": [
+      9.15,
+      9.166,
+      9.163,
+      9.161,
+      9.161,
+      9.161,
+      9.161,
+      9.161
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59
+     ],
+     "38": [
+      18.06,
+      17.98,
+      18.0,
+      18.01
+     ],
+     "44": [
+      10.05,
+      10.04,
+      10.06,
+      10.02
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "1001": [
+      0.024,
+      0.031,
+      0.039,
+      0.031
+     ],
+     "1002": [
+      0.022,
+      0.028,
+      0.022,
+      0.027
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "5": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "12": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "13": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "14": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "38": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "44": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "1001": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "1002": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 30.08.2026.xlsx",
+    "measured": "2026-08-30",
+    "produced": "2026-08-30",
+    "points": {
+     "2": [
+      11.213,
+      11.179,
+      11.202,
+      11.208,
+      11.208,
+      11.208,
+      11.208,
+      11.208
+     ],
+     "5": [
+      0.094,
+      0.063,
+      0.041,
+      0.082
+     ],
+     "9": [
+      8.04,
+      8.06,
+      8.05,
+      8.05,
+      8.06,
+      8.08,
+      8.07,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.79,
+      9.75,
+      9.8,
+      9.79
+     ],
+     "13": [
+      10.431,
+      10.438,
+      10.392,
+      10.465
+     ],
+     "14": [
+      9.8,
+      9.8,
+      9.77,
+      9.79
+     ],
+     "32": [
+      9.15,
+      9.166,
+      9.163,
+      9.161,
+      9.161,
+      9.161,
+      9.161,
+      9.161
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59
+     ],
+     "38": [
+      18.06,
+      17.98,
+      18.0,
+      18.01
+     ],
+     "44": [
+      10.05,
+      10.04,
+      10.06,
+      10.02
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "1001": [
+      0.024,
+      0.031,
+      0.039,
+      0.031
+     ],
+     "1002": [
+      0.022,
+      0.028,
+      0.022,
+      0.027
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "5": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "12": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "13": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "14": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "38": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "44": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "1001": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "1002": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 03.09.2026.xlsx",
+    "measured": "2026-09-03",
+    "produced": "2026-09-03",
+    "points": {
+     "2": [
+      11.209,
+      11.206,
+      11.201,
+      11.192,
+      11.192,
+      11.192,
+      11.192,
+      11.192
+     ],
+     "5": [
+      0.092,
+      0.056,
+      0.035,
+      0.089
+     ],
+     "9": [
+      8.04,
+      8.05,
+      8.04,
+      8.04,
+      8.06,
+      8.08,
+      8.06,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.76,
+      9.74,
+      9.75,
+      9.74
+     ],
+     "13": [
+      10.513,
+      10.513,
+      10.421,
+      10.413
+     ],
+     "14": [
+      9.75,
+      9.73,
+      9.76,
+      9.76
+     ],
+     "32": [
+      9.153,
+      9.156,
+      9.154,
+      9.152,
+      9.134,
+      9.134,
+      9.134,
+      9.134
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.06,
+      17.98,
+      18.03,
+      17.99
+     ],
+     "44": [
+      10.06,
+      9.99,
+      10.03,
+      10.01
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76
+     ],
+     "1001": [
+      0.029,
+      0.029,
+      0.027,
+      0.03
+     ],
+     "1002": [
+      0.033,
+      0.031,
+      0.026,
+      0.028
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "5": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "12": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "13": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "14": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "38": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "44": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "1001": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "1002": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 03.09.2026.xlsx",
+    "measured": "2026-09-03",
+    "produced": "2026-09-03",
+    "points": {
+     "2": [
+      11.209,
+      11.206,
+      11.201,
+      11.192,
+      11.192,
+      11.192,
+      11.192,
+      11.192
+     ],
+     "5": [
+      0.092,
+      0.056,
+      0.035,
+      0.089
+     ],
+     "9": [
+      8.04,
+      8.05,
+      8.04,
+      8.04,
+      8.06,
+      8.08,
+      8.06,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.76,
+      9.74,
+      9.75,
+      9.74
+     ],
+     "13": [
+      10.513,
+      10.513,
+      10.421,
+      10.413
+     ],
+     "14": [
+      9.75,
+      9.73,
+      9.76,
+      9.76
+     ],
+     "32": [
+      9.153,
+      9.156,
+      9.154,
+      9.152,
+      9.134,
+      9.134,
+      9.134,
+      9.134
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.06,
+      17.98,
+      18.03,
+      17.99
+     ],
+     "44": [
+      10.06,
+      9.99,
+      10.03,
+      10.01
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76
+     ],
+     "1001": [
+      0.029,
+      0.029,
+      0.027,
+      0.03
+     ],
+     "1002": [
+      0.033,
+      0.031,
+      0.026,
+      0.028
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "5": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "12": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "13": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "14": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "38": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "44": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "1001": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "1002": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 05.09.2026.xlsx",
+    "measured": "2026-09-05",
+    "produced": "2026-09-05",
+    "points": {
+     "2": [
+      11.202,
+      11.192,
+      11.198,
+      11.195,
+      11.195,
+      11.195,
+      11.195,
+      11.195
+     ],
+     "5": [
+      0.098,
+      0.079,
+      0.034,
+      0.083
+     ],
+     "9": [
+      8.04,
+      8.05,
+      8.04,
+      8.04,
+      8.06,
+      8.08,
+      8.06,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.75,
+      9.74,
+      9.74,
+      9.75
+     ],
+     "13": [
+      10.472,
+      10.495,
+      10.377,
+      10.365
+     ],
+     "14": [
+      9.76,
+      9.71,
+      9.77,
+      9.76
+     ],
+     "32": [
+      9.161,
+      9.162,
+      9.162,
+      9.158,
+      9.133,
+      9.133,
+      9.133,
+      9.133
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.07,
+      17.99,
+      18.02,
+      18.0
+     ],
+     "44": [
+      10.07,
+      9.99,
+      10.03,
+      10.02
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76
+     ],
+     "1001": [
+      0.024,
+      0.021,
+      0.024,
+      0.026
+     ],
+     "1002": [
+      0.018,
+      0.016,
+      0.031,
+      0.022
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "5": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "12": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "13": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "14": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "38": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "44": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "1001": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "1002": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 05.09.2026.xlsx",
+    "measured": "2026-09-05",
+    "produced": "2026-09-05",
+    "points": {
+     "2": [
+      11.202,
+      11.192,
+      11.198,
+      11.195,
+      11.195,
+      11.195,
+      11.195,
+      11.195
+     ],
+     "5": [
+      0.098,
+      0.079,
+      0.034,
+      0.083
+     ],
+     "9": [
+      8.04,
+      8.05,
+      8.04,
+      8.04,
+      8.06,
+      8.08,
+      8.06,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.75,
+      9.74,
+      9.74,
+      9.75
+     ],
+     "13": [
+      10.472,
+      10.495,
+      10.377,
+      10.365
+     ],
+     "14": [
+      9.76,
+      9.71,
+      9.77,
+      9.76
+     ],
+     "32": [
+      9.161,
+      9.162,
+      9.162,
+      9.158,
+      9.133,
+      9.133,
+      9.133,
+      9.133
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.07,
+      17.99,
+      18.02,
+      18.0
+     ],
+     "44": [
+      10.07,
+      9.99,
+      10.03,
+      10.02
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76
+     ],
+     "1001": [
+      0.024,
+      0.021,
+      0.024,
+      0.026
+     ],
+     "1002": [
+      0.018,
+      0.016,
+      0.031,
+      0.022
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "5": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "12": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "13": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "14": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "38": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "44": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "1001": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "1002": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 07.09.2026.xlsx",
+    "measured": "2026-09-08",
+    "produced": "2026-09-08",
+    "points": {
+     "2": [
+      11.197,
+      11.204,
+      11.198,
+      11.198,
+      11.198,
+      11.198
+     ],
+     "5": [
+      0.095,
+      0.068,
+      0.052
+     ],
+     "9": [
+      8.04,
+      8.05,
+      8.04,
+      8.06,
+      8.08,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.74,
+      9.74,
+      9.74
+     ],
+     "13": [
+      10.446,
+      10.467,
+      10.406
+     ],
+     "14": [
+      9.73,
+      9.71,
+      9.77
+     ],
+     "32": [
+      9.158,
+      9.163,
+      9.153,
+      9.129,
+      9.129,
+      9.129
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.06,
+      17.97,
+      18.03
+     ],
+     "44": [
+      10.07,
+      9.98,
+      10.03
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "1001": [
+      0.032,
+      0.029,
+      0.026
+     ],
+     "1002": [
+      0.028,
+      0.033,
+      0.029
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "5": [
+      9,
+      10,
+      11
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "12": [
+      9,
+      10,
+      11
+     ],
+     "13": [
+      9,
+      10,
+      11
+     ],
+     "14": [
+      9,
+      10,
+      11
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "38": [
+      9,
+      10,
+      11
+     ],
+     "44": [
+      9,
+      10,
+      11
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "1001": [
+      9,
+      10,
+      11
+     ],
+     "1002": [
+      9,
+      10,
+      11
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 08.09.2026.xlsx",
+    "measured": "2026-09-08",
+    "produced": "2026-09-08",
+    "points": {
+     "2": [
+      11.197,
+      11.204,
+      11.198,
+      11.198,
+      11.198,
+      11.198
+     ],
+     "5": [
+      0.095,
+      0.068,
+      0.052
+     ],
+     "9": [
+      8.04,
+      8.05,
+      8.04,
+      8.06,
+      8.08,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.74,
+      9.74,
+      9.74
+     ],
+     "13": [
+      10.446,
+      10.467,
+      10.406
+     ],
+     "14": [
+      9.73,
+      9.71,
+      9.77
+     ],
+     "32": [
+      9.158,
+      9.163,
+      9.153,
+      9.129,
+      9.129,
+      9.129
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.06,
+      17.97,
+      18.03
+     ],
+     "44": [
+      10.07,
+      9.98,
+      10.03
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "1001": [
+      0.032,
+      0.029,
+      0.026
+     ],
+     "1002": [
+      0.028,
+      0.033,
+      0.029
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "5": [
+      9,
+      10,
+      11
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "12": [
+      9,
+      10,
+      11
+     ],
+     "13": [
+      9,
+      10,
+      11
+     ],
+     "14": [
+      9,
+      10,
+      11
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "38": [
+      9,
+      10,
+      11
+     ],
+     "44": [
+      9,
+      10,
+      11
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "1001": [
+      9,
+      10,
+      11
+     ],
+     "1002": [
+      9,
+      10,
+      11
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 07.09.2026.xlsx",
+    "measured": "2026-09-08",
+    "produced": "2026-09-08",
+    "points": {
+     "2": [
+      11.197,
+      11.204,
+      11.198,
+      11.198,
+      11.198,
+      11.198
+     ],
+     "5": [
+      0.095,
+      0.068,
+      0.052
+     ],
+     "9": [
+      8.04,
+      8.05,
+      8.04,
+      8.06,
+      8.08,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.74,
+      9.74,
+      9.74
+     ],
+     "13": [
+      10.446,
+      10.467,
+      10.406
+     ],
+     "14": [
+      9.73,
+      9.71,
+      9.77
+     ],
+     "32": [
+      9.158,
+      9.163,
+      9.153,
+      9.129,
+      9.129,
+      9.129
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.06,
+      17.97,
+      18.03
+     ],
+     "44": [
+      10.07,
+      9.98,
+      10.03
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "1001": [
+      0.032,
+      0.029,
+      0.026
+     ],
+     "1002": [
+      0.028,
+      0.033,
+      0.029
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "5": [
+      9,
+      10,
+      11
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "12": [
+      9,
+      10,
+      11
+     ],
+     "13": [
+      9,
+      10,
+      11
+     ],
+     "14": [
+      9,
+      10,
+      11
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "38": [
+      9,
+      10,
+      11
+     ],
+     "44": [
+      9,
+      10,
+      11
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "1001": [
+      9,
+      10,
+      11
+     ],
+     "1002": [
+      9,
+      10,
+      11
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 08.09.2026.xlsx",
+    "measured": "2026-09-08",
+    "produced": "2026-09-08",
+    "points": {
+     "2": [
+      11.197,
+      11.204,
+      11.198,
+      11.198,
+      11.198,
+      11.198
+     ],
+     "5": [
+      0.095,
+      0.068,
+      0.052
+     ],
+     "9": [
+      8.04,
+      8.05,
+      8.04,
+      8.06,
+      8.08,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.74,
+      9.74,
+      9.74
+     ],
+     "13": [
+      10.446,
+      10.467,
+      10.406
+     ],
+     "14": [
+      9.73,
+      9.71,
+      9.77
+     ],
+     "32": [
+      9.158,
+      9.163,
+      9.153,
+      9.129,
+      9.129,
+      9.129
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.06,
+      17.97,
+      18.03
+     ],
+     "44": [
+      10.07,
+      9.98,
+      10.03
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "1001": [
+      0.032,
+      0.029,
+      0.026
+     ],
+     "1002": [
+      0.028,
+      0.033,
+      0.029
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "5": [
+      9,
+      10,
+      11
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "12": [
+      9,
+      10,
+      11
+     ],
+     "13": [
+      9,
+      10,
+      11
+     ],
+     "14": [
+      9,
+      10,
+      11
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "38": [
+      9,
+      10,
+      11
+     ],
+     "44": [
+      9,
+      10,
+      11
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "1001": [
+      9,
+      10,
+      11
+     ],
+     "1002": [
+      9,
+      10,
+      11
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 10.09.2026.xlsx",
+    "measured": "2026-09-10",
+    "produced": "2026-09-10",
+    "points": {
+     "2": [
+      11.205,
+      11.194,
+      11.203,
+      11.203,
+      11.203,
+      11.203
+     ],
+     "5": [
+      0.092,
+      0.058,
+      0.032
+     ],
+     "9": [
+      8.04,
+      8.06,
+      8.05,
+      8.06,
+      8.08,
+      8.07,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.77,
+      9.76,
+      9.75
+     ],
+     "13": [
+      10.424,
+      10.434,
+      10.369
+     ],
+     "14": [
+      9.78,
+      9.74,
+      9.77
+     ],
+     "32": [
+      9.158,
+      9.158,
+      9.159,
+      9.136,
+      9.136,
+      9.136
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.07,
+      17.98,
+      18.03
+     ],
+     "44": [
+      10.07,
+      9.98,
+      10.04
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76
+     ],
+     "1001": [
+      0.028,
+      0.029,
+      0.03
+     ],
+     "1002": [
+      0.026,
+      0.032,
+      0.035
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "5": [
+      9,
+      10,
+      11
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "12": [
+      9,
+      10,
+      11
+     ],
+     "13": [
+      9,
+      10,
+      11
+     ],
+     "14": [
+      9,
+      10,
+      11
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "38": [
+      9,
+      10,
+      11
+     ],
+     "44": [
+      9,
+      10,
+      11
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "1001": [
+      9,
+      10,
+      11
+     ],
+     "1002": [
+      9,
+      10,
+      11
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 17.09.2026.xlsx",
+    "measured": "2026-09-17",
+    "produced": "2026-09-17",
+    "points": {
+     "2": [
+      11.203,
+      11.198,
+      11.201,
+      11.201,
+      11.201,
+      11.201
+     ],
+     "5": [
+      0.093,
+      0.058,
+      0.033
+     ],
+     "9": [
+      8.04,
+      8.05,
+      8.04,
+      8.06,
+      8.08,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.75,
+      9.74,
+      9.74
+     ],
+     "13": [
+      10.523,
+      10.51,
+      10.469
+     ],
+     "14": [
+      9.74,
+      9.71,
+      9.75
+     ],
+     "32": [
+      9.162,
+      9.164,
+      9.155,
+      9.135,
+      9.135,
+      9.135
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.07,
+      17.98,
+      18.02
+     ],
+     "44": [
+      10.07,
+      9.99,
+      10.02
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76
+     ],
+     "1001": [
+      0.028,
+      0.026,
+      0.029
+     ],
+     "1002": [
+      0.032,
+      0.031,
+      0.027
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "5": [
+      9,
+      10,
+      11
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "12": [
+      9,
+      10,
+      11
+     ],
+     "13": [
+      9,
+      10,
+      11
+     ],
+     "14": [
+      9,
+      10,
+      11
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "38": [
+      9,
+      10,
+      11
+     ],
+     "44": [
+      9,
+      10,
+      11
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "1001": [
+      9,
+      10,
+      11
+     ],
+     "1002": [
+      9,
+      10,
+      11
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 19.09.2026.xlsx",
+    "measured": "2026-09-19",
+    "produced": "2026-09-19",
+    "points": {
+     "2": [
+      11.197,
+      11.193,
+      11.201,
+      11.184,
+      11.184,
+      11.184
+     ],
+     "5": [
+      0.089,
+      0.052,
+      0.05
+     ],
+     "9": [
+      8.04,
+      8.05,
+      8.04,
+      8.05,
+      8.08,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.76,
+      9.75,
+      9.75
+     ],
+     "13": [
+      10.389,
+      10.371,
+      10.405
+     ],
+     "14": [
+      9.77,
+      9.72,
+      9.77
+     ],
+     "32": [
+      9.152,
+      9.156,
+      9.162,
+      9.126,
+      9.126,
+      9.126
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.06,
+      17.98,
+      18.01
+     ],
+     "44": [
+      10.06,
+      9.98,
+      10.02
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76
+     ],
+     "1001": [
+      0.032,
+      0.028,
+      0.031
+     ],
+     "1002": [
+      0.028,
+      0.032,
+      0.029
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "5": [
+      9,
+      10,
+      11
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "12": [
+      9,
+      10,
+      11
+     ],
+     "13": [
+      9,
+      10,
+      11
+     ],
+     "14": [
+      9,
+      10,
+      11
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "38": [
+      9,
+      10,
+      11
+     ],
+     "44": [
+      9,
+      10,
+      11
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "1001": [
+      9,
+      10,
+      11
+     ],
+     "1002": [
+      9,
+      10,
+      11
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 20.09.2026.xlsx",
+    "measured": "2026-09-20",
+    "produced": "2026-09-20",
+    "points": {
+     "2": [
+      11.197,
+      11.193,
+      11.201,
+      11.184,
+      11.184,
+      11.184
+     ],
+     "5": [
+      0.089,
+      0.052,
+      0.05
+     ],
+     "9": [
+      8.04,
+      8.05,
+      8.04,
+      8.05,
+      8.08,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.76,
+      9.75,
+      9.75
+     ],
+     "13": [
+      10.389,
+      10.371,
+      10.405
+     ],
+     "14": [
+      9.77,
+      9.72,
+      9.77
+     ],
+     "32": [
+      9.152,
+      9.156,
+      9.162,
+      9.126,
+      9.126,
+      9.126
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.06,
+      17.98,
+      18.01
+     ],
+     "44": [
+      10.06,
+      9.98,
+      10.02
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76
+     ],
+     "1001": [
+      0.032,
+      0.028,
+      0.031
+     ],
+     "1002": [
+      0.028,
+      0.032,
+      0.029
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "5": [
+      9,
+      10,
+      11
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "12": [
+      9,
+      10,
+      11
+     ],
+     "13": [
+      9,
+      10,
+      11
+     ],
+     "14": [
+      9,
+      10,
+      11
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "38": [
+      9,
+      10,
+      11
+     ],
+     "44": [
+      9,
+      10,
+      11
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11,
+      9,
+      10,
+      11
+     ],
+     "1001": [
+      9,
+      10,
+      11
+     ],
+     "1002": [
+      9,
+      10,
+      11
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 25.09.2026.xlsx",
+    "measured": "2026-09-25",
+    "produced": "2026-09-25",
+    "points": {
+     "2": [
+      11.202,
+      11.194,
+      11.203,
+      11.197,
+      11.197,
+      11.197,
+      11.197,
+      11.197
+     ],
+     "5": [
+      0.091,
+      0.047,
+      0.057,
+      0.093
+     ],
+     "9": [
+      8.04,
+      8.06,
+      8.04,
+      8.04,
+      8.06,
+      8.08,
+      8.06,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.76,
+      9.76,
+      9.75,
+      9.78
+     ],
+     "13": [
+      10.303,
+      10.372,
+      10.316,
+      10.344
+     ],
+     "14": [
+      9.78,
+      9.76,
+      9.78,
+      9.8
+     ],
+     "32": [
+      9.161,
+      9.15,
+      9.152,
+      9.152,
+      9.127,
+      9.127,
+      9.127,
+      9.127
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.04,
+      17.95,
+      17.95,
+      17.97
+     ],
+     "44": [
+      10.06,
+      10.03,
+      10.06,
+      10.04
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "1001": [
+      0.017,
+      0.021,
+      0.014,
+      0.02
+     ],
+     "1002": [
+      0.015,
+      0.017,
+      0.018,
+      0.016
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "5": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "12": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "13": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "14": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "38": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "44": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "1001": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "1002": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 26.09.2026.xlsx",
+    "measured": "2026-09-26",
+    "produced": "2026-09-26",
+    "points": {
+     "2": [
+      11.197,
+      11.193,
+      11.201,
+      11.184,
+      11.184,
+      11.184,
+      11.184,
+      11.184
+     ],
+     "5": [
+      0.089,
+      0.052,
+      0.05,
+      0.101
+     ],
+     "9": [
+      8.04,
+      8.05,
+      8.04,
+      8.04,
+      8.05,
+      8.08,
+      8.06,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.76,
+      9.75,
+      9.75,
+      9.76
+     ],
+     "13": [
+      10.389,
+      10.371,
+      10.405,
+      10.37
+     ],
+     "14": [
+      9.77,
+      9.72,
+      9.77,
+      9.78
+     ],
+     "32": [
+      9.152,
+      9.156,
+      9.162,
+      9.153,
+      9.126,
+      9.126,
+      9.126,
+      9.126
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.06,
+      17.98,
+      18.01,
+      17.99
+     ],
+     "44": [
+      10.06,
+      9.98,
+      10.02,
+      10.0
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76
+     ],
+     "1001": [
+      0.032,
+      0.028,
+      0.031,
+      0.028
+     ],
+     "1002": [
+      0.028,
+      0.032,
+      0.029,
+      0.03
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "5": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "12": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "13": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "14": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "38": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "44": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "1001": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "1002": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 05.10.2026.xlsx",
+    "measured": "2026-10-05",
+    "produced": "2026-10-05",
+    "points": {
+     "2": [
+      11.193,
+      11.197,
+      11.205,
+      11.201,
+      11.201,
+      11.201,
+      11.201,
+      11.201
+     ],
+     "5": [
+      0.097,
+      0.067,
+      0.069,
+      0.113
+     ],
+     "9": [
+      8.04,
+      8.05,
+      8.04,
+      8.04,
+      8.06,
+      8.08,
+      8.06,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.77,
+      9.76,
+      9.75,
+      9.75
+     ],
+     "13": [
+      10.412,
+      10.448,
+      10.353,
+      10.31
+     ],
+     "14": [
+      9.78,
+      9.73,
+      9.77,
+      9.78
+     ],
+     "32": [
+      9.164,
+      9.161,
+      9.162,
+      9.153,
+      9.133,
+      9.133,
+      9.133,
+      9.133
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.07,
+      17.98,
+      18.02,
+      18.0
+     ],
+     "44": [
+      10.07,
+      9.98,
+      10.01,
+      10.01
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "1001": [
+      0.032,
+      0.034,
+      0.029,
+      0.03
+     ],
+     "1002": [
+      0.029,
+      0.031,
+      0.035,
+      0.036
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "5": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "12": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "13": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "14": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "38": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "44": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "1001": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "1002": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 08.10.2026.xlsx",
+    "measured": "2026-10-08",
+    "produced": "2026-10-08",
+    "points": {
+     "2": [
+      11.193,
+      11.205,
+      11.192,
+      11.182,
+      11.182,
+      11.182,
+      11.182,
+      11.182
+     ],
+     "5": [
+      0.102,
+      0.056,
+      0.061,
+      0.12
+     ],
+     "9": [
+      8.04,
+      8.05,
+      8.04,
+      8.04,
+      8.06,
+      8.08,
+      8.06,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.77,
+      9.75,
+      9.77,
+      9.74
+     ],
+     "13": [
+      10.501,
+      10.501,
+      10.501,
+      10.515
+     ],
+     "14": [
+      9.75,
+      9.72,
+      9.76,
+      9.76
+     ],
+     "32": [
+      9.169,
+      9.165,
+      9.163,
+      9.162,
+      9.136,
+      9.136,
+      9.136,
+      9.136
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.06,
+      17.99,
+      18.03,
+      18.01
+     ],
+     "44": [
+      10.06,
+      9.98,
+      10.03,
+      10.02
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "1001": [
+      0.036,
+      0.029,
+      0.035,
+      0.028
+     ],
+     "1002": [
+      0.033,
+      0.031,
+      0.03,
+      0.032
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "5": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "12": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "13": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "14": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "38": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "44": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "1001": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "1002": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   },
+   {
+    "file": "H07A13000011 Ngày 09.10.2026.xlsx",
+    "measured": "2026-10-09",
+    "produced": "2026-10-09",
+    "points": {
+     "2": [
+      11.193,
+      11.205,
+      11.192,
+      11.182,
+      11.182,
+      11.182,
+      11.182,
+      11.182
+     ],
+     "5": [
+      0.102,
+      0.056,
+      0.061,
+      0.12
+     ],
+     "9": [
+      8.04,
+      8.05,
+      8.04,
+      8.04,
+      8.06,
+      8.08,
+      8.06,
+      8.06,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08,
+      8.08
+     ],
+     "12": [
+      9.77,
+      9.75,
+      9.77,
+      9.74
+     ],
+     "13": [
+      10.501,
+      10.501,
+      10.501,
+      10.515
+     ],
+     "14": [
+      9.75,
+      9.72,
+      9.76,
+      9.76
+     ],
+     "32": [
+      9.169,
+      9.165,
+      9.163,
+      9.162,
+      9.136,
+      9.136,
+      9.136,
+      9.136
+     ],
+     "33": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.59,
+      6.59,
+      6.59,
+      6.59,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "38": [
+      18.06,
+      17.99,
+      18.03,
+      18.01
+     ],
+     "44": [
+      10.06,
+      9.98,
+      10.03,
+      10.02
+     ],
+     "56": [
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.76,
+      6.76,
+      6.76,
+      6.76,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53,
+      6.53
+     ],
+     "1001": [
+      0.036,
+      0.029,
+      0.035,
+      0.028
+     ],
+     "1002": [
+      0.033,
+      0.031,
+      0.03,
+      0.032
+     ]
+    },
+    "cavs": {
+     "2": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "5": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "9": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "12": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "13": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "14": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "32": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "33": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "38": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "44": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "56": [
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12,
+      9,
+      10,
+      11,
+      12
+     ],
+     "1001": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "1002": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   }
+  ],
+  "K17A13097020": [
+   {
+    "file": "K17A13097020 Ngày 29.06.2026.xlsx",
+    "measured": "2026-06-29",
+    "produced": "2026-06-29",
+    "points": {
+     "1": [
+      11.47,
+      11.46,
+      11.47,
+      11.47
+     ],
+     "2": [
+      5.46,
+      5.46,
+      5.44,
+      5.41,
+      5.47,
+      5.47,
+      5.45,
+      5.52
+     ],
+     "5": [
+      2.4,
+      2.4,
+      2.4,
+      2.41
+     ],
+     "6": [
+      21.207,
+      21.25,
+      21.277,
+      21.193
+     ],
+     "7": [
+      26.017,
+      25.973,
+      26.002,
+      26.008
+     ],
+     "12": [
+      2.492,
+      2.494,
+      2.493,
+      2.482
+     ],
+     "21": [
+      2.402,
+      2.488,
+      2.397,
+      2.402
+     ],
+     "27": [
+      2.9,
+      2.91,
+      2.91,
+      2.91
+     ],
+     "29": [
+      0.445,
+      0.441,
+      0.433,
+      0.442
+     ],
+     "45": [
+      52.201,
+      52.286,
+      52.333,
+      52.232
+     ],
+     "47": [
+      0.562,
+      0.565,
+      0.556,
+      0.556
+     ],
+     "48": [
+      0.184,
+      0.191,
+      0.197,
+      0.187
+     ],
+     "53": [
+      0.176,
+      0.187,
+      0.189,
+      0.169
+     ],
+     "54": [
+      0.564,
+      0.561,
+      0.548,
+      0.554
+     ]
+    },
+    "cavs": {
+     "1": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "2": [
+      5,
+      6,
+      7,
+      8,
+      5,
+      6,
+      7,
+      8
+     ],
+     "5": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "6": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "7": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "12": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "21": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "27": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "29": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "45": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "47": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "48": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "53": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "54": [
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   },
+   {
+    "file": "K17A13097020 Ngày 28.07.2026.xlsx",
+    "measured": "2026-07-28",
+    "produced": "2026-07-28",
+    "points": {
+     "1": [
+      11.47,
+      11.46,
+      11.47,
+      11.47
+     ],
+     "2": [
+      5.46,
+      5.46,
+      5.44,
+      5.41,
+      5.47,
+      5.47,
+      5.45,
+      5.52
+     ],
+     "5": [
+      2.4,
+      2.4,
+      2.4,
+      2.41
+     ],
+     "6": [
+      21.207,
+      21.25,
+      21.277,
+      21.193
+     ],
+     "7": [
+      26.017,
+      25.973,
+      26.002,
+      26.008
+     ],
+     "12": [
+      2.492,
+      2.494,
+      2.493,
+      2.482
+     ],
+     "21": [
+      2.402,
+      2.488,
+      2.397,
+      2.402
+     ],
+     "27": [
+      2.9,
+      2.91,
+      2.91,
+      2.91
+     ],
+     "29": [
+      0.445,
+      0.441,
+      0.433,
+      0.442
+     ],
+     "45": [
+      52.201,
+      52.286,
+      52.333,
+      52.232
+     ],
+     "47": [
+      0.562,
+      0.565,
+      0.556,
+      0.556
+     ],
+     "48": [
+      0.184,
+      0.191,
+      0.197,
+      0.187
+     ],
+     "53": [
+      0.176,
+      0.187,
+      0.189,
+      0.169
+     ],
+     "54": [
+      0.564,
+      0.561,
+      0.548,
+      0.554
+     ]
+    },
+    "cavs": {
+     "1": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "2": [
+      5,
+      6,
+      7,
+      8,
+      5,
+      6,
+      7,
+      8
+     ],
+     "5": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "6": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "7": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "12": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "21": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "27": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "29": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "45": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "47": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "48": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "53": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "54": [
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   },
+   {
+    "file": "K17A13097020 Ngày 08.08.2026.xlsx",
+    "measured": "2026-08-08",
+    "produced": "2026-08-08",
+    "points": {
+     "1": [
+      11.47,
+      11.47,
+      11.47,
+      11.47
+     ],
+     "2": [
+      5.46,
+      5.46,
+      5.43,
+      5.42,
+      5.47,
+      5.47,
+      5.44,
+      5.43
+     ],
+     "5": [
+      2.4,
+      2.39,
+      2.4,
+      2.4
+     ],
+     "6": [
+      21.233,
+      21.279,
+      21.237,
+      21.197
+     ],
+     "7": [
+      26.052,
+      26.002,
+      26.06,
+      26.019
+     ],
+     "12": [
+      2.433,
+      2.477,
+      2.479,
+      2.483
+     ],
+     "21": [
+      2.402,
+      2.394,
+      2.428,
+      2.432
+     ],
+     "27": [
+      2.9,
+      2.9,
+      2.91,
+      2.91
+     ],
+     "29": [
+      0.441,
+      0.438,
+      0.433,
+      0.432
+     ],
+     "45": [
+      52.053,
+      52.203,
+      52.103,
+      52.025
+     ],
+     "47": [
+      0.568,
+      0.563,
+      0.557,
+      0.561
+     ],
+     "48": [
+      0.184,
+      0.193,
+      0.191,
+      0.193
+     ],
+     "53": [
+      0.185,
+      0.192,
+      0.188,
+      0.181
+     ],
+     "54": [
+      0.566,
+      0.564,
+      0.549,
+      0.558
+     ]
+    },
+    "cavs": {
+     "1": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "2": [
+      5,
+      6,
+      7,
+      8,
+      5,
+      6,
+      7,
+      8
+     ],
+     "5": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "6": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "7": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "12": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "21": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "27": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "29": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "45": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "47": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "48": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "53": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "54": [
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   },
+   {
+    "file": "K17A13097020 Ngày 09.08.2026.xlsx",
+    "measured": "2026-08-09",
+    "produced": "2026-08-09",
+    "points": {
+     "1": [
+      11.47,
+      11.47,
+      11.47,
+      11.47
+     ],
+     "2": [
+      5.46,
+      5.46,
+      5.43,
+      5.42,
+      5.47,
+      5.47,
+      5.44,
+      5.43
+     ],
+     "5": [
+      2.4,
+      2.39,
+      2.4,
+      2.4
+     ],
+     "6": [
+      21.233,
+      21.279,
+      21.237,
+      21.197
+     ],
+     "7": [
+      26.052,
+      26.002,
+      26.06,
+      26.019
+     ],
+     "12": [
+      2.433,
+      2.477,
+      2.479,
+      2.483
+     ],
+     "21": [
+      2.402,
+      2.394,
+      2.428,
+      2.432
+     ],
+     "27": [
+      2.9,
+      2.9,
+      2.91,
+      2.91
+     ],
+     "29": [
+      0.441,
+      0.438,
+      0.433,
+      0.432
+     ],
+     "45": [
+      52.053,
+      52.203,
+      52.103,
+      52.025
+     ],
+     "47": [
+      0.568,
+      0.563,
+      0.557,
+      0.561
+     ],
+     "48": [
+      0.184,
+      0.193,
+      0.191,
+      0.193
+     ],
+     "53": [
+      0.185,
+      0.192,
+      0.188,
+      0.181
+     ],
+     "54": [
+      0.566,
+      0.564,
+      0.549,
+      0.558
+     ]
+    },
+    "cavs": {
+     "1": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "2": [
+      5,
+      6,
+      7,
+      8,
+      5,
+      6,
+      7,
+      8
+     ],
+     "5": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "6": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "7": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "12": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "21": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "27": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "29": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "45": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "47": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "48": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "53": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "54": [
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   }
+  ]
+ },
+ "devices": [
+  {
+   "name": "Máy đo ăn khớp",
+   "model": "GTR-4LS",
+   "serial": "16431",
+   "spec": "470x230x264mm",
+   "maker": "OSK",
+   "code": "SMTV-027",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Cân điện tử 電子天秤",
+   "model": "CY-204",
+   "serial": "15101370",
+   "spec": "2mg-220g",
+   "maker": "Citizen",
+   "code": "SMTV-069",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Máy đo độ tròn",
+   "model": "RONCON NEX 100SD-11-N",
+   "serial": "MA3701JL",
+   "spec": "-",
+   "maker": "Tokyo seimitu",
+   "code": "SMTV-032",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Quick Vision",
+   "model": "QV-L202Z1L-D",
+   "serial": "65416223",
+   "spec": "",
+   "maker": "Mitutoyo",
+   "code": "SMTV-120",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "投影器 - máy phóng đại",
+   "model": "PJ-H30A2010B",
+   "serial": "100051507",
+   "spec": "-",
+   "maker": "Mitutoyo",
+   "code": "SMTV-001",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Hight gauger",
+   "model": "HD-30AX 192-613-10",
+   "serial": "1608537",
+   "spec": "0~30mm",
+   "maker": "Mitutoyo",
+   "code": "SMTV-060",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Pingauge",
+   "model": "",
+   "serial": "",
+   "spec": "",
+   "maker": "",
+   "code": "",
+   "dept": "",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo bước răng 01",
+   "model": "323-250-30 （GMA-25MX)",
+   "serial": "63095408",
+   "spec": "0～25mm",
+   "maker": "Mitutoyo",
+   "code": "SMTV-028",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo kích thước ngoàiØ6(0-25mm)01",
+   "model": "293-230-30 （MDC-25MX)",
+   "serial": "63185987",
+   "spec": "0～25mm",
+   "maker": "Mitutoyo",
+   "code": "SMTV-029",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo kích thước ngoàiØ6(25-50mm)01",
+   "model": "293-231-30 （MDC-50MX)",
+   "serial": "65221941",
+   "spec": "25～50mm",
+   "maker": "Mitutoyo",
+   "code": "SMTV-030",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micromeer đo đầu bẹt(0-25mm)01",
+   "model": "422-230-30 （BLM-25MX）",
+   "serial": "63177665",
+   "spec": "0~25 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-033",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micromeer đo điểm(25-50mm)01",
+   "model": "342-252",
+   "serial": "62039003",
+   "spec": "25~50MM",
+   "maker": "MITUTOYO",
+   "code": "SMTV-051",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micromeer đo điểm(0-25mm)01",
+   "model": "342-251",
+   "serial": "63242868",
+   "spec": "0~25MM",
+   "maker": "MITUTOYO",
+   "code": "SMTV-052",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micromeer đo kích thước trong (0-25mm)01",
+   "model": "IMP-30MX 345-250-30",
+   "serial": "63235157",
+   "spec": "0~25mm",
+   "maker": "Mitutoyo",
+   "code": "SMTV-059",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer",
+   "model": "MDH-25MB 293-100-10",
+   "serial": "67298278",
+   "spec": "25",
+   "maker": "Mitutoyo",
+   "code": "SMTV-066",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "INDICATOR 02",
+   "model": "543-553-1 (ID-F150)",
+   "serial": "16026953",
+   "spec": "0~50mm以下",
+   "maker": "Mitutoyo",
+   "code": "SMTV-012",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Thước kẹp 02",
+   "model": "500-196-30",
+   "serial": "503270H",
+   "spec": "150 gf.cm",
+   "maker": "Tohnichi",
+   "code": "SMTV-064",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo kích thước ngoàiØ3(0-25mm)01",
+   "model": "331-251-30",
+   "serial": "71016246",
+   "spec": "0~25 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-113",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo kích thước ngoàiØ3(25-50mm)",
+   "model": "C/N 331-252-30",
+   "serial": "72192682",
+   "spec": "25~50MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-115",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Thước kẹp 05",
+   "model": "500-151-30 (CD-15AX)",
+   "serial": "B22074033",
+   "spec": "0-150",
+   "maker": "Total Meter",
+   "code": "SMTV-140",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "INDICATOR 04",
+   "model": "543-853E (IDF0550NX)",
+   "serial": "23155236",
+   "spec": "0~50mm以下",
+   "maker": "Mitutoyo",
+   "code": "SMTV-171",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Thước kẹp 06",
+   "model": "500-152-30 (CD-20AX)",
+   "serial": "A24166255",
+   "spec": "0-200",
+   "maker": "Mitutoyo",
+   "code": "SMTV-172",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Thước kẹp 08",
+   "model": "500-151-30 CD-15AX",
+   "serial": "A24375325",
+   "spec": "150mm (±0.02)",
+   "maker": "Mitutoyo",
+   "code": "SMTV-183",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo kích thước ngoàiØ6(0-25mm)03",
+   "model": "293-230-30",
+   "serial": "76223790",
+   "spec": "0~25 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-184",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo kích thước trong (02)",
+   "model": "345-250-30",
+   "serial": "76193428",
+   "spec": "5~30 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-185",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo kích thước ngoài Ø6(25-50mm)03",
+   "model": "293-231-30",
+   "serial": "77254554",
+   "spec": "25~50 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-186",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo kích thước ngoài Ø3(0-25mm)02",
+   "model": "331-251-30",
+   "serial": "77115456",
+   "spec": "0~25 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-187",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "INDICATOR 05",
+   "model": "543-853E (IDF0550NX)",
+   "serial": "23155227",
+   "spec": "0~50.8 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-188",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micromet đo bước răng 05",
+   "model": "323-250-30 GMA-25MX",
+   "serial": "77169157",
+   "spec": "0~25 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-204",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo kích thước ngoài Ø6(0-25mm)06",
+   "model": "293-140-40",
+   "serial": "74280178",
+   "spec": "0~25 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-220",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micromeer đo kích thước trong (0-25mm)02",
+   "model": "345-250-30",
+   "serial": "76482036",
+   "spec": "0~25 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-233",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micromeer đo điểm(0-25mm)01",
+   "model": "342-251-30",
+   "serial": "76411617",
+   "spec": "0~25MM",
+   "maker": "MITUTOYO",
+   "code": "SMTV-234",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micromeer đo đầu bẹt(0-25mm)03",
+   "model": "422-230-30",
+   "serial": "77380966",
+   "spec": "0~25 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-235",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo kích thước ngoài Ø6(25-50mm)04",
+   "model": "293-231-30",
+   "serial": "76305569",
+   "spec": "25~50 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-236",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Thước kẹp 08",
+   "model": "500-151-30 CD-15AX",
+   "serial": "A243753256",
+   "spec": "150mm (±0.02)",
+   "maker": "Mitutoyo",
+   "code": "SMTV-237",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo kích thước ngoài Ø6(0-25mm)07",
+   "model": "293-230-30",
+   "serial": "76469212",
+   "spec": "0~25 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-238",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micromet đo bước răng 06",
+   "model": "323-250-30",
+   "serial": "76443544",
+   "spec": "0~25 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-239",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo kích thước ngoài Ø3(0-25mm)03",
+   "model": "331-251-30",
+   "serial": "77312846",
+   "spec": "0~25 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-240",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micromeer đo điểm(0-25mm)02",
+   "model": "342-271-30",
+   "serial": "76426444",
+   "spec": "0~20MM",
+   "maker": "MITUTOYO",
+   "code": "SMTV-241",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micromeer đo đầu bẹt(25-50mm)03",
+   "model": "422-231-30",
+   "serial": "77365392",
+   "spec": "25~50 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-242",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "INDICATOR 05",
+   "model": "543-853E (IDF0550NX)",
+   "serial": "26008300",
+   "spec": "0~50mm以下",
+   "maker": "Mitutoyo",
+   "code": "SMTV-243",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micromeer đo đầu bẹt(0-25mm)04",
+   "model": "422-230-30",
+   "serial": "77381295",
+   "spec": "0~25 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-244",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micromeer đo điểm(0-25mm)03",
+   "model": "342-251-30",
+   "serial": "76377351",
+   "spec": "0~25MM",
+   "maker": "MITUTOYO",
+   "code": "SMTV-245",
+   "dept": "IQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo kích thước ngoàiØ6(25-50mm)02",
+   "model": "293-231-30 MDC-50MX",
+   "serial": "63133757",
+   "spec": "25~50MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-020",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo kích thước ngoàiØ6(0-25mm)02",
+   "model": "293-230-30 MDC-25MX",
+   "serial": "63128366",
+   "spec": "0~25 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-021",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo bước răng 02",
+   "model": "323-250-30 GMA-25MX",
+   "serial": "59157612",
+   "spec": "0~25 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-022",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Thước kẹp 09",
+   "model": "500-151-30 CD-15AX",
+   "serial": "A24375498",
+   "spec": "0～150mm±0.02",
+   "maker": "Mitutoyo",
+   "code": "SMTV-190",
+   "dept": "OQC",
+   "transfer": "Bluetooth U-wave",
+   "ipad": "Ipad A16 (SMTV-202)"
+  },
+  {
+   "name": "Micrometer đo kích thước ngoài Ø6(0-25mm)04",
+   "model": "293-230-30 MDC-25MX",
+   "serial": "77172954",
+   "spec": "0~25 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-192",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo kích thước ngoài Ø6(25-50mm)04",
+   "model": "293-231-30 MDC-50MX",
+   "serial": "77263449",
+   "spec": "25~50 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-194",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "INDICATOR 06",
+   "model": "543-853E (IDF0550NX)",
+   "serial": "23261010",
+   "spec": "0~50mm以下",
+   "maker": "Mitutoyo",
+   "code": "SMTV-198",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo bước răng 03",
+   "model": "323-250-30 GMA-25MX",
+   "serial": "75221232",
+   "spec": "0~25 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-199",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "INDICATOR 01",
+   "model": "543-553-1 (ID-F150)",
+   "serial": "16041564",
+   "spec": "0~50mm 以下",
+   "maker": "Mitutoyo",
+   "code": "SMTV-025",
+   "dept": "OQC",
+   "transfer": "Bluetooth U-wave",
+   "ipad": "Ipad A16 (SMTV-203)"
+  },
+  {
+   "name": "Thước kẹp 10",
+   "model": "500-151-30 CD-15AX",
+   "serial": "A24375499",
+   "spec": "0～150mm±0.02",
+   "maker": "Mitutoyo",
+   "code": "SMTV-191",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo kích thước ngoài Ø6(0-25mm)05",
+   "model": "293-230-30 MDC-25MX",
+   "serial": "76282581",
+   "spec": "0~25 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-193",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo kích thước ngoài Ø6(25-50mm)05",
+   "model": "293-231-30 MDC-50MX",
+   "serial": "76239182",
+   "spec": "25~50 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-195",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Micrometer đo bước răng 04",
+   "model": "323-250-30 GMA-25MX",
+   "serial": "75221233",
+   "spec": "0~25 MM",
+   "maker": "Mitutoyo",
+   "code": "SMTV-200",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Máy kiểm tra điện trở",
+   "model": "RM3544-01",
+   "serial": "160117701",
+   "spec": "30mΩ - 3MΩ",
+   "maker": "HIOKI",
+   "code": "SMTV-003",
+   "dept": "OQC",
+   "transfer": "Nhập thủ công Data",
+   "ipad": "Ipad A16 (SMTV-201; SMTV-202; SMTV-203)"
+  },
+  {
+   "name": "Máy đo điện áp",
+   "model": "TOS5302",
+   "serial": "VL000310",
+   "spec": "0.0-6.5KV AC/DC AC:0.01-110mA 0.1-10s",
+   "maker": "KIKUSUI",
+   "code": "SMTV-008",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Máy đo thời gian liên kết- thời gian dừng",
+   "model": "BH6G2-9",
+   "serial": "SZ9 1S57801",
+   "spec": "-",
+   "maker": "ORIENTAL MOTOR",
+   "code": "SMTV-013",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Máy đo thời gian liên kết- thời gian dừng",
+   "model": "DCS-2204E",
+   "serial": "GJP200098",
+   "spec": "DC~200MHZ",
+   "maker": "TEXIO",
+   "code": "SMTV-013-01",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Thước lá",
+   "model": "JQC N08004",
+   "serial": "-",
+   "spec": "0~60cm",
+   "maker": "TABLE",
+   "code": "SMTV-023",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Torque gauge",
+   "model": "ATG 045CN",
+   "serial": "503313H",
+   "spec": "-",
+   "maker": "TOHNICHI",
+   "code": "SMTV-073",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Torque gauge",
+   "model": "150ATG-S",
+   "serial": "503270H",
+   "spec": "-",
+   "maker": "TOHNICHI",
+   "code": "SMTV-074",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Máy kiểm tra mômen xoắn tay",
+   "model": "HP-10",
+   "serial": "116494",
+   "spec": "0.015-1.0N.m (±0.5%)",
+   "maker": "HIOS",
+   "code": "SMTV-006",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Đồng hồ đa năng",
+   "model": "Fluke 175",
+   "serial": "57340346",
+   "spec": "-",
+   "maker": "FLUKE",
+   "code": "SMTV-137",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Máy kiểm tra mômen xoắn tay",
+   "model": "DI-9M-08",
+   "serial": "102387",
+   "spec": "0.020〜8 kgf.cm±0.5％",
+   "maker": "SUGISAKI",
+   "code": "SMTV-152",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  },
+  {
+   "name": "Đồng hồ đa năng",
+   "model": "Fluke 287",
+   "serial": "56040029",
+   "spec": "-",
+   "maker": "FLUKE",
+   "code": "SMTV-154",
+   "dept": "OQC",
+   "transfer": "",
+   "ipad": ""
+  }
+ ]
+}
