@@ -1,13 +1,12 @@
 import { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
-import ModalShell from '@/components/common/ModalShell';
 import { useAuthStore } from '@/store/auth';
 import P2Shell from '../components/P2Shell';
-import { fmtDate, fmtDateTime, toast } from '../components/bits';
+import { fmtDateTime, toast } from '../components/bits';
 import { PRODUCTS } from '../data/catalog';
 import { SEVERITIES, aqlStateOf, type AqlRules, type AqlState, type Severity } from '../logic';
 import { displayName, roleOf, useP2 } from '../store';
 import { SEVERITY_LABEL } from './sheets/CreateSheetModal';
+import LotHistoryModal from './sheets/LotHistoryModal';
 import { useTr } from '../i18n';
 import type { P2Product } from '../types';
 
@@ -155,31 +154,7 @@ export default function AqlPage() {
         </table>
       </div>
 
-      {detail && (
-        <ModalShell onClose={() => setDetail(null)} labelledBy="p2-aql-hist" maxWidth={820}>
-          <div className="flex items-center justify-between mb-3">
-            <h2 id="p2-aql-hist" className="text-lg font-bold" style={{ color: 'var(--accent-2)' }}>{tr('Lịch sử lô', 'ロット履歴')} · {detail.p.code}</h2>
-            <button type="button" className="btn btn-ghost" onClick={() => setDetail(null)}>{tr('Đóng', '閉じる')}</button>
-          </div>
-          <table className="data-table">
-            <thead>
-              <tr><th>{tr('Ngày', '日付')}</th><th>{tr('Lô', 'ロット')}</th><th className="num">{tr('SL', '数量')}</th><th>{tr('Mức áp dụng', '適用水準')}</th><th>{tr('Kết quả', '結果')}</th><th>{tr('Chuyển mức', '切替')}</th></tr>
-            </thead>
-            <tbody>
-              {[...detail.st.steps].reverse().slice(0, 60).map((s) => (
-                <tr key={s.lotId}>
-                  <td className="numeric">{fmtDate(s.date)}</td>
-                  <td><Link className="link numeric" to={`/iqc/phieu/${s.lotId}`}>{s.lotNo}</Link></td>
-                  <td className="num numeric">{s.qty.toLocaleString()}</td>
-                  <td><span className={`chip ${SEV_CHIP[s.severity]}`}>{tr(...SEVERITY_LABEL[s.severity])}</span></td>
-                  <td>{s.accepted ? <span className="chip chip-green">OK</span> : <span className="chip chip-red">NG</span>}</td>
-                  <td>{s.switchedTo ? <>→ <span className={`chip ${SEV_CHIP[s.switchedTo]}`}>{tr(...SEVERITY_LABEL[s.switchedTo])}</span></> : ''}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </ModalShell>
-      )}
+      {detail && <LotHistoryModal code={detail.p.code} state={detail.st} onClose={() => setDetail(null)} />}
     </P2Shell>
   );
 }
