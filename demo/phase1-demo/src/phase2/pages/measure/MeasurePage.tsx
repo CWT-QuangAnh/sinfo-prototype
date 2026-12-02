@@ -12,6 +12,7 @@ import { cellsOf, download, exportToTemplate, inputOfSheet } from '../../excel/c
 import { useTr } from '../../i18n';
 import MeasureGrid, { type CellPos } from './MeasureGrid';
 import GuideModal, { useHasGuide } from './GuideModal';
+import ItemCapabilityModal from './ItemCapabilityModal';
 import { drawingOf, markerOf, useMedia } from '../../media';
 import CountermeasureModal from './CountermeasureModal';
 import NccRunChart from './NccRunChart';
@@ -43,10 +44,12 @@ export default function MeasurePage() {
   const sheet = useP2((s) => s.sheets.find((x) => x.id === Number(id)));
   const user = useAuthStore((s) => s.user);
   const role = roleOf(user);
-  const { setValue, complete, approve, returnSheet, setNcc, start, setCav, autoCavs } = useP2.getState();
+  const { setValue, remeasure, complete, approve, returnSheet, setNcc, start, setCav, autoCavs } = useP2.getState();
+  const allSheets = useP2((s) => s.sheets);
   const [active, setActive] = useState<CellPos | null>(null);
   const [sel, setSel] = useState(0);
   const [guide, setGuide] = useState<P2Item | null>(null);
+  const [capability, setCapability] = useState<P2Item | null>(null);
   const [cmOpen, setCmOpen] = useState(false);
   const [returnOpen, setReturnOpen] = useState(false);
   const [shipOpen, setShipOpen] = useState(false);
@@ -256,7 +259,12 @@ export default function MeasurePage() {
           onActive={setActive}
           selectedItem={sel}
           onSelectItem={setSel}
-          onSet={(it, k, val, src) => setValue(sheet.id, it.key, k, val, src)}
+          onSet={(it, k, val, src, dev) => setValue(sheet.id, it.key, k, val, src, dev)}
+          onCapability={isLead(role) ? setCapability : undefined}
+          onRemeasure={(it, k, reason) => {
+            remeasure(sheet.id, it.key, k, reason);
+            toast(tr(`Đo lại #${it.no} mẫu ${k + 1} — nhập giá trị mới`, `#${it.no} サンプル ${k + 1} を再測定 — 新しい値を入力`));
+          }}
           onGuide={setGuide}
           guideFor={(it) => hasGuide(product, it)}
           mold={mold}
@@ -312,6 +320,7 @@ export default function MeasurePage() {
       )}
 
       {guide && <GuideModal product={product} item={guide} onClose={() => setGuide(null)} />}
+      {capability && <ItemCapabilityModal product={product} item={capability} sheet={sheet} sheets={allSheets} onClose={() => setCapability(null)} />}
       {shipOpen && <ShipmentModal product={product} sheet={sheet} onClose={() => setShipOpen(false)} />}
       {cavModal && (
         <CavMissingModal

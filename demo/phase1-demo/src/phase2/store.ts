@@ -11,7 +11,7 @@ import { DEMO_USERS } from '@/mock/handlers/auth';
 import { PRODUCTS, productById, productForSheet } from './data/catalog';
 import REAL from './data/real.json';
 import { DEFAULT_AQL, aqlStateOf, decimalsOf, samplePlan, samplesFor, type AqlRules } from './logic';
-import type { Approval, CavMissing, CellValue, Countermeasure, Doc4M, NccData, P2Item, P2Product, P2Sheet } from './types';
+import type { Approval, CavMissing, CellTrace, CellValue, Countermeasure, Doc4M, NccData, P2Item, P2Product, P2Sheet } from './types';
 import { pushToPhase1 } from './bridge';
 import { activeCavsOf, autoAssignCavs, cavCoverage, moldFor, useMolds } from './molds';
 import { toolMatchesType } from './devices';
@@ -200,7 +200,9 @@ interface P2State {
   aql: AqlRules;
   aqlUpdated: { by: string; at: string } | null;
   createSheet: (input: { productId: string; lotNo: string; qty: number; sampleCount: number; dimCount?: number; visualCount?: number; aqlLevel?: string; assignee: string; note: string; ncc: NccData | null }) => P2Sheet;
-  setValue: (sheetId: number, itemKey: string, index: number, value: CellValue, source: 'device' | 'manual') => void;
+  setValue: (sheetId: number, itemKey: string, index: number, value: CellValue, source: 'device' | 'manual', device?: string) => void;
+  /** "Đo lại ô này": lần đo hiện tại chuyển sang "các lần đo trước", ô trống chờ đo lại; lý do gắn vào lần đo mới. */
+  remeasure: (sheetId: number, itemKey: string, index: number, reason: string) => void;
   start: (sheetId: number) => void;
   /** `cavMissing` = khai báo CAV không có mẫu (bắt buộc khi khuôn còn CAV đang chạy chưa có mẫu). */
   complete: (sheetId: number, cavMissing?: Omit<CavMissing, 'by' | 'at'> | null) => void;
@@ -218,6 +220,18 @@ interface P2State {
 
 const me = () => useAuthStore.getState().user?.username ?? 'operator';
 const nowIso = () => new Date().toISOString();
+
+/**
+ * Truy xuất của một ô. Ô có số từ phiếu dựng sẵn (chưa ghi truy xuất) → suy ra: người đo của phiếu, lúc phiếu
+ * hoàn thành / tạo, nguồn theo dấu D / M.
+ */
+export function traceOf(s: P2Sheet, key: string, index: number): CellTrace | null {
+  const t = s.trace?.[key]?.[index];
+  if (t) return t;
+  const value = s.values[key]?.[index] ?? null;
+  if (value === null) return null;
+  return { current: { value, by: s.assignee, at: s.completedAt ?? s.createdAt, source: s.sources[key]?.[index] ?? 'manual' }, replaced: [] };
+}
 
 export const useP2 = create<P2State>((set, get) => {
   const patch = (id: number, fn: (s: P2Sheet) => P2Sheet) =>
@@ -261,11 +275,35 @@ export const useP2 = create<P2State>((set, get) => {
       return sheet;
     },
 
-    setValue: (id, key, index, value, source) =>
+    setValue: (id, key, index, value, source, device) =>
       patch(id, (s) => {
         const values = { ...s.values, [key]: s.values[key].map((v, i) => (i === index ? value : v)) };
         const sources = { ...s.sources, [key]: s.sources[key].map((v, i) => (i === index ? (value === null ? null : source) : v)) };
-        return { ...s, values, sources, status: s.status === 'waiting' ? 'measuring' : s.status };
+        // Truy xuất: ghi người đo, thời điểm, nguồn; ô đang chờ đo lại thì gắn lý do vào lần đo mới.
+        const cells = [...(s.trace?.[key] ?? Array<CellTrace | null>(s.values[key].length).fill(null))];
+        const prev = cells[index];
+        cells[index] =
+          value === null
+            ? prev && prev.replaced.length > 0 ? { current: null, replaced: prev.replaced, pendingReason: prev.pendingReason } : null
+            : {
+                current: { value, by: me(), at: nowIso(), source, ...(source === 'device' && device ? { device } : {}), ...(prev?.pendingReason ? { reason: prev.pendingReason } : {}) },
+                replaced: prev?.replaced ?? [],
+              };
+        return { ...s, values, sources, trace: { ...s.trace, [key]: cells }, status: s.status === 'waiting' ? 'measuring' : s.status };
+      }),
+
+    remeasure: (id, key, index, reason) =>
+      patch(id, (s) => {
+        const old = traceOf(s, key, index);
+        if (!old?.current) return s;
+        const cells = [...(s.trace?.[key] ?? Array<CellTrace | null>(s.values[key].length).fill(null))];
+        cells[index] = { current: null, replaced: [old.current, ...old.replaced], pendingReason: reason };
+        return {
+          ...s,
+          values: { ...s.values, [key]: s.values[key].map((v, i) => (i === index ? null : v)) },
+          sources: { ...s.sources, [key]: s.sources[key].map((v, i) => (i === index ? null : v)) },
+          trace: { ...s.trace, [key]: cells },
+        };
       }),
 
     start: (id) => patch(id, (s) => (s.status === 'waiting' ? { ...s, status: 'measuring' } : s)),
