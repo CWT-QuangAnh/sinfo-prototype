@@ -1,0 +1,1490 @@
+{
+  "phaseSwitch": {
+    "label": "CWT-CQMS",
+    "toPhase2": "Chuyển sang CWT-CQMS (đo kiểm, SPC, phê duyệt)",
+    "labelPhase1": "Dashboard",
+    "toPhase1": "Quay lại Dashboard"
+  },
+  "common": {
+    "attachments": {
+      "title": "Tài liệu",
+      "upload": "Tải lên",
+      "uploading": "Đang tải lên…",
+      "download": "Tải về",
+      "delete": "Xoá",
+      "empty": "Chưa có tài liệu",
+      "loading": "Đang tải…",
+      "error": "Không tải được danh sách tài liệu",
+      "uploadFailed": "Tải lên thất bại",
+      "confirmDelete": "Xoá tài liệu này?",
+      "doisach": "Đối sách"
+    },
+    "button": {
+      "save": "Lưu",
+      "cancel": "Hủy",
+      "delete": "Xóa",
+      "create": "Thêm mới",
+      "edit": "Sửa",
+      "search": "Tìm kiếm",
+      "submit": "Xác nhận",
+      "refresh": "Làm mới"
+    },
+    "label": {
+      "code": "Mã",
+      "name": "Tên",
+      "name_vi": "Tên (VI)",
+      "name_ja": "Tên (JA)",
+      "full_name": "Họ tên",
+      "position": "Chức vụ",
+      "department": "Bộ phận",
+      "contact_name": "Người liên hệ",
+      "contact_email": "Email liên hệ",
+      "contact_phone": "Điện thoại liên hệ",
+      "address": "Địa chỉ",
+      "drawing_no": "Số bản vẽ",
+      "supplier": "Nhà cung cấp",
+      "category": "Chủng loại",
+      "customer": "Khách hàng",
+      "cause_group": "Nhóm nguyên nhân",
+      "status": "Trạng thái",
+      "country": "Quốc gia",
+      "actions": "Thao tác",
+      "none": "—",
+      "created_at": "Ngày tạo",
+      "updated_at": "Ngày sửa",
+      "loading": "Đang tải...",
+      "empty": "Không có dữ liệu",
+      "username": "Tên đăng nhập",
+      "email": "Email",
+      "password": "Mật khẩu",
+      "old_password": "Mật khẩu cũ",
+      "new_password": "Mật khẩu mới",
+      "confirm_password": "Xác nhận mật khẩu"
+    },
+    "status": {
+      "active": "Hoạt động",
+      "inactive": "Ngừng"
+    },
+    "cause_group": {
+      "design": "Thiết kế",
+      "production": "Sản xuất",
+      "supplier": "Nhà cung cấp"
+    },
+    "pagination": {
+      "page": "Trang {{current}} / {{total}}",
+      "count": "{{from}}–{{to}} / {{total}}",
+      "prev": "Trước",
+      "next": "Sau"
+    },
+    "confirm": {
+      "delete": "Xóa {{code}}?",
+      "deleteTitle": "Xác nhận xoá"
+    },
+    "search": {
+      "noResults": "Không có kết quả"
+    },
+    "spcRange": {
+      "label": "Khoảng thời gian",
+      "all": "Toàn bộ",
+      "lot": "Chỉ lô này",
+      "this_month": "Tháng này",
+      "m3": "3 tháng gần nhất",
+      "m6": "6 tháng gần nhất",
+      "m12": "12 tháng gần nhất",
+      "custom": "Tùy chọn…",
+      "from": "Từ ngày",
+      "to": "Đến ngày"
+    },
+    "spc": {
+      "no_variation": "Không đủ biến thiên để tính",
+      "cpk_null_lots": "{{n}}/{{total}} lô không tính được Cpk (các mẫu trong lô bằng nhau) — đường biểu diễn nối qua các lô này"
+    }
+  },
+  "wall": {
+    "title": "DASHBOARD CHẤT LƯỢNG & HIỆU SUẤT NHÀ MÁY",
+    "lang": {
+      "vi": "VI",
+      "ja": "JP"
+    },
+    "status": {
+      "ok": "Đạt",
+      "warn": "Cảnh báo",
+      "ng": "Hết hạn / NG",
+      "pending": "Chờ kiểm tra",
+      "done": "Đã thực hiện",
+      "target": "Mục tiêu",
+      "loading": "Đang tải dữ liệu…"
+    },
+    "empty": {
+      "title": "Đang chờ dữ liệu",
+      "hint": "Chưa có nguồn dữ liệu cho khối này"
+    },
+    "claim": {
+      "active": "KH đang khiếu nại",
+      "more": "khác",
+      "unit": "vụ",
+      "targetLabel": "Mục tiêu:",
+      "targetValue": "{{value}}/năm",
+      "label": {
+        "CLAIM": "Claim",
+        "QUALITY_INFO": "TTCL",
+        "COOPERATION": "HTĐT"
+      },
+      "status": {
+        "DAT": "✓ Đạt",
+        "TOI_HAN": "● Tới hạn",
+        "VUOT": "▲ Vượt"
+      }
+    },
+    "monthBadge": "Tháng {{month}}/{{year}}",
+    "btcl": {
+      "target": "Mục tiêu {{op}}{{value}}%",
+      "col_type": "Loại lỗi",
+      "col_btcl": "BTCL",
+      "col_ttcl": "TTCL",
+      "total": "Tổng"
+    },
+    "ipqc": {
+      "target": "Mục tiêu {{op}}{{value}}%",
+      "by_machine": "Số lô đo / kế hoạch theo máy",
+      "total": "Tổng",
+      "kpi_ok": "OK",
+      "kpi_ng": "NG"
+    },
+    "plan": {
+      "status_ok": "Đạt",
+      "status_notstarted": "Chưa KT",
+      "status_inprogress": "Đang KT",
+      "status_late": "Chậm",
+      "status_none": "—",
+      "legend_done": "Đã đo",
+      "legend_inprogress": "Đang đo",
+      "legend_plan": "Kế hoạch",
+      "col_done": "ĐÃ ĐO",
+      "col_inprogress": "ĐANG",
+      "col_rest": "CÒN",
+      "col_plan": "KH",
+      "today": "HÔM NAY"
+    },
+    "mold": {
+      "ok": "OK",
+      "warn": "CẢNH BÁO",
+      "expired": "HẾT HẠN",
+      "unit": "khuôn",
+      "col_code": "Mã",
+      "col_supplier": "NCC",
+      "col_shot": "Shot",
+      "col_remaining": "Còn",
+      "col_status": "Status",
+      "drill": "Xem danh sách khuôn theo trạng thái này"
+    },
+    "env": {
+      "live": "Live",
+      "t": "T",
+      "h": "H",
+      "season": {
+        "cold": "Mùa lạnh · T10–T2",
+        "hot": "Mùa nóng · T03–T09"
+      },
+      "area": {
+        "NM1-T1-PBM": "PB mài",
+        "NM1-T1-BQ": "BQ mài",
+        "NM1-T2-LR": "Lắp ráp",
+        "NM1-T2-DG": "Đóng gói",
+        "NM1-T2-HL1": "HL 1",
+        "NM1-T2-HL2": "HL 2",
+        "NM2-T2-LR": "Lắp ráp",
+        "NM2-T2-DG": "Đóng gói"
+      },
+      "condensation": "Ngưng tụ"
+    },
+    "block": {
+      "claim": "KHIẾU NẠI KH",
+      "btcl": "BTCL & TTCL",
+      "iqc": "IQC",
+      "oqc": "OQC",
+      "ipqc": "IPQC",
+      "plan": "KẾ HOẠCH ĐO",
+      "mold": "TUỔI THỌ KHUÔN",
+      "env": "ĐKMT"
+    },
+    "detail": "↗ Xem chi tiết",
+    "iqc": {
+      "target": "Mục tiêu {{op}}{{value}}%",
+      "kpi_plan": "Kế hoạch",
+      "kpi_waiting": "Chờ KT",
+      "kpi_ok": "OK",
+      "kpi_ng": "NG"
+    },
+    "oqc": {
+      "target": "Mục tiêu {{op}}{{value}}%",
+      "kpi_plan": "Kế hoạch",
+      "kpi_waiting": "Chờ KT",
+      "kpi_ok": "OK",
+      "kpi_ng": "NG"
+    },
+    "lot": {
+      "open_spc": "Mở biểu đồ SPC cho {{sku}} {{dimension}}"
+    },
+    "ph": {
+      "stp": "Nồng độ PH hệ STP({{range}}PH)",
+      "wwtp": "Nồng độ PH hệ WWTP({{range}}PH)",
+      "noData": "—"
+    },
+    "clock": {
+      "days": [
+        "CHỦ NHẬT",
+        "THỨ HAI",
+        "THỨ BA",
+        "THỨ TƯ",
+        "THỨ NĂM",
+        "THỨ SÁU",
+        "THỨ BẢY"
+      ]
+    }
+  },
+  "monthPicker": {
+    "short": "Th{{n}}",
+    "prevYear": "Năm trước",
+    "nextYear": "Năm sau"
+  },
+  "btcl": {
+    "title": "BTCL & TTCL",
+    "overview": {
+      "heading": "Chi tiết BTCL & TTCL",
+      "subtitle": "Cập nhật real-time từ hệ thống ghi nhận khiếu nại",
+      "tab": {
+        "all": "Tất cả",
+        "BTCL": "BTCL",
+        "TTCL": "TTCL"
+      },
+      "filter": {
+        "month": "Tháng",
+        "supplier": "Nhà cung cấp",
+        "category": "Loại lỗi",
+        "all": "Tất cả",
+        "search_supplier": "Tìm nhà cung cấp…",
+        "search": "Tìm theo Mã / Mô tả",
+        "searchPlaceholder": "",
+        "reset": "Reset"
+      },
+      "list": {
+        "heading": "Danh sách vụ việc",
+        "results": "{{count}} kết quả"
+      },
+      "table": {
+        "date": "Ngày",
+        "partCode": "Mã linh kiện",
+        "type": "Loại",
+        "supplier": "Nhà cung cấp",
+        "category": "Phân loại",
+        "defectName": "Tên lỗi",
+        "rate": "Tỷ lệ"
+      },
+      "empty": "Không có vụ việc nào khớp bộ lọc"
+    },
+    "modal": {
+      "supplier": "Nhà cung cấp",
+      "category": "Phân loại",
+      "defect": "Tên lỗi",
+      "evaluation": "Đánh giá",
+      "rate": "Tỷ lệ phát sinh",
+      "origin": "Nơi phát sinh",
+      "lot": "LotNo",
+      "count": "Số lần PS",
+      "close": "Đóng"
+    },
+    "category": {
+      "LINH_KIEN": "Linh kiện",
+      "THIET_KE": "Thiết kế",
+      "SAN_XUAT": "Sản xuất"
+    }
+  },
+  "claim": {
+    "title": "Khiếu nại khách hàng",
+    "overview": {
+      "heading": "Chi tiết Khiếu nại khách hàng",
+      "tab": {
+        "all": "Tất cả",
+        "claim": "CLAIM",
+        "qualityInfo": "Thông tin CL",
+        "cooperation": "Hợp tác ĐT"
+      },
+      "kpi": {
+        "totalYear": "Tổng vụ {{year}}",
+        "thisMonth": "Tháng này: {{count}} vụ",
+        "target": "MT: {{value}}/năm",
+        "noTarget": "MT: —",
+        "status": {
+          "DAT": "đạt",
+          "TOI_HAN": "tới hạn",
+          "VUOT": "vượt"
+        }
+      },
+      "filter": {
+        "customer": "Khách hàng",
+        "category": "Hạng mục",
+        "all": "Tất cả",
+        "search_customer": "Tìm khách hàng…",
+        "search": "Tìm theo Mã SP / Tên lỗi",
+        "searchPlaceholder": "",
+        "reset": "Reset"
+      },
+      "list": {
+        "heading": "Danh sách khiếu nại",
+        "results": "{{count}} kết quả"
+      },
+      "table": {
+        "stt": "STT",
+        "productCode": "Mã sản phẩm",
+        "customerPartCode": "Mã khách hàng",
+        "defectName": "Tên lỗi",
+        "customer": "Khách hàng",
+        "occurredDate": "Ngày phát sinh",
+        "lotNo": "LotNo",
+        "rate": "Tỷ lệ phát sinh",
+        "category": "Hạng mục",
+        "count": "Lần PS",
+        "totalMonth": "Tổng tháng",
+        "totalYear": "Tổng năm"
+      },
+      "empty": "Không có thông tin",
+      "modal": {
+        "customerCode": "Mã KH",
+        "lot": "Lot",
+        "customer": "Khách hàng",
+        "category": "Hạng mục",
+        "rate": "Tỷ lệ phát sinh",
+        "count": "Số lần PS",
+        "totalMonth": "Tổng tháng",
+        "totalYear": "Tổng năm",
+        "defect": "Tên lỗi",
+        "close": "Đóng"
+      }
+    },
+    "category": {
+      "CLAIM": "CLAIM",
+      "QUALITY_INFO": "THÔNG TIN CL",
+      "COOPERATION": "HỢP TÁC ĐT"
+    }
+  },
+  "mold": {
+    "title": "Tuổi thọ khuôn",
+    "overview": {
+      "heading": "Chi tiết Tuổi thọ khuôn",
+      "tab": {
+        "all": "Tất cả",
+        "ok": "OK",
+        "warn": "Cảnh báo",
+        "expired": "Hết hạn",
+        "inUse": "Đang sử dụng",
+        "retired": "Đã hủy / Dừng SD"
+      },
+      "kpi": {
+        "ok": "Bình thường",
+        "warn": "Cảnh báo",
+        "expired": "Hết hạn",
+        "total": "Tổng khuôn",
+        "drill": "Xem danh sách khuôn theo trạng thái này"
+      },
+      "filter": {
+        "supplier": "NCC",
+        "status": "Trạng thái",
+        "all": "Tất cả",
+        "search": "Tìm theo Mã linh kiện",
+        "searchPlaceholder": "",
+        "reset": "Reset"
+      },
+      "list": {
+        "heading": "Danh sách khuôn",
+        "results": "{{count}} kết quả"
+      },
+      "table": {
+        "stt": "STT",
+        "code": "Mã linh kiện",
+        "supplier": "NCC",
+        "model": "Model",
+        "cav": "Tổng CAV",
+        "current": "Shot hiện tại",
+        "used": "Shot đã dùng",
+        "max": "Shot Max",
+        "remaining": "Còn",
+        "ratio": "Tỷ lệ",
+        "note": "Ghi chú",
+        "status": "Trạng thái"
+      },
+      "status": {
+        "OK": "OK",
+        "WARN": "Cảnh báo",
+        "EXPIRED": "Hết hạn",
+        "UNTRACKED": "Chưa có tuổi thọ"
+      },
+      "empty": "Không có khuôn nào khớp bộ lọc",
+      "modal": {
+        "supplier": "NCC",
+        "model": "Model",
+        "asset": "Số tài sản",
+        "type": "Loại linh kiện",
+        "cav": "Tổng CAV",
+        "current": "Shot hiện tại",
+        "max": "Shot Max",
+        "remaining": "Còn",
+        "ratio": "Tỷ lệ sử dụng",
+        "status": "Trạng thái",
+        "statusText": "Tình trạng khuôn",
+        "name": "Tên linh kiện",
+        "close": "Đóng"
+      }
+    },
+    "usageHistory": {
+      "title": "Lịch sử sử dụng",
+      "action": "Lịch sử",
+      "back": "Tuổi thọ khuôn",
+      "stats": {
+        "received": "Tổng Shot đã nhận",
+        "cap": "Tuổi thọ (Shot)",
+        "ratio": "Tỷ lệ sử dụng"
+      },
+      "legend": {
+        "pcs": "Shot giao/kỳ",
+        "ratio": "% luỹ kế tuổi thọ"
+      },
+      "table": {
+        "heading": "Chi tiết theo kỳ",
+        "period": "Kỳ",
+        "pcs": "Shot giao",
+        "ratio": "% luỹ kế"
+      },
+      "loading": "Đang tải…",
+      "error": "Không tải được lịch sử sử dụng",
+      "empty": "Chưa có dữ liệu sử dụng cho khuôn này"
+    }
+  },
+  "nav": {
+    "dashboard": "Bảng điều khiển"
+  },
+  "plan": {
+    "detail": {
+      "breadcrumb": "Số lô đo theo kế hoạch",
+      "title": "Chi tiết Số lô đo theo kế hoạch",
+      "subtitle": "IQC & OQC · kế hoạch vs thực hiện theo ngày",
+      "month": "Tháng",
+      "chart_title": "Biểu đồ kế hoạch vs thực hiện theo ngày",
+      "list_title": "Danh sách theo ngày",
+      "empty": "Không có dữ liệu cho tháng này",
+      "kpi": {
+        "pct": "Hoàn thành",
+        "lots": "lô đo / kế hoạch",
+        "ok": "Ngày đạt",
+        "inprogress": "Ngày đang KT",
+        "late": "Ngày chậm"
+      },
+      "col": {
+        "date": "Ngày",
+        "plan": "Plan",
+        "done": "Done",
+        "status": "Status",
+        "note": "Ghi chú",
+        "note_edit": "Sửa ghi chú",
+        "inprogress": "Đang đo"
+      },
+      "status": {
+        "ok": "Đạt",
+        "notstarted": "Chưa KT",
+        "inprogress": "Đang KT",
+        "none": "—",
+        "late": "Chậm"
+      },
+      "modal": {
+        "title": "Ghi chú {{vertical}} · ngày {{date}}",
+        "placeholder": "Lý do trễ / đối sách đã thực hiện…",
+        "save": "Lưu",
+        "saving": "Đang lưu…"
+      },
+      "lots": {
+        "title": "Danh sách lô đo {{vertical}} · ngày {{date}}",
+        "count": "{{count}} lô",
+        "empty": "Ngày này không có lô nào theo kế hoạch",
+        "error": "Không tải được danh sách lô",
+        "close": "Đóng",
+        "col": {
+          "code_iqc": "Mã linh kiện",
+          "code_oqc": "Mã hàng",
+          "name": "Tên / Model",
+          "partner_iqc": "NCC",
+          "partner_oqc": "Khách hàng",
+          "ref_iqc": "ID No",
+          "ref_oqc": "Line",
+          "qty": "Số lượng",
+          "status": "Kết quả"
+        },
+        "status": {
+          "ok": "OK",
+          "ng": "NG",
+          "checking": "Đang KT",
+          "pending": "Chưa có KQ"
+        }
+      },
+      "filter": {
+        "all": "Tất cả",
+        "empty": "Không có ngày nào khớp bộ lọc"
+      }
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Đăng nhập",
+      "subtitle": "Sử dụng tài khoản nội bộ Sinfonia Microtec.",
+      "email_placeholder": "Nhập email",
+      "forgot": "Quên mật khẩu?",
+      "forgot_hint": "Vui lòng liên hệ quản trị viên để đặt lại mật khẩu.",
+      "footer": "© 2026 Sinfonia Microtec",
+      "submit": "Đăng nhập",
+      "identifier": "Email hoặc tên đăng nhập",
+      "identifier_placeholder": "Nhập email hoặc tên đăng nhập"
+    },
+    "logout": "Đăng xuất",
+    "change_password": "Đổi mật khẩu",
+    "change_password_title": "Đổi mật khẩu",
+    "change_password_subtitle": "Tối thiểu 6 ký tự.",
+    "change_password_submit": "Đổi mật khẩu",
+    "password_mismatch": "Mật khẩu xác nhận không khớp",
+    "strength": {
+      "none": "—",
+      "weak": "Yếu",
+      "medium": "Trung bình",
+      "good": "Khá",
+      "strong": "Mạnh"
+    },
+    "match": {
+      "ok": "Khớp",
+      "no": "Chưa khớp"
+    }
+  },
+  "iqc": {
+    "title": "Lô IQC",
+    "lot_no": "Số lô",
+    "component": "Linh kiện",
+    "supplier": "NCC",
+    "inspection_date": "Ngày kiểm",
+    "status": "Trạng thái",
+    "ok": "OK",
+    "ng": "NG",
+    "partial": "OK một phần",
+    "warn": "Cảnh báo",
+    "planned": "Kế hoạch",
+    "waiting": "Chờ KT",
+    "ok_percent": "Tỉ lệ OK",
+    "filter_status": "Lọc trạng thái",
+    "recent_dimensions": "Kích thước mới đo",
+    "back_dashboard": "Dashboard",
+    "back_list": "Danh sách đo",
+    "subtitle": "Nhập kho",
+    "stt": "STT",
+    "feed_hint": "Theo dõi kết quả đo trực tiếp — cập nhật liên tục",
+    "tab": {
+      "list": "Danh sách",
+      "checklist": "Theo chiều",
+      "spc": "SPC",
+      "cav": "Thiếu CAV",
+      "trend": "Xu hướng",
+      "feed": "Mới nhất"
+    },
+    "overview": {
+      "title": "Chi tiết IQC",
+      "subtitle": "Nhập kho",
+      "tab": {
+        "checklist": "Danh sách đo",
+        "spc": "SPC kích thước",
+        "cav": "Mã thiếu Cav",
+        "trend": "Xu hướng",
+        "feed": "Đo mới nhất",
+        "eval": "Đánh giá sản phẩm đầu"
+      },
+      "kpi": {
+        "plan": "Kế hoạch",
+        "ok": "OK",
+        "ng": "NG",
+        "warn": "Sát giới hạn",
+        "cav_missing": "Mã thiếu Cav",
+        "drill_checklist": "Lọc danh sách đo theo đánh giá này",
+        "drill_cav": "Xem danh sách mã thiếu Cav"
+      },
+      "list": {
+        "all": "Tất cả",
+        "ncc": "NCC",
+        "sku": "Mã linh kiện",
+        "month": "Tháng",
+        "reset": "Reset",
+        "search_ncc": "Tìm NCC…",
+        "search_sku": "Tìm mã linh kiện…"
+      },
+      "checklist": {
+        "title": "Danh sách đo",
+        "row_hint": "Bấm vào dòng để mở chi tiết phiếu đo nhập kho",
+        "type": "Loại",
+        "type_cav": "Theo Cav",
+        "type_lot": "Theo Lot NO",
+        "empty": "Không có phiếu nào khớp bộ lọc",
+        "page_count": "{{from}}–{{to}} / {{total}} phiếu",
+        "col_no": "NO",
+        "col_component": "Mã linh kiện",
+        "col_type": "Loại",
+        "col_inspector": "Người KT",
+        "col_date": "Ngày",
+        "col_warn": "Sát giới hạn",
+        "col_result": "Đánh giá"
+      },
+      "spc": {
+        "label_component": "Mã linh kiện",
+        "label_lot": "Lô",
+        "label_dimension": "Vị trí · Mục đo",
+        "label_cav": "CAV",
+        "cav_all": "Tất cả",
+        "spec_label": "Quy cách:",
+        "spec_usl": "USL",
+        "spec_nominal": "Nominal",
+        "spec_lsl": "LSL",
+        "spec_item": "Mục",
+        "spec_varies": "Cảnh báo: các lô trên biểu đồ không cùng dung sai — Cpk so với nhiều quy cách khác nhau, dải giới hạn phía trên chỉ đúng với lô mới nhất.",
+        "spec_tool": "Dụng cụ KT",
+        "stat_mean": "Mean (x̄)",
+        "stat_sd": "σ (độ lệch chuẩn)",
+        "stat_cp": "Cp",
+        "stat_cpk": "Cpk",
+        "stat_cpk_hint": "≥ 1.33 đạt · ≥ 1.67 tốt",
+        "histogram_title": "Histogram phân bố kích thước",
+        "n_samples": "N = {{n}} mẫu",
+        "n_lots": "{{n}} lô",
+        "xbar_title": "Giá trị đo theo thời gian",
+        "cpk_title": "Cpk theo thời gian",
+        "multi_lot_empty": "Cần nhiều lô — sẽ có ở giai đoạn sau",
+        "no_components": "Chưa có linh kiện để chọn",
+        "no_numeric_dims": "Không có kích thước dạng số để vẽ biểu đồ",
+        "no_spc_data": "Chưa có dữ liệu SPC cho kích thước này",
+        "side_label": "Giá trị Min/Max",
+        "side_min": "Min",
+        "side_max": "Max",
+        "back_to_phieu": "Xem phiếu đo"
+      },
+      "feed": {
+        "title": "Kết quả đo mới nhất",
+        "subtitle": "— từng kích thước, cập nhật liên tục",
+        "filter_ncc": "NCC",
+        "filter_component": "Mã linh kiện",
+        "filter_dimension": "Kích thước",
+        "search_ncc": "Tìm NCC…",
+        "search_component": "Tìm mã linh kiện…",
+        "search_dimension": "Tìm kích thước…",
+        "col_stt": "STT",
+        "col_time": "Giờ đo",
+        "col_component": "Mã linh kiện / Mô tả",
+        "col_ncc": "NCC",
+        "col_dimension": "Kích thước",
+        "col_value": "Giá trị đo",
+        "col_action": "Thao tác",
+        "view_title": "Mở phiếu đo nhập kho chứa kích thước này",
+        "view_disabled": "Chưa gắn được phiếu đo",
+        "spc_title": "Xem biểu đồ SPC kích thước này",
+        "spc_disabled": "Ngoại quan — không có biểu đồ SPC",
+        "empty": "Chưa có dữ liệu đo"
+      },
+      "cav": {
+        "title": "Danh sách mã thiếu Cavity",
+        "empty": "Không có mã nào thiếu Cav",
+        "search": "Tìm Mã / NCC...",
+        "col": {
+          "code": "Mã",
+          "name": "Tên linh kiện",
+          "ncc": "NCC",
+          "total": "Tổng Cav",
+          "range": "Dải Cav",
+          "missing": "Cav thiếu",
+          "measured": "Đo được",
+          "inspectionDate": "Ngày đo",
+          "component": "Mã linh kiện",
+          "note": "Ghi chú"
+        },
+        "note": {
+          "placeholder": "Nhập lý do thiếu Cav…"
+        },
+        "filter": {
+          "month": "Tháng"
+        },
+        "legend": {
+          "missing": "Thiếu",
+          "measured": "Đã đo"
+        },
+        "bar_aria": "Thiếu {{missing}}/{{total}} cav, dải {{range}}"
+      },
+      "trend": {
+        "title": "Tỷ lệ OK / NG",
+        "empty": "Tính năng xu hướng sẽ có ở giai đoạn sau"
+      },
+      "initialEval": {
+        "ncc": "NCC",
+        "component": "Mã linh kiện",
+        "search_component": "Tìm mã linh kiện…",
+        "all": "Tất cả",
+        "reset": "Đặt lại",
+        "col_ncc": "NCC",
+        "col_component": "Mã linh kiện",
+        "col_part": "Tên",
+        "col_rev": "Rev",
+        "col_date": "Ngày KT",
+        "col_verdict": "Đánh giá tổng thể",
+        "empty": "Chưa có dữ liệu đánh giá ban đầu"
+      },
+      "pane_coming": "Đang phát triển"
+    },
+    "initialEval": {
+      "detail": {
+        "title": "Đánh giá sản phẩm đầu",
+        "ncc": "NCC",
+        "component": "Mã linh kiện",
+        "part": "Tên",
+        "rev": "Rev",
+        "date": "Ngày KT",
+        "overall": "Đánh giá tổng thể",
+        "classification": "Phân loại",
+        "method": "Phương thức chế tạo",
+        "temp": "Nhiệt độ đo",
+        "inspector": "Người KT",
+        "no": "No",
+        "spec": "Quy cách",
+        "tol": "Dung sai",
+        "tool": "Dụng cụ",
+        "cavity": "CAV",
+        "samples": "Giá trị đo",
+        "verdict": "Phán định",
+        "sample": "Mẫu",
+        "limit": "Giới hạn",
+        "summary_positions": "Vị trí đo",
+        "summary_cavities": "CAV đo",
+        "all_positions": "Tất cả vị trí đo",
+        "filter_placeholder": "Tìm vị trí đo (No hoặc quy cách)…",
+        "filter_only_issues": "Chỉ △ / ✕",
+        "count": "{{shown}}/{{total}} vị trí",
+        "no_match": "Không có vị trí đo phù hợp",
+        "not_found": "Không tìm thấy dữ liệu đánh giá"
+      }
+    },
+    "result": {
+      "ok": "OK",
+      "warn": "Sát giới hạn",
+      "ng": "NG"
+    },
+    "phieu": {
+      "source": {
+        "update": "Cập nhật lại",
+        "close": "Đóng",
+        "skip": "Bỏ qua",
+        "confirm": "Xác nhận",
+        "cancel": "Huỷ",
+        "no_path": "Phiếu đo này không có file nguồn — không thể cập nhật lại.",
+        "unreachable_notice": "Không truy cập được thư mục nguồn IQC — chưa thể kiểm tra file. Thử lại khi ổ chia sẻ hoạt động.",
+        "has_attachments": "File nguồn không còn, nhưng phiếu đo có {{n}} tệp đính kèm — xoá tệp đính kèm trước khi xoá phiếu đo.",
+        "prune": "Xác nhận xoá",
+        "prune_title": "File nguồn không còn — xoá {{n}} phiếu đo?",
+        "prune_body": "Các phiếu đo sau sẽ bị xoá vĩnh viễn:",
+        "reingest_title": "Cập nhật lại phiếu đo từ file?",
+        "reingest_body": "Dữ liệu đo sẽ được thay bằng nội dung file hiện tại.",
+        "updated": "Đã cập nhật phiếu đo từ file",
+        "sync_title": "Dữ liệu khác Master — đồng bộ Master từ phiếu đo này?",
+        "sync_body": "Dung sai trong file khác dung sai gốc (Master). Chọn vị trí cần đồng bộ:",
+        "sync_row": "Vị trí {{code}}: {{from}} → {{to}} · {{n}} lot khác sẽ được nạp lại",
+        "sync": "Đồng bộ",
+        "sync_done": "Đã nạp lại {{ok}} lot, lỗi {{failed}}"
+      },
+      "title": "Phiếu đo nhập kho",
+      "report_prefix": "BẢNG BÁO CÁO NHẬP KHO · NO.",
+      "verdict_label": "Đánh giá cuối cùng",
+      "lot_no": "LOT NO",
+      "export_excel": "Xuất Excel",
+      "incomplete_notice": "⚠ Phiếu này còn {{n}} trang dữ liệu bổ sung chưa hiển thị — bảng mẫu chỉ hiện sheet chính.",
+      "verdict": {
+        "OK": "○ OK",
+        "PARTIAL_OK": "△ NG một phần",
+        "NG": "✕ NG",
+        "PENDING": "Chưa đo"
+      },
+      "tab": {
+        "matrix": "Mẫu chi tiết",
+        "log": "Log mã lỗi"
+      },
+      "f": {
+        "ncc": "Tên NCC",
+        "drawing": "Mã bản vẽ",
+        "rev": "Rev",
+        "part_name": "Tên bản vẽ",
+        "date": "Ngày KT",
+        "qty": "Số lượng",
+        "sample_qty": "Số lượng mẫu",
+        "aql": "AQL",
+        "level": "Cấp độ",
+        "adjustment": "Mức kiểm",
+        "arrival_date": "Ngày hàng về",
+        "distinction": "Phân biệt",
+        "room_temp": "Nhiệt độ phòng",
+        "rohs": "ROHS",
+        "total_ng": "Tổng NG",
+        "inspector": "Người KT",
+        "approver": "Phê duyệt",
+        "confirmer": "Xác nhận"
+      },
+      "matrix": {
+        "title": "Dữ liệu đo · mẫu × vị trí",
+        "samples": "mẫu",
+        "positions": "vị trí",
+        "group_by": "Nhóm theo",
+        "sample": "Mẫu",
+        "verdict": "Đánh giá",
+        "page": "Trang",
+        "all": "Tất cả",
+        "page_count": "{{n}} trang",
+        "view_spc": "Xem SPC"
+      },
+      "log": {
+        "title": "Bảng hiện tượng / Mã lỗi",
+        "subtitle": "tự tính từ giá trị đo so với dung sai bản vẽ (gộp mọi sheet)",
+        "page": "Trang",
+        "page_short": "Tr.{{n}}",
+        "position": "Vị trí",
+        "spec": "Kích thước",
+        "phenomenon": "Hiện tượng",
+        "code": "Mã lỗi",
+        "range": "Phạm vi (Cav)",
+        "count": "Số vụ",
+        "legend": "Mã 201 = NG dưới GHD (✕) · 202 = NG trên GHT (✕) · 211 = sát GHD (△) · 212 = sát GHT (△)",
+        "empty_title": "Không có vị trí nào sát/ngoài dung sai",
+        "empty_hint": "Tất cả {{n}} vị trí đều ≤80% dung sai"
+      }
+    }
+  },
+  "oqc": {
+    "title": "OQC",
+    "back_list": "Danh sách đo",
+    "list": {
+      "title": "Danh sách lô xuất hàng",
+      "subtitle": "OQC — kiểm tra xuất hàng",
+      "stt": "STT",
+      "lot_no": "LOT NO",
+      "production_date": "Ngày SX",
+      "measure_date": "Ngày đo",
+      "ship_date": "Ngày xuất",
+      "model": "Model",
+      "component": "Mã linh kiện",
+      "customer": "Khách hàng",
+      "ok": "OK",
+      "ng": "NG",
+      "warn": "Sát giới hạn",
+      "status": "Trạng thái",
+      "empty": "Không có lô xuất hàng nào"
+    },
+    "result": {
+      "ok": "OK",
+      "warn": "Sát giới hạn",
+      "ng": "NG"
+    },
+    "phieu": {
+      "title": "Phiếu kiểm tra xuất hàng",
+      "export_excel": "Xuất Excel",
+      "verdict_label": "Tổng hợp phán định",
+      "verdict": {
+        "OK": "OK (ACCEPTANCE)",
+        "PARTIAL_OK": "OK MỘT PHẦN",
+        "NG": "NG (REJECTION)",
+        "PENDING": "CHƯA ĐO"
+      },
+      "f": {
+        "model": "Model",
+        "part_no": "Mã linh kiện",
+        "customer_part_no": "Mã linh kiện KH",
+        "part_name": "Tên linh kiện",
+        "customer": "Khách hàng",
+        "lot_no": "LOT NO",
+        "date": "Ngày đo",
+        "qty": "Số lượng",
+        "inspector": "Người đo",
+        "approver": "Phê duyệt",
+        "warn_count": "Số sát NG"
+      },
+      "sheet": {
+        "title": "Data xuất hàng",
+        "no": "No",
+        "group": "Nhóm",
+        "item": "Hạng mục (INS.ITEM)",
+        "spec": "Quy cách (SPEC)",
+        "method": "Phương pháp",
+        "sample": "NO.{{n}}",
+        "spc_hint": "Có dữ liệu SPC (xem ở trang OQC — sắp có)"
+      }
+    },
+    "overview": {
+      "title": "Chi tiết OQC",
+      "subtitle": "Xuất hàng",
+      "tab": {
+        "list": "Danh sách đo",
+        "spc": "SPC kích thước",
+        "feed": "Đo mới nhất"
+      },
+      "kpi": {
+        "plan": "Kế hoạch",
+        "ok": "OK",
+        "ng": "NG",
+        "warn": "Sát giới hạn",
+        "drill_list": "Lọc danh sách theo đánh giá này"
+      },
+      "filter": {
+        "all": "Tất cả",
+        "customer": "Khách hàng",
+        "model": "Model",
+        "component": "Mã linh kiện",
+        "search_customer": "Tìm khách hàng…",
+        "search_component": "Tìm mã linh kiện…",
+        "search_model": "Tìm model…",
+        "result": "Đánh giá",
+        "date": "Thời gian",
+        "mode_day": "Ngày",
+        "mode_month": "Tháng",
+        "mode_range": "Khoảng",
+        "from": "Từ",
+        "to": "Đến",
+        "reset": "Reset"
+      },
+      "spc": {
+        "title": "SPC kích thước",
+        "label_component": "Mã linh kiện",
+        "label_dimension": "Hạng mục đo",
+        "spec_label": "Quy cách:",
+        "spec_usl": "USL",
+        "spec_nominal": "Nominal",
+        "spec_lsl": "LSL",
+        "stat_mean": "Mean (x̄)",
+        "stat_sd": "σ (độ lệch chuẩn)",
+        "stat_cp": "Cp",
+        "stat_cpk": "Cpk",
+        "stat_cpk_hint": "≥ 1.33 đạt · ≥ 1.67 tốt",
+        "histogram_title": "Histogram phân bố",
+        "xbar_title": "Giá trị đo theo thời gian",
+        "cpk_title": "Cpk theo thời gian",
+        "n_samples": "N = {{n}} mẫu",
+        "n_lots": "{{n}} lô",
+        "multi_lot_empty": "Cần ≥ 2 lô trong phạm vi để vẽ biểu đồ kiểm soát — thử phạm vi “Toàn bộ vòng đời”",
+        "back_to_phieu": "Xem phiếu đo",
+        "no_components": "Chưa có linh kiện để chọn",
+        "no_numeric_dims": "Linh kiện này chưa có hạng mục đo dạng số (có dung sai)",
+        "no_spc_data": "Chưa có dữ liệu SPC cho hạng mục này",
+        "empty": "Biểu đồ SPC sẽ có khi backend cung cấp dữ liệu thống kê (sắp có)"
+      },
+      "feed": {
+        "title": "Đo mới nhất",
+        "subtitle": "— theo từng mẫu đo, cập nhật liên tục",
+        "filter_result": "Kết quả",
+        "filter_customer": "Khách hàng",
+        "filter_component": "Mã linh kiện",
+        "col_stt": "STT",
+        "col_time": "Ngày đo",
+        "col_component": "Mã linh kiện",
+        "col_ncc": "Khách hàng",
+        "col_item": "Hạng mục",
+        "col_value": "Giá trị đo",
+        "col_result": "Kết quả",
+        "col_action": "Thao tác",
+        "view_title": "Mở phiếu đo xuất hàng chứa kích thước này",
+        "view_disabled": "Chưa gắn được phiếu đo",
+        "spc_title": "Xem biểu đồ SPC kích thước này",
+        "spc_disabled": "Không có biểu đồ SPC cho hạng mục này",
+        "updated_at": "Cập nhật lúc",
+        "empty": "Chưa có dữ liệu đo gần đây"
+      }
+    },
+    "feed_hint": "Theo dõi kết quả đo trực tiếp — cập nhật liên tục"
+  },
+  "ipqc": {
+    "title": "IPQC",
+    "subtitle": "Kiểm tra công đoạn trước",
+    "machine": {
+      "JAM": "JAM",
+      "COIL": "Quấn dây",
+      "WELD": "Máy khò",
+      "PIN": "Chân pin",
+      "ASSY": "Lắp ráp",
+      "TAPE": "Quấn băng"
+    },
+    "list": {
+      "col_date": "Ngày",
+      "col_shift": "Ca",
+      "col_sku": "Mã bản vẽ",
+      "col_model": "Model",
+      "col_machine_no": "Máy số",
+      "col_operator": "Người KT",
+      "col_warn": "Sát giới hạn",
+      "col_verdict": "Đánh giá",
+      "col_view": "Xem",
+      "loading": "Đang tải…",
+      "empty": "Không có phiếu đo phù hợp bộ lọc"
+    },
+    "filter": {
+      "sku": "Mã bản vẽ",
+      "sku_all": "Tất cả mã",
+      "model_all": "Tất cả model",
+      "sku_search": "Tìm mã bản vẽ…",
+      "range": "Phạm vi",
+      "range_month": "Trong tháng",
+      "range_day": "Theo ngày",
+      "month": "Tháng",
+      "date": "Ngày",
+      "result": "Đánh giá",
+      "result_all": "Tất cả",
+      "reset": "Reset"
+    },
+    "kpi": {
+      "plan": "Kế hoạch",
+      "ok": "OK",
+      "ng": "NG",
+      "warn": "Sát giới hạn",
+      "drill_list": "Lọc danh sách theo đánh giá này",
+      "drill_all": "Bỏ lọc đánh giá — xem toàn bộ lô đo"
+    },
+    "result": {
+      "ok": "OK",
+      "ng": "NG",
+      "warn": "Sát giới hạn"
+    },
+    "phieu": {
+      "title": "BẢNG KIỂM TRA",
+      "export_excel": "Xuất Excel",
+      "verdict_ok": "Đánh giá: ✓ OK",
+      "verdict_ng": "Đánh giá: ✕ NG",
+      "col_stt": "STT",
+      "col_item": "Hạng mục kiểm tra",
+      "col_item_short": "Hạng mục",
+      "col_spec": "Tiêu chuẩn",
+      "col_tool": "Dụng cụ",
+      "col_verdict": "Phán định",
+      "tooltip_chart": "Click để xem biểu đồ",
+      "footer_verdict": "Đánh giá",
+      "footer_chart": "Biểu đồ",
+      "chip_view": "↗ Xem",
+      "chip_near_ng": "△ Sát giới hạn",
+      "mgmt_code": "Mã quản lý:",
+      "f": {
+        "machine_no": "Máy số",
+        "drawing": "Mã bản vẽ",
+        "model": "Model",
+        "prod_date": "Ngày SX",
+        "prod_time": "Thời gian SX",
+        "operator": "Người đảm nhiệm",
+        "insp_date": "Ngày kiểm tra",
+        "confirmed_by": "Xác nhận"
+      }
+    },
+    "spc": {
+      "title": "Biểu đồ kích thước",
+      "spec_label": "Quy cách:",
+      "spec_usl": "USL",
+      "spec_nominal": "Nominal",
+      "spec_lsl": "LSL",
+      "stat_mean": "Mean (x̄)",
+      "stat_sd": "σ",
+      "stat_cp": "Cp",
+      "stat_cpk": "Cpk",
+      "stat_cpk_hint": "≥1.33 đạt · ≥1.67 tốt",
+      "hist_title": "Histogram phân bố",
+      "xbar_title": "X̄ — chart",
+      "cpk_title": "Cpk theo lô",
+      "n_samples": "N = {{n}} mẫu",
+      "loading": "Đang tải dữ liệu SPC…",
+      "no_sibling": "Không có dữ liệu lô ngang hàng.",
+      "no_readings": "Không có điểm đo.",
+      "no_cpk": "Không có dữ liệu xu hướng Cpk.",
+      "cpk_window_3m": "3 tháng gần nhất · {{n}} lô",
+      "threshold": "ngưỡng"
+    },
+    "chip": {
+      "ok": "OK",
+      "ng": "NG",
+      "view": "↗ Phiếu"
+    },
+    "empty": "Không có phiếu đo phù hợp bộ lọc",
+    "heading": "Chi tiết IPQC"
+  },
+  "master": {
+    "customers": "Khách hàng",
+    "suppliers": "Nhà cung cấp",
+    "components": "Mã linh kiện",
+    "lines": "Line sản xuất",
+    "categories": "Chủng loại",
+    "defect_types": "Loại lỗi",
+    "employees": "Nhân viên"
+  },
+  "error": {
+    "auth": {
+      "invalid_credentials": "Tên đăng nhập hoặc mật khẩu không đúng"
+    },
+    "validation": {
+      "failed": "Dữ liệu nhập không hợp lệ",
+      "version_conflict": "Bản ghi đã bị thay đổi bởi người khác. Vui lòng tải lại."
+    },
+    "duplicate": {
+      "code": "Mã đã tồn tại"
+    },
+    "system": {
+      "internal": "Lỗi hệ thống"
+    }
+  },
+  "settings": {
+    "title": "Cài đặt hệ thống",
+    "subtitle": "Cấu hình ngưỡng cảnh báo, nguồn dữ liệu OQC và tài khoản cho Dashboard QC.",
+    "breadcrumb": "Cài đặt",
+    "back_dashboard": "Dashboard",
+    "saved": "Đã lưu",
+    "saved_at": "Đã lưu lúc {{time}}",
+    "save_error": "Lưu thất bại",
+    "group": {
+      "quality": "Chất lượng",
+      "account": "Tài khoản",
+      "permissions": "Phân quyền",
+      "master": "Dữ liệu hệ thống"
+    },
+    "readonly": {
+      "hint": "Bạn chỉ có quyền xem — không thể chỉnh sửa mục này."
+    },
+    "roles": {
+      "section": "Vai trò & quyền",
+      "help": "Tick để trao quyền cho từng vai trò. Thay đổi có hiệu lực ngay ở máy chủ; giao diện của người đang đăng nhập cập nhật sau khi họ tải lại trang.",
+      "save": "Lưu phân quyền",
+      "adminFull": "Toàn quyền",
+      "warnAccountManage": "Vai trò có quyền này tạo được tài khoản quản trị viên.",
+      "col": {
+        "permission": "Quyền"
+      },
+      "group": {
+        "doisach": "Đối sách",
+        "note": "Ghi chú",
+        "settings": "Cài đặt"
+      }
+    },
+    "accounts": {
+      "section": "Phân quyền",
+      "addAccount": "+ Thêm tài khoản",
+      "col": {
+        "name": "Họ tên",
+        "login": "Đăng nhập",
+        "role": "Quyền",
+        "status": "Trạng thái",
+        "actions": "",
+        "username": "Tên đăng nhập",
+        "email": "Email"
+      },
+      "role": {
+        "admin": "Admin",
+        "qc_manager": "Quản lý QC",
+        "qc_leader": "Trưởng nhóm QC",
+        "operator": "Nhân viên QC",
+        "viewer": "Xem"
+      },
+      "status": {
+        "active": "Hoạt động",
+        "inactive": "Đã khoá"
+      },
+      "action": {
+        "lock": "Khoá",
+        "unlock": "Mở khoá",
+        "delete": "Xoá",
+        "resetPassword": "Đổi MK"
+      },
+      "self": "Tài khoản của bạn",
+      "deleteModal": {
+        "title": "Xoá tài khoản?",
+        "body": "Xoá vĩnh viễn tài khoản \"{{name}}\". Người dùng sẽ không thể đăng nhập nữa.",
+        "thisAccount": "tài khoản này",
+        "cancel": "Huỷ",
+        "confirm": "Xoá"
+      },
+      "create": {
+        "title": "Thêm tài khoản",
+        "username": "Tên đăng nhập",
+        "fullName": "Họ tên",
+        "email": "Email",
+        "role": "Quyền",
+        "password": "Mật khẩu",
+        "submit": "Tạo tài khoản",
+        "cancel": "Huỷ"
+      },
+      "validation": {
+        "usernameRequired": "Nhập tên đăng nhập",
+        "fullNameRequired": "Nhập họ tên",
+        "emailInvalid": "Email không hợp lệ",
+        "passwordMin": "Mật khẩu tối thiểu 6 ký tự"
+      },
+      "reset": {
+        "title": "Đổi mật khẩu",
+        "subtitle": "Đặt mật khẩu mới cho tài khoản “{{name}}”.",
+        "password": "Mật khẩu mới",
+        "confirm": "Nhập lại mật khẩu",
+        "mismatch": "Mật khẩu nhập lại không khớp",
+        "cancel": "Huỷ",
+        "submit": "Lưu mật khẩu"
+      }
+    },
+    "suppliers": {
+      "section": "Quản lý nhà cung cấp",
+      "add": "＋ Thêm NCC",
+      "searchPlaceholder": "Tìm theo mã hoặc tên",
+      "empty": "Chưa có nhà cung cấp",
+      "fields": {
+        "code": "Mã NCC",
+        "name": "Tên NCC",
+        "nameOther": "Tên khác"
+      },
+      "modal": {
+        "createTitle": "Thêm nhà cung cấp",
+        "editTitle": "Sửa nhà cung cấp"
+      }
+    },
+    "customers": {
+      "section": "Quản lý khách hàng",
+      "add": "＋ Thêm KH",
+      "searchPlaceholder": "Tìm theo mã hoặc tên",
+      "empty": "Chưa có khách hàng",
+      "fields": {
+        "code": "Mã KH",
+        "name": "Tên KH",
+        "nameOther": "Tên khác"
+      },
+      "modal": {
+        "createTitle": "Thêm khách hàng",
+        "editTitle": "Sửa khách hàng"
+      }
+    },
+    "oqcProducts": {
+      "section": "Quản lý Mã OQC",
+      "add": "＋ Thêm Mã OQC",
+      "searchPlaceholder": "Tìm theo mã linh kiện / mã phía KH / tên",
+      "empty": "Chưa có Mã OQC",
+      "fields": {
+        "componentName": "Tên linh kiện",
+        "componentCode": "Mã linh kiện",
+        "customerPartCode": "Mã phía KH",
+        "model": "Model",
+        "customer": "Khách hàng"
+      },
+      "modal": {
+        "createTitle": "Thêm Mã OQC",
+        "editTitle": "Sửa Mã OQC"
+      },
+      "error": {
+        "required": "Bắt buộc",
+        "atLeastOneCode": "Cần ít nhất Mã linh kiện hoặc Mã phía KH",
+        "customerRequired": "Chọn khách hàng"
+      }
+    },
+    "iqcComponents": {
+      "section": "Quản lý Mã linh kiện",
+      "add": "＋ Thêm Mã linh kiện",
+      "searchPlaceholder": "Tìm theo mã / tên linh kiện",
+      "empty": "Chưa có Mã linh kiện",
+      "noResults": "Không có thông tin",
+      "supplierFilter": "Tìm NCC…",
+      "allNcc": "Tất cả",
+      "noSuppliers": "Không có NCC",
+      "fields": {
+        "name": "Tên linh kiện",
+        "code": "Mã linh kiện",
+        "suppliers": "NCC"
+      },
+      "modal": {
+        "createTitle": "Thêm Mã linh kiện",
+        "editTitle": "Sửa Mã linh kiện"
+      },
+      "error": {
+        "required": "Bắt buộc",
+        "supplierRequired": "Chọn ít nhất 1 NCC"
+      }
+    },
+    "ipqcCodes": {
+      "section": "Quản lý Mã IPQC",
+      "add": "Thêm mã",
+      "allMachines": "Tất cả máy",
+      "machineFilter": "Lọc theo máy",
+      "searchPlaceholder": "Tìm mã, tên, model, bobin…",
+      "empty": "Chưa có mã IPQC nào.",
+      "noResults": "Không tìm thấy mã phù hợp.",
+      "bobinHelp": "Chỉ cần cho máy PIN khi 1 mã pin dùng cho nhiều model: mỗi cặp (mã pin, bobin) là 1 model. Để trống = áp dụng cho mọi bobin.",
+      "fields": {
+        "code": "Mã",
+        "name": "Tên",
+        "model": "Model",
+        "bobin": "Bản vẽ bobin",
+        "machine": "Máy"
+      },
+      "modal": {
+        "createTitle": "Thêm Mã IPQC",
+        "editTitle": "Sửa Mã IPQC"
+      },
+      "error": {
+        "required": "Bắt buộc",
+        "machineRequired": "Chọn máy",
+        "modelRequired": "Đã nhập bản vẽ bobin thì phải nhập model"
+      }
+    },
+    "nav": {
+      "targets": "Mục tiêu",
+      "alerts": "Cảnh báo",
+      "password": "Đổi mật khẩu",
+      "logout": "Đăng xuất",
+      "roles": "Vai trò & quyền",
+      "accounts": "Phân quyền",
+      "dkmt": "Ngưỡng ĐKMT",
+      "suppliers": "Quản lý NCC",
+      "customers": "Quản lý KH",
+      "oqcProducts": "Mã OQC",
+      "iqcComponents": "Mã IQC",
+      "ipqcCodes": "Mã IPQC",
+      "ph": "Ngưỡng PH",
+      "mold": "Hiển thị khuôn"
+    },
+    "dkmt": {
+      "section": "Ngưỡng ĐKMT theo khu vực & mùa",
+      "help": "Ngưỡng cảnh báo nhiệt độ/độ ẩm cho từng khu vực, áp theo mùa hiện tại (Mùa lạnh T10→T2, Mùa nóng T03→T09). Để trống một ô = không giới hạn phía đó (vd 'Dưới 29°C': bỏ trống T-min, điền T-max = 29).",
+      "cold": "Mùa lạnh (T10–T2)",
+      "hot": "Mùa nóng (T03–T09)",
+      "tmin": "T min °C",
+      "tmax": "T max °C",
+      "hmin": "H min %",
+      "hmax": "H max %",
+      "save": "Lưu ngưỡng"
+    },
+    "targets": {
+      "section": "Mục tiêu",
+      "claim": {
+        "label": "Khiếu nại khách hàng",
+        "help": "Mục tiêu năm cho từng hạng mục.",
+        "claim": "CLAIM",
+        "qualityInfo": "Thông tin CL",
+        "cooperation": "Hợp tác ĐT"
+      },
+      "unit": {
+        "casesPerYear": "vụ/năm"
+      },
+      "btcl": {
+        "label": "BTCL",
+        "help": "Tỷ lệ lỗi tối đa cho phép trong tháng.",
+        "field": "Tỷ lệ lỗi"
+      },
+      "iqc": {
+        "label": "IQC",
+        "help": "Tỷ lệ đạt mục tiêu nhập kho.",
+        "field": "Tỷ lệ OK"
+      },
+      "oqc": {
+        "label": "OQC",
+        "help": "Tỷ lệ đạt mục tiêu xuất hàng.",
+        "field": "Tỷ lệ OK"
+      },
+      "ipqc": {
+        "label": "IPQC",
+        "help": "Tiến độ kiểm tra trong công đoạn.",
+        "field": "Mục tiêu"
+      },
+      "validation": {
+        "required": "Bắt buộc nhập",
+        "number": "Phải là số",
+        "integer": "Phải là số nguyên ≥ 0",
+        "decimals": "Tối đa 2 chữ số thập phân",
+        "range": "Giá trị trong khoảng 0–100"
+      },
+      "save": "Lưu mục tiêu"
+    },
+    "alerts": {
+      "section": "Cảnh báo",
+      "master": {
+        "label": "Gửi mail khi phát hiện NG",
+        "help": "Khi tắt, toàn bộ email NG sẽ KHÔNG được gửi."
+      },
+      "list": {
+        "label": "Danh sách nhân sự nhận mail NG",
+        "help": "Tick để bật/tắt nhận mail cho từng người."
+      },
+      "addStaff": "+ Thêm nhân sự",
+      "col": {
+        "name": "Họ tên",
+        "email": "Email",
+        "department": "Bộ phận",
+        "receiveNg": "Nhận mail NG"
+      },
+      "delete": "Xoá",
+      "deleteModal": {
+        "title": "Xoá nhân sự?",
+        "body": "Bỏ \"{{name}}\" khỏi danh sách nhận mail NG. Bấm Lưu cảnh báo để áp dụng.",
+        "thisPerson": "nhân sự này",
+        "cancel": "Huỷ",
+        "confirm": "Xoá"
+      },
+      "save": "Lưu cảnh báo",
+      "placeholder": {
+        "name": "Họ tên",
+        "email": "email@sinfonia.vn",
+        "department": "Bộ phận"
+      }
+    },
+    "password": {
+      "section": "Đổi mật khẩu",
+      "intro": "Đổi mật khẩu cho tài khoản đang đăng nhập.",
+      "currentAccount": "Tài khoản hiện tại",
+      "currentAccountHelp": "Email đang đăng nhập.",
+      "old": "Mật khẩu hiện tại",
+      "oldHelp": "Bắt buộc để xác minh.",
+      "new": "Mật khẩu mới",
+      "newHelp": "Tối thiểu 6 ký tự.",
+      "confirm": "Xác nhận mật khẩu mới",
+      "confirmHelp": "Nhập lại để xác nhận.",
+      "submit": "Đổi mật khẩu",
+      "err": {
+        "oldRequired": "Vui lòng nhập mật khẩu hiện tại",
+        "minLen": "Mật khẩu mới phải ≥ 6 ký tự",
+        "mismatch": "Hai mật khẩu mới chưa khớp",
+        "failed": "Đổi mật khẩu thất bại"
+      },
+      "ok": "Đã đổi mật khẩu thành công"
+    },
+    "logout": {
+      "section": "Đăng xuất",
+      "currentLabel": "Tài khoản đang đăng nhập",
+      "help": "Đăng xuất sẽ kết thúc phiên hiện tại trên thiết bị này.",
+      "button": "Đăng xuất",
+      "modal": {
+        "title": "Xác nhận đăng xuất?",
+        "body": "Bạn sẽ cần đăng nhập lại để truy cập Dashboard. Các thay đổi cài đặt chưa lưu sẽ bị mất.",
+        "cancel": "Hủy",
+        "confirm": "Đăng xuất"
+      }
+    },
+    "ph": {
+      "section": "Ngưỡng PH nước thải",
+      "help": "Khoảng PH hợp lệ của từng hệ. Giá trị nằm ngoài khoảng sẽ hiện màu đỏ trên màn chính, và nhãn \"(5-9PH)\" cũng đổi theo ngưỡng đặt ở đây.",
+      "stp": "Hệ STP",
+      "wwtp": "Hệ WWTP",
+      "save": "Lưu ngưỡng PH",
+      "error": {
+        "scale": "Giá trị PH phải nằm trong khoảng 0–14.",
+        "range": "Giá trị nhỏ nhất phải ≤ giá trị lớn nhất."
+      }
+    },
+    "mold": {
+      "section": "Hiển thị ô Tuổi thọ khuôn",
+      "help": "Ô Tuổi thọ khuôn trên màn chính chỉ đủ chỗ cho 6 khuôn. Mục này chọn nhóm nào lên đầu; trong mỗi nhóm vẫn xếp theo mức mòn giảm dần.",
+      "priority": {
+        "warn": "Ưu tiên khuôn cảnh báo",
+        "warnHelp": "Cảnh báo (△) → Hết → OK. Mặc định: khuôn sắp hết tuổi thọ là khuôn cần xử lý trước.",
+        "ok": "Ưu tiên khuôn OK",
+        "okHelp": "OK → Cảnh báo (△) → Hết."
+      },
+      "save": "Lưu hiển thị khuôn",
+      "expiredCard": "Hiện ô \"Hết hạn\"",
+      "expiredCardHelp": "Bỏ chọn để ô Tuổi thọ khuôn chỉ còn 2 ô đếm OK và △. Bảng khuôn bên dưới vẫn liệt kê khuôn hết hạn như cũ."
+    }
+  }
+}
